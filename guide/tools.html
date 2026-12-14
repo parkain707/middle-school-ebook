@@ -1,0 +1,31 @@
+<nav class="rail screen" aria-label="빠른 이동"><div>
+<a href="#desk">학습 도구</a><a href="#p2">목차</a>
+<form id="jump"><input type="number" required min="1" max="120" aria-label="이동할 쪽" placeholder="1">쪽<button>이동</button></form>
+<a class="action" href="./ebook_final.pdf" download>PDF 무료 저장</a>
+</div></nav>
+<section class="dock screen" id="desk">
+<div class="row"><h2>꿈을 여는 공부의 새벽 2.0</h2><a href="#p1">책 펼치기 ↓</a></div>
+<p>2027 예비 중1　·　120쪽 전체 무료</p>
+<noscript>책은 아래에서 바로 읽을 수 있어요. 학습 도구에는 자바스크립트가 필요합니다.</noscript>
+<div class="mission">
+<div class="row"><b>오늘의 미션</b><a href="#p86">60일 계획표</a></div>
+<p id="next"></p><div class="row"><button id="done">완료 표시</button><span id="count"></span></div>
+<progress id="total" max="60" value="0" aria-label="미션 진행률"></progress>
+</div>
+<details><summary>국어·수학·영어　출발점 찾기</summary>
+<p>도서관이 화요일에 창가 의자 네 개를 더 놓았다. 수요일 점심에는 그 자리가 모두 찼다.</p>
+<p>Mina walks to school. Her friends ride bikes.</p>
+<form id="quiz"><button>여섯 문제 확인하기</button></form>
+<output id="feedback"></output></details>
+<details><summary>내 학교 반영 비율로 점수 계산하기</summary>
+<p>각 영역의 받은 점수와 만점, 반영 비율을 넣어 보자. 가상 예시이며 실제 성적 처리는 학교 안내를 따른다. 없는 영역은 비율을 0으로 두자.</p>
+<div id="scores"><b>영역</b><b>점수</b><b>만점</b><b>비율 %</b></div>
+<output id="grade"></output><a href="#p12">12쪽에서 원리 확인</a></details>
+<details><summary>오답 원인별로 기록하기</summary>
+<p>처음 틀린 이유를 하나 고르자. 더하기로 한 건씩 넣고 빼기로 고칠 수 있다.</p>
+<div id="errorlist"></div><output id="tip"></output><a href="#p99">오답 노트 펼치기</a></details>
+<details><summary>AI 질문 50개에서 골라 복사하기</summary>
+<p>카드 옆의 복사 버튼으로 질문 한 개를 가져올 수 있다.</p><div id="topics"></div></details>
+<small id="privacy">미션과 오답 수는 이 브라우저에만 저장됩니다. 공용 기기에서는 다른 사람도 볼 수 있습니다. 점수와 진단 응답은 저장하지 않습니다.</small>
+<button id="reset">학습 기록 지우기</button>
+</section><div class="screen" id="notice" role="status"></div>

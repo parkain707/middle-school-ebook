@@ -1,589 +1,1049 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>초등 100점의 배신 | 예비 중1 공부 비법 전자책</title>
-  <!-- Google Fonts & Tailwind CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;600;700;900&display=swap');
-    body { font-family: 'Pretendard', sans-serif; }
-    .gradient-hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0369a1 100%);
-    }
-    .wadiz-tag {
-      background: #00b4d8;
-      color: #ffffff;
-      letter-spacing: -0.5px;
-    }
-    .card-shadow {
-      box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.1), 0 5px 15px -5px rgba(0, 0, 0, 0.05);
-    }
-    .pulse-glow {
-      animation: pulseGlow 2s infinite;
-    }
-    @keyframes pulseGlow {
-      0%, 100% { box-shadow: 0 0 15px rgba(234, 179, 8, 0.6); }
-      50% { box-shadow: 0 0 30px rgba(234, 179, 8, 0.9); }
-    }
-  </style>
-</head>
-<body class="bg-slate-50 text-slate-900 antialiased selection:bg-cyan-500 selection:text-white">
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>꿈을 여는 공부의 새벽 2.0 | 예비 중1 무료 전자책</title>
+<meta name="description" content="국영수 진단부터 수행평가, AI 활용, 60일 미션까지. 무료로 읽고 PDF로 저장하는 120쪽 중학교 준비 가이드.">
+<style>*{box-sizing:border-box}
+:root{--ink:#102e45;--accent:#00736b;--mist:#eaf3ef;--line:#c8d6d5;--cream:#fff8e9;--coral:#bd4322}
+body{background:#e7eeec;margin:0;font:17px/1.62 "Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere;color:var(--ink);letter-spacing:-.025em}
+button,select,input{font:inherit;accent-color:var(--accent)}
+button,a,select,input[type=checkbox],summary{cursor:pointer}
+a{color:var(--accent);text-underline-offset:4px}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ed771d;outline-offset:2px}
+button,.action{padding:9px 16px;border:0;border-radius:9px;background:var(--ink);color:white;text-decoration:none;font-weight:bold;display:inline-block}
+button:hover,.action:hover{background:#00665f}
+button:disabled{background:#dfe6e4;color:#51616a;cursor:default}
+article,.dock,.task,details{scroll-margin-top:78px}
+.paper,.dock,.rail>div{max-width:640px;margin:auto}
+.paper{background:#fffefa;margin:24px auto;box-shadow:0 5px 18px #102e4510;position:relative;min-height:904px;padding:39px 44px 33px;display:flex;flex-direction:column;gap:19px}
+.paper>*{flex-shrink:0}
+header,footer,.edition,.rail>div,.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+header,footer,.edition{font-size:14px;color:var(--accent);font-weight:bold;border-top:3px solid;padding-top:10px}
+header a,footer a,.toc a{text-decoration:none}
+footer{margin-top:auto;border-top:1px solid var(--line);font-size:13px}
+footer b{font-size:16px;letter-spacing:.06em}
+h1,h2,h3,p,figure,ol{margin:0}
+h2{font-size:29px;line-height:1.3;letter-spacing:-.055em}
+figure{padding:11px 16px;background:#edf4f1;border-radius:14px;min-height:176px;display:flex;flex-direction:column;justify-content:center;gap:7px;font-size:16px}
+figure svg{width:100%;display:block}
+.diagram{display:grid;gap:12px;counter-reset:stage;align-items:stretch}
+.diagram>div{background:white;border-radius:9px;display:flex;gap:8px;align-items:center;padding:9px 12px;counter-increment:stage}
+.diagram b,.activity b,.worksheet b,.answer b,.prompt b,.task b{color:var(--accent)}
+.steps>div:before{white-space:nowrap;content:counter(stage,decimal-leading-zero);font-size:13px;font-weight:bold;color:#65777d}
+.steps b{min-width:95px;flex-shrink:0}
+.grid,.pair{grid-template-columns:1fr 1fr}
+.grid>div,.pair>div,.flow>div,.time>div{flex-direction:column;text-align:center;gap:2px;justify-content:center;position:relative}
+.grid>div{padding:8px}
+.pair>div{border-top:4px solid var(--accent);min-height:116px}
+.pair>div+div{border-color:#e88d37}
+.pair b,.flow b{font-size:18px}
+.flow,.time{grid-auto-flow:column;grid-auto-columns:1fr}
+.flow{gap:23px}
+.flow>div{min-height:106px}
+.flow>div:before{white-space:nowrap;content:counter(stage,decimal-leading-zero);font:bold 14px/30px Arial;color:white;background:var(--accent);border-radius:50%;width:30px}
+.flow>div+div:after{content:"›";position:absolute;left:-18px;font-size:28px;color:var(--accent)}
+.time{background:linear-gradient(var(--accent),var(--accent)) center 21px/78% 2px no-repeat}
+.time>div{background:none;justify-content:flex-start;padding:13px 0 0}
+.time>div:before{content:"";width:12px;height:12px;background:#f9bb53;border:3px solid var(--ink);border-radius:50%;margin-bottom:6px}
+.bar{display:grid;grid-template-columns:96px 1fr 56px;align-items:center;gap:10px}
+.bar i{background:var(--accent);height:20px;border-radius:0 5px 5px 0}
+.bar:nth-child(2n) i{background:#de7936}
+.activity{padding-top:14px;border-top:1px solid var(--line)}
+.activity b,.answer b{font-size:15px;display:block;margin-bottom:4px}
+.rule{height:60px;border-bottom:1px solid var(--line)}
+.rule:before{display:block;height:29px;content:"";border-bottom:1px solid var(--line)}
+.answer,aside{background:#fff3dc;border-radius:10px;padding:13px 18px;font-size:16px;line-height:1.58}
+.answer b{color:#944110}
+.source{font-size:13px;color:#475e67}
+.cover{background:var(--cream);padding:44px 0 0;display:block;line-height:1.4;min-height:0}
+.cover svg{display:block;width:100%}
+.cover .edition{color:var(--ink);padding-top:14px;margin:0 7%;font-size:1em}
+h1{margin:6% 7% 3%;font-size:4.15em;font-weight:900;letter-spacing:-.075em;line-height:1.11}
+h1 em{font:700 .62em/1 Georgia;color:var(--coral);letter-spacing:-.03em}
+.cover p{margin:0 7% 3%;font-size:1.11em;font-weight:600}
+.credit{font-size:1em;position:absolute;bottom:3.5%;color:white;text-align:center;width:100%}
+.toc a{display:grid;grid-template-columns:35px 1fr 43% 36px;align-items:center;font-size:16px;gap:5px;height:54px;border-bottom:1px solid var(--line)}
+.toc small{color:#415964;font-size:14px}
+.toc b:last-child{text-align:right;white-space:nowrap}
+.toc strong{font:italic bold 19px Georgia}
+.task,.prompt,.worksheet{display:flex;gap:14px;align-items:flex-start;border-bottom:1px solid var(--line);padding-top:10px;min-height:100px}
+.worksheet{display:block;border:0}
+.task input{width:21px;height:21px;flex:none}
+.task:has(:checked){background:var(--mist)}
+.prompt{font-size:16px;min-height:101px}
+.prompt b{min-width:38px;white-space:nowrap;font:italic bold 23px Georgia}
+.prompt button{font-size:14px;flex:none;padding:6px 11px}
+.refs{font-size:16px;padding-left:28px}
+.refs li{margin:0 0 12px}
+.rail{position:sticky;top:0;background:var(--ink);z-index:5;color:white}
+.rail>div{height:62px}
+.rail a{font-size:16px;color:white;text-decoration:none;font-weight:bold}
+.rail a.action{background:#ffcb74;color:var(--ink)}
+.rail input{width:59px;padding:4px;border-radius:5px;border:0}
+.dock{margin-top:24px;background:white;border-radius:18px;padding:24px;font-size:16px}
+.dock h2{font-size:23px}
+.dock p{margin:8px 0}
+.mission{background:var(--mist);padding:16px;border-radius:11px;margin-bottom:15px}
+.mission b{color:var(--accent)}
+progress{display:block;width:100%;height:13px;margin-top:10px}
+details{border-top:1px solid var(--line);padding:11px 0}
+summary{font-weight:bold}
+.dock small,.dock output{display:block;margin:10px 0}
+.dock output{color:#00675c;font-weight:bold}
+.dock select,.dock input{padding:6px;max-width:100%;border:1px solid #8aa19f;border-radius:5px;background:white;color:inherit}
+.dock label{display:block;margin:8px 0}
+#quiz select{margin-left:8px}
+#scores{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:6px;align-items:center;text-align:center}
+#scores input{min-width:0;width:100%}
+#errorlist .row{padding:6px 0}
+#errorlist button{padding:4px 12px}
+#errorlist progress{max-width:42%;margin:0}
+#notice{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);color:white;background:var(--ink);padding:9px 16px;border-radius:8px}
+#notice:empty{display:none}
+@media screen and (max-width:680px){
+body{font-size:16px}
+.rail>div{padding:0 10px}
+.rail a,.rail input,.rail button{font-size:14px}
+.rail .action,.rail button{padding:8px}
+.rail input{width:48px}
+.dock{padding:18px;margin:14px 8px}
+.paper{padding:24px 18px;min-height:0;gap:16px}
+.cover{font-size:2.65vw;padding:7% 0 0}
+header,footer{font-size:12px}
+h2{font-size:23px}
+.toc a{grid-template-columns:32px auto 32px;height:auto;padding:8px 0}
+.toc small{grid-area:2 / 2}
+figure{padding:10px;font-size:14px;min-height:122px}
+.flow{gap:15px}
+.flow>div+div:after{left:-12px}
+.flow b,.pair b{font-size:14px}
+.flow>div,.grid>div{padding:6px}
+.steps b{min-width:64px}
+.bar{grid-template-columns:70px 1fr 38px}
+.prompt{display:grid;grid-template-columns:1fr auto;gap:6px;padding-bottom:12px}
+.prompt span{grid-area:2/1/3/3}
+.task{min-height:78px}
+.time{gap:4px}
+.steps b{max-width:80px;flex-shrink:1}
+}
+@page{size:640px 904px;margin:0}
+@media print{
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{background:white}
+.screen{display:none!important}
+.paper{height:904px;width:640px;margin:0;box-shadow:none;break-after:page;gap:16px}
+.paper:last-child{break-after:auto}
+.cover svg{position:absolute;bottom:0;left:0}
+.task input{appearance:none;border:2px solid var(--accent);border-radius:4px}
+.task:has(:checked){background:transparent}
+}
+</style>
+<body><nav class="rail screen" aria-label="빠른 이동"><div>
+<a href="#desk">학습 도구</a><a href="#p2">목차</a>
+<form id="jump"><input type="number" required min="1" max="120" aria-label="이동할 쪽" placeholder="1">쪽<button>이동</button></form>
+<a class="action" href="./ebook_final.pdf" download>PDF 무료 저장</a>
+</div></nav>
+<section class="dock screen" id="desk">
+<div class="row"><h2>꿈을 여는 공부의 새벽 2.0</h2><a href="#p1">책 펼치기 ↓</a></div>
+<p>2027 예비 중1　·　120쪽 전체 무료</p>
+<noscript>책은 아래에서 바로 읽을 수 있어요. 학습 도구에는 자바스크립트가 필요합니다.</noscript>
+<div class="mission">
+<div class="row"><b>오늘의 미션</b><a href="#p86">60일 계획표</a></div>
+<p id="next"></p><div class="row"><button id="done">완료 표시</button><span id="count"></span></div>
+<progress id="total" max="60" value="0" aria-label="미션 진행률"></progress>
+</div>
+<details><summary>국어·수학·영어　출발점 찾기</summary>
+<p>도서관이 화요일에 창가 의자 네 개를 더 놓았다. 수요일 점심에는 그 자리가 모두 찼다.</p>
+<p>Mina walks to school. Her friends ride bikes.</p>
+<form id="quiz"><button>여섯 문제 확인하기</button></form>
+<output id="feedback"></output></details>
+<details><summary>내 학교 반영 비율로 점수 계산하기</summary>
+<p>각 영역의 받은 점수와 만점, 반영 비율을 넣어 보자. 가상 예시이며 실제 성적 처리는 학교 안내를 따른다. 없는 영역은 비율을 0으로 두자.</p>
+<div id="scores"><b>영역</b><b>점수</b><b>만점</b><b>비율 %</b></div>
+<output id="grade"></output><a href="#p12">12쪽에서 원리 확인</a></details>
+<details><summary>오답 원인별로 기록하기</summary>
+<p>처음 틀린 이유를 하나 고르자. 더하기로 한 건씩 넣고 빼기로 고칠 수 있다.</p>
+<div id="errorlist"></div><output id="tip"></output><a href="#p99">오답 노트 펼치기</a></details>
+<details><summary>AI 질문 50개에서 골라 복사하기</summary>
+<p>카드 옆의 복사 버튼으로 질문 한 개를 가져올 수 있다.</p><div id="topics"></div></details>
+<small id="privacy">미션과 오답 수는 이 브라우저에만 저장됩니다. 공용 기기에서는 다른 사람도 볼 수 있습니다. 점수와 진단 응답은 저장하지 않습니다.</small>
+<button id="reset">학습 기록 지우기</button>
+</section><div class="screen" id="notice" role="status"></div>
+<main><article class="paper cover" id="p1">
+<div class="edition"><span>2027학년도　예비 중1</span><span>학습 가이드 + 실천 노트</span></div>
+<h1>꿈을 여는<br>공부의 새벽 <em>2.0</em></h1>
+<p>첫 수업부터 첫 평가까지, 혼자 공부하는 힘을 기르는 60일</p>
+<svg viewBox="0 0 640 555" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fff8e9"/><stop offset=".65" stop-color="#ffd291"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ff623e"/><stop offset="1" stop-color="#ffbc50"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0H640V555H0Z"/>
+<circle cx="334" cy="211" r="156" fill="url(#sun)"/>
+<g fill="none" stroke="#183951" stroke-width="4" stroke-linecap="round"><path d="M81 136q18-3 30 10 7-16 27-20M133 95q11 0 20 7 5-12 18-14M503 49q18-4 29 8 7-18 24-20"/></g>
+<path fill="#efa251" d="M0 233Q92 139 237 225T487 217T640 160V555H0Z"/>
+<path fill="#81bdab" d="M0 173Q81 187 185 245T356 254Q509 170 640 203V555H0Z"/>
+<path fill="#297d78" d="M0 238Q72 194 224 276T444 271Q575 191 640 231V555H0Z"/>
+<path fill="#155063" d="M0 254Q157 224 317 355Q456 253 640 283V555H0Z"/>
+<path fill="#102e45" d="M0 320Q202 293 323 392Q502 305 640 331V555H0Z"/>
+<g fill="#ffcd6a"><path d="M45 397Q208 329 321 415Q451 324 595 395L467 463Q393 431 321 463Q246 430 169 463Z"/></g>
+<path fill="#fff8e9" d="M45 387Q208 318 321 412Q451 317 595 385L467 450Q391 419 321 459Q247 418 169 450Z"/>
+<path fill="#f7dca7" d="M321 412Q451 317 595 385L467 450Q391 419 321 459Z"/>
+<path fill="#fff8e9" d="M321 457Q371 392 464 425L574 354Q411 325 321 412Z"/>
+<path fill="#ffe6b7" d="M321 457Q269 392 178 425L70 354Q232 325 321 412Z"/>
+<path fill="#fff8e9" d="M321 452Q268 372 185 400L108 319Q245 323 321 411Z"/>
+<g fill="#fdf2b1"><path d="M315 339l6-25 6 25 19 6-19 5-6 25-6-25-19-5Z"/><path d="M395 310l4-14 4 14 12 4-12 4-4 15-4-15-10-4Z"/></g>
+</svg>
+<div class="credit">6학년 3반 담임 선생님　 지음</div></article><article id="p2" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">00　이 책을 읽는 길</a><span>예비 중1　 /　 2027</span></header>
+    <h2>어디부터 시작할까?</h2><p>처음 온 학생은 6~8쪽의 여섯 문제를 풀어 보자. 부모님은 101쪽에서 대화를 시작해도 좋다. 아래 장 제목을 누르면 해당 쪽으로 이동한다.</p>
+<nav class="toc"><a style="--accent:#00736b" href="#p3"><strong>01</strong><b>첫 수업을 준비하는 열쇠</b><small>시간표와 세 과목 출발점</small><b>3</b></a><a style="--accent:#ae4a21" href="#p11"><strong>02</strong><b>수행평가의 모든 과정</b><small>기준표 읽기부터 피드백까지</small><b>11</b></a><a style="--accent:#225a9b" href="#p26"><strong>03</strong><b>과목별 공부 실험실</b><small>글, 식, 그래프와 실험</small><b>26</b></a><a style="--accent:#6a4997" href="#p51"><strong>04</strong><b>AI와 함께, 다시 혼자</b><small>힌트 요청과 사실 확인</small><b>51</b></a><a style="--accent:#00736b" href="#p66"><strong>05</strong><b>내 공부를 관찰하는 법</b><small>회상 연습과 오답 분석</small><b>66</b></a><a style="--accent:#ae4a21" href="#p76"><strong>06</strong><b>입학 후 첫 100일</b><small>교실, 관계, 첫 평가</small><b>76</b></a><a style="--accent:#225a9b" href="#p86"><strong>07</strong><b>60일 실천 노트</b><small>하루 한 가지, 다섯 날씩</small><b>86</b></a><a style="--accent:#00736b" href="#p101"><strong>08</strong><b>가족이 함께 읽는 장</b><small>부모 가이드와 참고 자료</small><b>101</b></a><a style="--accent:#6a4997" href="#p111"><strong>09</strong><b>AI 질문 카드 50</b><small>주제별로 골라 쓰는 연습 문장</small><b>111</b></a></nav>
+<aside>먼저 손으로 풀고 아래의 예시와 비교하자. 점수와 실험값은 연습용이다. 학교의 최신 안내를 우선하고, 110쪽에서 근거 자료를 확인하자.</aside>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>002</b></footer></article><article id="p3" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">01　첫 수업을 준비하는 열쇠</a><span>예비 중1　 /　 2027</span></header>
+    <h2>첫 수업에 가져갈 질문 하나</h2><p>아침에 새 교과서 다섯 권을 받아 왔다면 어느 책부터 펼칠까? 내일 시간표를 보고 첫 과목의 차례를 펼쳐 보자. 모르는 단어 하나면 오늘 준비는 충분하다.</p><figure><div class="diagram flow"><div><b>차례 읽기</b></div><div><b>낯선 말 찾기</b></div><div><b>질문 만들기</b></div></div></figure>
+    <p>과학 단원명에서 ‘상태 변화’를 발견했다. ‘얼음이 녹으면 물의 양도 늘어날까?’라고 적었다. 수업이 끝나면 질문 옆에 답과 근거를 적는다.</p><section class="activity"><b>직접 해 보기</b><p>내일 첫 수업의 단원명과 궁금한 점을 한 줄씩 쓰자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>답을 찾을 때 쓴 그림 번호나 실험 장면까지 떠오르면 좋은 질문이다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>003</b></footer></article><article id="p4" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">01　첫 수업을 준비하는 열쇠</a><span>예비 중1　 /　 2027</span></header>
+    <h2>한 주를 거꾸로 설계하기</h2><p>초등학교 때 쓰던 알림장을 중학교에서는 과목별로 나눠 보자. ‘언제까지’와 ‘언제 시작’을 다른 칸에 적으면 준비물이 겹치는 날을 미리 찾을 수 있다.</p><figure><div class="diagram time"><div><b>월</b><span>안내 읽기</span></div><div><b>화</b><span>자료 선택</span></div><div><b>목</b><span>연습</span></div><div><b>금</b><span>발표</span></div></div></figure>
+    <p>금요일 국어 발표에 필요한 책을 화요일에 빌린다. 목요일은 모둠원과 순서만 맞춘다. 수요일에 다른 과목 실습이 잡혀도 준비할 틈이 있다.</p><section class="activity"><b>직접 해 보기</b><p>금요일 과학 수업에 빈 우유갑이 필요하다. 어느 날 무엇을 할까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>월요일에 크기를 확인하고 화요일에 씻어 말린 뒤 목요일 가방에 넣는다. 내 일정에 맞춰 바꿔도 좋다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>004</b></footer></article><article id="p5" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">01　첫 수업을 준비하는 열쇠</a><span>예비 중1　 /　 2027</span></header>
+    <h2>평가계획에서 숫자 네 개 찾기</h2><p>학교알리미에서 학교 이름을 검색하고 ‘교과별(학년별) 교수·학습 및 평가계획’을 찾자. 학교가 수업에서 나눠 준 최신 안내와 학년, 학기, 과목을 대조한다.</p><figure><div class="diagram grid"><div><b>시기</b><span>몇 월 몇 주</span></div><div><b>방법</b><span>실험과 발표</span></div><div><b>반영비율</b><span>학기 성적의 몇 %</span></div><div><b>기준</b><span>무엇을 보여 줄까</span></div></div></figure>
+    <p>2026년 공시 기준은 4월과 9월이다. 입학 전에 보이는 전년도 자료는 연습용으로만 쓰고, 새 계획이 나오면 바꿔 적는다.</p><section class="activity"><b>직접 해 보기</b><p>평가 날짜, 준비 시작일, 반영 비율, 평가 요소 수를 찾아 한 줄 표로 옮기자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>반영 비율이 없는 활동이라면 ‘해당 없음’으로 두고 선생님이 관찰할 행동을 적자.</p></div><small class="source">참고　<a href="https://www.schoolinfo.go.kr/si/pi/pnsipi_a01_l0.do?searchYear=2026" target="_blank" rel="noopener noreferrer">학교알리미 · 2026년 공시 항목과 시기 ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>005</b></footer></article><article id="p6" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">01　첫 수업을 준비하는 열쇠</a><span>예비 중1　 /　 2027</span></header>
+    <h2>국어 출발점  /  근거가 있는 문장</h2><p>짧은 글을 읽고 덮어 보자. ‘화요일에 도서관은 창가에 의자 네 개를 더 놓았다. 수요일 점심에는 그 의자가 모두 찼다. 사서는 다음 주에도 이용 수를 세기로 했다.’</p><figure><div class="diagram pair"><div><b>관찰</b><span>빈자리가 없었다</span></div><div><b>추측</b><span>모든 학생이 창가를 좋아한다</span></div></div></figure>
+    <p>첫 문장은 수요일 점심의 관찰로 확인할 수 있다. 두 번째 문장을 확인하려면 자리가 남아 있을 때의 선택이나 학생 의견도 필요하다.</p><section class="activity"><b>직접 해 보기</b><p>① 의자를 놓은 요일은? ② ‘의자를 늘리자 독서량이 늘었다’고 말할 수 있을까? 이유도 쓰자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>① 화요일. ② 읽은 양을 비교한 기록이 없다. 사실 찾기가 어려우면 26쪽, 근거가 어려우면 28쪽으로 가자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>006</b></footer></article><article id="p7" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">01　첫 수업을 준비하는 열쇠</a><span>예비 중1　 /　 2027</span></header>
+    <h2>수학 출발점  /  부호와 크기</h2><p>영하 2도에 시작한 하루, 점심에 기온이 5도 올랐다. 처음 위치와 움직인 방향을 나누어 생각해 보자. 시작점이 음수여도 오른쪽으로 갈 수 있다.</p><figure><svg role="img" aria-label="-2에서 3까지 오른쪽으로 5칸" viewBox="0 0 520 160"><path d="M16 91H504" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M30 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="30" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">-5</text><path d="M76 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="76" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">-4</text><path d="M122 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="122" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">-3</text><path d="M168 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="168" y="123" fill="#d54d2b" font-size="17" text-anchor="middle" font-weight="700">-2</text><path d="M214 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="214" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">-1</text><path d="M260 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="260" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">0</text><path d="M306 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="306" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">1</text><path d="M352 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="352" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">2</text><path d="M398 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="398" y="123" fill="#d54d2b" font-size="17" text-anchor="middle" font-weight="700">3</text><path d="M444 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="444" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">4</text><path d="M490 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="490" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">5</text><circle cx="168" cy="91" r="7" fill="#007970"/><circle cx="398" cy="91" r="7" fill="#d54d2b"/><path d="M168 81V53H398v25m-7 -8l7 8 7 -8" stroke="#d54d2b" stroke-width="3" stroke-dasharray="none" fill="none"/><text x="283.0" y="39" fill="#d54d2b" font-size="22" text-anchor="middle" font-weight="700">+5</text></svg></figure>
+    <p>−2에서 오른쪽으로 두 칸 가면 0이다. 전체 다섯 칸 중 세 칸이 남으므로 도착점은 +3이다. 출발점은 이동 횟수에 넣지 않는다.</p><section class="activity"><b>직접 해 보기</b><p>① −3과 −1 중 더 큰 수는? ② +2에서 5만큼 왼쪽으로 가면? 손가락으로 짚어 보자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>① 오른쪽의 −1. ② 2 − 5 = −3. 수의 크기와 이동이 섞이면 30~31쪽에서 다시 연습하자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>007</b></footer></article><article id="p8" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">01　첫 수업을 준비하는 열쇠</a><span>예비 중1　 /　 2027</span></header>
+    <h2>영어 출발점  /  누가 무엇을 할까</h2><p>두 문장을 읽자. Mina walks to school. Her friends ride bikes. 누가 움직이는지 먼저 찾고, 그 사람의 행동에 밑줄을 긋는다.</p><figure><div class="diagram pair"><div><b>한 사람</b><span>Mina walks</span></div><div><b>여러 사람</b><span>Her friends ride</span></div></div></figure>
+    <p>현재의 습관을 말할 때 주어가 3인칭 단수라면 일반동사에 흔히 -s를 붙인다. friends 끝의 s는 여러 명을 뜻한다. 같은 글자가 다른 일을 한다.</p><section class="activity"><b>직접 해 보기</b><p>① Her friends의 이동 방법은? ② Mina and Jun (walk / walks) together. 알맞은 말을 고르자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>① 자전거. ② 두 사람이므로 walk. 주어 표시가 어렵다면 36쪽, 문장을 이어 읽기 어렵다면 38쪽을 보자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>008</b></footer></article><article id="p9" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">01　첫 수업을 준비하는 열쇠</a><span>예비 중1　 /　 2027</span></header>
+    <h2>내게 맞는 첫 일주일</h2><p>앞의 세 과목은 과목별 두 문제다. 맞힌 개수보다 어느 순간 멈췄는지가 중요하다. 맞혔어도 설명이 어려운 문제에는 별을 그려 두자.</p><figure><div class="diagram steps"><div><b>0개</b><span>예시를 보고 다시 그리기</span></div><div><b>1개</b><span>틀린 조건만 바꿔 풀기</span></div><div><b>2개</b><span>친구에게 이유 설명하기</span></div></div></figure>
+    <p>예를 들어 국어 2개, 수학 1개, 영어 0개라면 월·수에는 영어 문장에 표시하고 화·목에는 수직선을 그린다. 금요일에는 국어 근거를 말로 설명한다.</p><section class="activity"><b>직접 해 보기</b><p>한 과목을 골라 요일, 행동, 확인 방법을 정하자. 기간은 일주일이면 충분하다.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>비슷한 새 문제를 풀어 다음 주 계획을 다시 고른다. 여섯 문제로 실력이나 진로를 판정할 수는 없다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>009</b></footer></article><article id="p10" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">01　첫 수업을 준비하는 열쇠</a><span>예비 중1　 /　 2027</span></header>
+    <h2>자유학기에도 배움은 남는다</h2><p>자유학기에는 참여형 수업에서 배운 과정과 변화가 중요하다. 시작 학기와 활동은 입학할 학교 안내를 살펴보자. ‘1년 내내 시험이 없다’고 짐작하면 계획이 어긋난다.</p><figure><div class="diagram pair"><div><b>주제선택</b><span>학교 소음 지도 그리기</span></div><div><b>진로 탐색</b><span>음향 기사에게 질문하기</span></div></div></figure>
+    <p>인천의 2027학년도 안내는 1학년 1학기에 두 활동 영역을 합해 102시간 이상 편성한다. 지역 사례이므로 우리 학교 운영표와 대조하자.</p><section class="activity"><b>직접 해 보기</b><p>체험 후 기억할 장면 하나를 고르고, 그때 내 생각이 어떻게 바뀌었는지 적자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>‘시끄러웠다’에서 한 걸음 더 가자. ‘같은 장소도 시간에 따라 달라서 측정 시간을 맞췄다’처럼 바뀐 행동이 보이면 좋다.</p></div><small class="source">참고　<a href="https://www.ice.go.kr/upload/ice/na/bbs_1671/2026/10/b78a3c2ebc7b4e13aca7b6108c09a721.pdf#page=24" target="_blank" rel="noopener noreferrer">인천교육청 · 2027학년도 중학교 교육과정 편성·운영 도움자료 ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>010</b></footer></article><article id="p11" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>수행평가에서 관찰하는 것</h2><p>과학 시간에 두 모둠이 같은 결론을 냈다. 한 모둠만 측정 과정을 기록했다. 결론이 같아도 어떤 근거를 거쳤는지 설명할 수 있는 정도는 다르다.</p><figure><div class="diagram flow"><div><b>조건 정하기</b></div><div><b>과정 남기기</b></div><div><b>근거로 설명</b></div></div></figure>
+    <p>수행평가는 수업 중 실시하는 것이 원칙이다. 집에서 만들어 온 결과물을 그대로 채점하는 과제형 수행평가는 금지된다. 집에서는 개념을 익히고 수업에서 직접 해 볼 준비를 하자.</p><section class="activity"><b>직접 해 보기</b><p>그래프 그리기 평가 전날, 집에서 해 볼 연습 한 가지를 고르자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>다른 연습 자료로 축과 단위를 표시해 본다. 실제 평가물은 교사가 정한 시간과 방법에 따라 작성한다.</p></div><small class="source">참고　<a href="https://star.moe.go.kr/web/contents/m30103.do?id=113843&amp;schM=view" target="_blank" rel="noopener noreferrer">교육부 학교생활기록부 종합지원센터 · 과제형 평가 (2026) ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>011</b></footer></article><article id="p12" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>환산 점수는 한 번만 계산하기</h2><p>가상의 수학 과목에서 지필 두 번을 각 30%, 수행을 40% 반영한다. 지필은 각각 100점 만점이고 수행은 이미 40점 만점으로 환산돼 있다.</p><figure><svg role="img" aria-label="지필 57과 수행 32의 합은 89, 지필 51.6과 수행 40의 합은 91.6" viewBox="0 0 520 160"><rect x="16" y="12" width="420" height="36" rx="4" fill="#c6ded7"/><rect x="16" y="12" width="239.4" height="36" rx="0" fill="#007970"/><rect x="255.4" y="12" width="134.4" height="36" rx="0" fill="#f6b54f"/><text x="135.7" y="36" fill="white" font-size="17" text-anchor="middle" font-weight="700">지필 57</text><text x="322.6" y="36" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">수행 32</text><text x="474" y="37" fill="#142e46" font-size="21" text-anchor="middle" font-weight="700">89</text><rect x="16" y="88" width="420" height="36" rx="4" fill="#c6ded7"/><rect x="16" y="88" width="216.72000000000003" height="36" rx="0" fill="#007970"/><rect x="232.72000000000003" y="88" width="168.0" height="36" rx="0" fill="#f6b54f"/><text x="124.36000000000001" y="112" fill="white" font-size="17" text-anchor="middle" font-weight="700">지필 51.6</text><text x="316.72" y="112" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">수행 40</text><text x="474" y="113" fill="#142e46" font-size="21" text-anchor="middle" font-weight="700">91.6</text><text x="260" y="151" fill="#142e46" font-size="15" text-anchor="middle" font-weight="700">100점 기준  /  가상 사례</text></svg></figure>
+    <p>두 지필에서 95점씩 받은 학생은 28.5 + 28.5 = 57점을 얻는다. 수행에서 8점이 깎였다면 32점을 더해 89점이다. 32점에 0.4를 또 곱하지 않는다.</p><section class="activity"><b>직접 해 보기</b><p>지필에서 각각 86점, 수행에서 40점을 받으면 몇 점일까? 두 학생의 차이도 구하자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>25.8 + 25.8 + 40 = 91.6점. 차이는 2.6점이다. 이 비율은 계산 연습용이며 학교별 실제 기준은 다를 수 있다.</p></div><small class="source">참고　<a href="https://www.pen.go.kr/upload/dep07/na/bbs_2629/ntt_1164293/doc_0f52v747a%3D62v10%3D4evfa%3Dbav22%3D210av4340vd5c3_v1958.pdf#page=10" target="_blank" rel="noopener noreferrer">부산교육청 · 2026학년도 중학교 학업성적관리 시행지침 ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>012</b></footer></article><article id="p13" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>채점 기준표를 내 말로 옮기기</h2><p>루브릭은 평가 요소와 각 수준에서 기대하는 행동을 정리한 표다. 명사를 동사로 바꾸면 제출 전에 확인할 일을 찾기 쉽다.</p><figure><div class="diagram steps"><div><b>주장 2점</b><span>첫 문장에 입장을 쓴다</span></div><div><b>근거 4점</b><span>자료 두 곳을 인용한다</span></div><div><b>연결 4점</b><span>자료가 주장을 뒷받침하는 이유를 쓴다</span></div></div></figure>
+    <p>위 표는 10점짜리 연습 예시다. ‘자료 두 개를 썼으니 끝’이라고 생각했다면 마지막 줄을 읽자. 두 자료와 주장을 잇는 설명이 따로 필요하다.</p><section class="activity"><b>직접 해 보기</b><p>‘시각 자료의 정확성’이라는 항목을 내가 확인할 수 있는 두 행동으로 바꾸자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>‘그래프 양쪽 축에 단위를 썼다’, ‘표의 값과 막대 끝을 대조했다’처럼 직접 확인할 행동이면 된다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>013</b></footer></article><article id="p14" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>주장을 먼저 꺼내는 네 문장</h2><p>PREP는 의견, 이유, 예시, 의견 재확인 순서로 말하는 틀이다. 모든 글이 같은 틀을 따를 필요는 없다. 입장을 짧게 밝혀야 할 때 써 보자.</p><figure><div class="diagram time"><div><b>의견</b></div><div><b>이유</b></div><div><b>사례</b></div><div><b>제안</b></div></div></figure>
+    <p>‘점심에 도서관을 열자. 수업 뒤에는 버스를 타야 하는 친구가 많다. 우리 모둠 네 명 중 세 명이 수업 직후 귀가한다. 일단 수요일 점심에 시범 운영하자.’ 가상의 토론 예시다.</p><section class="activity"><b>직접 해 보기</b><p>모둠 네 명을 조사하고 ‘우리 학교 학생 대부분’이라고 결론 내려도 되는지 설명하자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>모둠과 학교 전체는 범위가 다르다. 범위를 좁혀 말하거나 여러 학급에서 의견을 더 받아야 한다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>014</b></footer></article><article id="p15" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>과학 실험의 조건 맞추기</h2><p>어느 컵에서 얼음이 빨리 녹을까? 컵의 재질을 알아보려면 얼음의 질량과 처음 온도, 컵 모양, 주변 온도를 최대한 같게 둔다.</p><figure><svg role="img" aria-label="같은 크기 얼음을 담은 종이컵과 금속 컵" viewBox="0 0 520 160"><path d="M79 18l16 94h94l16-94" stroke="#142e46" stroke-width="3" stroke-dasharray="none" fill="#f6b54f"/><rect x="119" y="61" width="46" height="48" rx="8" fill="#fcfffe"/><text x="142" y="91" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">얼음</text><text x="142" y="145" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">종이컵</text><path d="M315 18l16 94h94l16-94" stroke="#142e46" stroke-width="3" stroke-dasharray="none" fill="#c6ded7"/><rect x="355" y="61" width="46" height="48" rx="8" fill="#fcfffe"/><text x="378" y="91" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">얼음</text><text x="378" y="145" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">금속 컵</text></svg></figure>
+    <p>일부러 바꾸는 조건을 조작 변인, 결과로 재는 값을 종속 변인, 같게 유지할 것을 통제 변인이라고 한다. 컵마다 다른 크기의 얼음을 넣으면 원인이 섞인다.</p><section class="activity"><b>직접 해 보기</b><p>결과를 ‘얼음이 다 녹는 시간’으로 정했다. 시간을 재기 시작하고 끝낼 순간을 한 문장으로 정하자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>같은 시각에 얼음을 넣고 마지막 얼음 조각이 보이지 않을 때까지 초 단위로 잰다. 관찰 간격도 통일한다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>015</b></footer></article><article id="p16" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>모둠 발표에서 내 기여 남기기</h2><p>이름 옆에 ‘자료 조사’만 적으면 친구가 어떤 도움을 받았는지 알기 어렵다. 내가 고친 자료 하나를 정하고, 고치기 전후를 나란히 둔다.</p><figure><div class="diagram pair"><div><b>처음</b><span>몇 명인지 숫자만 표시</span></div><div><b>수정</b><span>질문과 응답자 수 추가</span></div></div></figure>
+    <p>‘나는 설문 그래프 아래에 응답자 24명과 복수 선택 가능이라는 문구를 넣었다. 그래서 막대의 합이 24를 넘는 이유를 설명할 수 있었다.’</p><section class="activity"><b>직접 해 보기</b><p>발표자, 기록자, 자료 담당 중 하나를 골라 다음 시간에 남길 흔적을 적자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>‘발표자라면 받은 질문과 대답 한 쌍’처럼 수업에서 실제로 만든 흔적을 남긴다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>016</b></footer></article><article id="p17" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>영어로 1분을 채우는 장면 세 개</h2><p>말하기 연습을 할 때는 소리 내어 시간을 재자. 세 부분에 같은 시간을 줄 필요는 없다. 주제 설명에 필요한 부분을 넉넉히 둔다.</p><figure><div class="bar"><b>도입</b><i style="width:28.57%"></i><strong>10</strong></div><div class="bar"><b>경험</b><i style="width:100.00%"></i><strong>35</strong></div><div class="bar"><b>마무리</b><i style="width:42.86%"></i><strong>15</strong></div></figure>
+    <p>My favorite place is the library. I read comics there with my sister. We take turns reading aloud. 이 세 문장을 뼈대로 언제, 왜, 어떤 책인지 덧붙인다. 그래프 단위는 초다.</p><section class="activity"><b>직접 해 보기</b><p>경험 부분에 들어갈 내 문장 두 개를 더하고 녹음 없이 시계로 시간을 재자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>목표 시간을 넘기면 같은 뜻의 표현부터 줄인다. 발표 시간과 메모 허용 여부는 수업 안내에 맞춘다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>017</b></footer></article><article id="p18" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>보고서의 자료에 주소 달기</h2><p>누군가 내가 쓴 근거를 다시 찾으려면 무엇이 필요할까? 웹페이지의 기관명과 글 제목, 게시일, 주소를 적고 읽은 날짜도 남긴다.</p><figure><div class="diagram steps"><div><b>본문</b><span>어떤 주장을 뒷받침했나</span></div><div><b>출처</b><span>누가 언제 발표했나</span></div><div><b>위치</b><span>어느 쪽이나 표에서 찾았나</span></div></div></figure>
+    <p>‘자유학기 활동은 두 영역이다’라는 문장을 썼다면 인천교육청의 2027학년도 중학교 교육과정 편성·운영 도움자료 중 자유학기제 표를 다시 연다. 적용 지역도 쓴다.</p><section class="activity"><b>직접 해 보기</b><p>교과서 그림을 다시 그릴 때 출처 한 줄을 어떻게 쓸까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>실제 책의 저자나 출판사, 과목명, 발행 연도, 쪽, 그림 번호와 ‘재구성’ 표시를 남긴다.</p></div><small class="source">참고　<a href="https://www.ice.go.kr/upload/ice/na/bbs_1671/2026/10/b78a3c2ebc7b4e13aca7b6108c09a721.pdf#page=24" target="_blank" rel="noopener noreferrer">인천교육청 · 2027학년도 중학교 교육과정 편성·운영 도움자료 ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>018</b></footer></article><article id="p19" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>AI를 켜기 전에 보는 신호등</h2><p>수행평가에서는 교사가 정한 범위가 우선이다. 같은 도구로 질문을 받는 일과 글 전체를 작성하게 하는 일은 구분해야 한다.</p><figure><svg role="img" aria-label="스스로 연습, 교사에게 질문, 금지된 사용 멈춤" viewBox="0 0 520 160"><circle cx="100" cy="53" r="30" fill="#007970"/><text x="100" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">혼자 연습</text><circle cx="260" cy="53" r="30" fill="#f6b54f"/><text x="260" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">허용 여부 묻기</text><circle cx="420" cy="53" r="30" fill="#d54d2b"/><text x="420" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">금지 시 멈춤</text></svg></figure>
+    <p>선생님이 ‘맞춤법 확인만 가능’이라고 안내했다. 이때 문단을 새로 써 달라고 하면 허용 범위를 벗어난다. 맞춤법을 고쳤더라도 요구한 방식에 따라 도구와 사용 과정을 적는다.</p><section class="activity"><b>직접 해 보기</b><p>‘번역은 가능하지만 문장 생성은 금지’라면 내가 하려는 요청을 어떻게 설명하고 확인할까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>“제가 쓴 문장의 단어 뜻만 확인해도 되나요?”처럼 요청을 구체적으로 묻는다. 대답을 듣기 전에는 사용을 미룬다.</p></div><small class="source">참고　<a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&amp;boardSeq=104984&amp;lev=0&amp;m=020402&amp;opType=N&amp;page=3&amp;s=moe&amp;searchType=null&amp;statusYN=W" target="_blank" rel="noopener noreferrer">교육부 · 수행평가 시 인공지능 활용 관리 방안 (2025) ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>019</b></footer></article><article id="p20" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>내가 한 일과 AI가 한 일</h2><p>과제에서 허용된 도움을 받았다면 결과가 만들어진 순서를 남기자. 교사가 양식을 제공했다면 그 양식이 우선이다.</p><figure><div class="diagram grid"><div><b>도구</b><span>제품명과 사용 날짜</span></div><div><b>목적</b><span>문법 피드백</span></div><div><b>검토</b><span>교과서 예문 대조</span></div><div><b>수정</b><span>내가 바꾼 단어</span></div></div></figure>
+    <p>기록 예시. ‘문법 점검을 허용받아 ChatGPT에 주어와 동사가 어울리는지 물었다. 교과서 예문을 확인한 다음 She play를 She plays로 직접 고쳤다.’</p><section class="activity"><b>직접 해 보기</b><p>AI가 제안했지만 채택하지 않은 부분과 이유를 한 줄 적자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>‘배우지 않은 표현을 추천해서 원래 쓰던 쉬운 동사를 유지했다.’ 선택 이유가 있어야 내 판단이 드러난다.</p></div><small class="source">참고　<a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&amp;boardSeq=104984&amp;lev=0&amp;m=020402&amp;opType=N&amp;page=3&amp;s=moe&amp;searchType=null&amp;statusYN=W" target="_blank" rel="noopener noreferrer">교육부 · 수행평가 시 인공지능 활용 관리 방안 (2025) ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>020</b></footer></article><article id="p21" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>토론할 때 반론을 받아 적는 법</h2><p>찬성과 반대가 부딪칠 때 상대의 조건을 먼저 확인하면 더 좋은 대안을 만들 수 있다. 도서관 연장 운영을 놓고 토론해 보자.</p><figure><div class="diagram flow"><div><b>요점 되묻기</b></div><div><b>공통점 확인</b></div><div><b>조건 바꾸기</b></div></div></figure>
+    <p>“선생님이 남아야 해서 매일 열기는 어렵다는 말이지? 우리 둘 다 독서 시간이 필요하다고 봐. 그럼 수요일 점심 한 번부터 시작하면 어떨까?”</p><section class="activity"><b>직접 해 보기</b><p>상대가 ‘점심에는 밥 먹을 시간도 부족해’라고 했다. 요점을 되묻는 문장을 쓰자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>“이동 시간 때문에 이용할 수 있는 친구가 적을까 봐 걱정하는 거야?” 상대가 답할 여지를 남긴다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>021</b></footer></article><article id="p22" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>실습 순서에 이유 붙이기</h2><p>기술·가정 시간에 종이 상자를 만든다. 접는 선과 자르는 선을 구분해 그리면 모양이 뒤집혀도 다음 행동을 찾을 수 있다.</p><figure><svg role="img" aria-label="가로로 네 칸, 둘째 칸 위아래에 한 칸씩 있는 전개도" viewBox="0 0 520 160"><path d="M165 56h47V9h47v47h94v47h-94v47h-47v-47h-47Z" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="#fbe3b8"/><path d="M212 56h47v47h-47ZM306 56v47" stroke="#d54d2b" stroke-width="2" stroke-dasharray="4 4" fill="none"/><text x="188" y="86" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">1</text><text x="235" y="86" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">2</text><text x="282" y="86" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">3</text><text x="329" y="86" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">4</text></svg></figure>
+    <p>실선은 바깥 윤곽이고 점선은 접는 선이다. 완성 모양을 머릿속으로 접어 보고 마주 보는 두 면에 같은 표시를 한다. 수업에서 제시한 도면 기호가 있다면 그것을 따른다.</p><section class="activity"><b>직접 해 보기</b><p>그림의 가운데 가로줄에서 왼쪽부터 1, 2, 3, 4라고 하자. 2번과 마주 보는 면은?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>4번이다. 2번을 바닥으로 두면 1번과 3번이 양옆으로 서고 4번이 덮개가 된다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>022</b></footer></article><article id="p23" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>코드를 실행하기 전에 예상하기</h2><p>입력에 따라 결과가 바뀌는 프로그램은 경계에서 확인하자. ‘점수가 80 이상이면 통과’에서 80을 포함하는지가 핵심이다.</p><figure><div class="diagram steps"><div><b>79점</b><span>통과 조건에 모자람</span></div><div><b>80점</b><span>경계값도 포함</span></div><div><b>81점</b><span>통과 조건을 넘음</span></div></div></figure>
+    <p>조건을 score &gt; 80으로 쓰면 80점이 빠진다. score &gt;= 80으로 바꾸고 세 입력을 모두 시험한다. 같은 방식으로 블록 코딩의 비교 기호도 확인할 수 있다.</p><section class="activity"><b>직접 해 보기</b><p>나이가 13 미만이면 별도 안내를 표시한다. 어떤 나이 세 개를 시험할까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>12, 13, 14를 넣는다. 12에서만 안내가 뜬다. 실제 개인정보 없이 임의의 숫자를 사용하자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>023</b></footer></article><article id="p24" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>예체능 연습을 기록하는 법</h2><p>음악, 미술, 체육의 평가는 과제마다 다르다. 이번에 관찰할 한 가지를 정하면 연습 전후가 보인다. 리듬 수업에서 네 박자를 두 번 쳐 보자.</p><figure><svg role="img" aria-label="네 박자씩 두 묶음, 첫 박에 강조" viewBox="0 0 520 160"><circle cx="50" cy="69" r="24" fill="#d54d2b"/><text x="50" y="122" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">1</text><circle cx="110" cy="69" r="14" fill="#007970"/><text x="110" y="122" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">2</text><circle cx="170" cy="69" r="14" fill="#007970"/><text x="170" y="122" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">3</text><circle cx="230" cy="69" r="14" fill="#007970"/><text x="230" y="122" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">4</text><circle cx="290" cy="69" r="24" fill="#d54d2b"/><text x="290" y="122" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">1</text><circle cx="350" cy="69" r="14" fill="#007970"/><text x="350" y="122" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">2</text><circle cx="410" cy="69" r="14" fill="#007970"/><text x="410" y="122" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">3</text><circle cx="470" cy="69" r="14" fill="#007970"/><text x="470" y="122" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">4</text></svg></figure>
+    <p>첫 연습에서는 모든 박을 같은 간격으로 두드린다. 두 번째는 첫 박만 강하게 친다. 강하게 치는 순간 박자가 빨라지지 않았는지 친구에게 듣고 표시를 부탁한다.</p><section class="activity"><b>직접 해 보기</b><p>미술에서 명암을 연습한다면 전후 비교를 위해 어떤 그림 두 장을 남길까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>같은 물체를 같은 방향에서 그린 두 장을 남기고 밝은 면에서 어두운 면으로 넘어가는 경계를 비교한다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>024</b></footer></article><article id="p25" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">02　수행평가의 모든 과정</a><span>예비 중1　 /　 2027</span></header>
+    <h2>피드백을 다음 행동으로 바꾸기</h2><p>‘근거가 부족함’이라는 메모를 받고 바로 글 전체를 지울 필요는 없다. 어느 문장이 설명을 더 필요로 하는지 찾아 작은 수정을 먼저 시도한다.</p><figure><div class="diagram pair"><div><b>초안</b><span>운동장이 가장 덥다</span></div><div><b>수정</b><span>정오의 세 장소 중 운동장 기온이 가장 높았다</span></div></div></figure>
+    <p>측정 예시가 운동장 30도, 그늘 27도, 교실 26도라면 고친 문장에는 관측 범위가 담겨 있다. 날짜와 온도계 위치까지 넣으면 다시 비교하기 쉽다.</p><section class="activity"><b>직접 해 보기</b><p>선생님의 ‘단위 확인’이라는 메모를 다음 과제에서 쓸 질문으로 바꾸자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>‘표의 열 이름과 그래프 축에 같은 단위를 표시했나?’처럼 확인할 위치를 적는다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>025</b></footer></article><article id="p26" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>국어  /  한 문단에서 중심 찾기</h2><p>‘운동장에 나무를 심었다. 한낮에는 벤치에 그늘이 생겼다. 비가 오면 빗방울이 잎에 머물다가 땅에 떨어졌다.’ 세 문장을 모두 품는 제목을 정해 보자.</p><figure><div class="diagram flow"><div><b>나무 심기</b></div><div><b>그늘과 빗방울</b></div><div><b>달라진 운동장</b></div></div></figure>
+    <p>‘벤치가 시원해졌다’는 두 번째 문장에만 맞는다. ‘나무를 심은 뒤 달라진 운동장’은 서로 다른 두 장면을 모두 설명한다.</p><section class="activity"><b>직접 해 보기</b><p>두 번째 문장과 세 번째 문장을 잇는 말을 하나 골라 넣어 보자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>‘또한’처럼 새로운 사례를 덧붙이는 말이 알맞다. ‘그래서’는 그늘이 생겨 빗방울이 머물렀다는 다른 뜻이 된다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>026</b></footer></article><article id="p27" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>국어  /  단어의 뜻을 문맥으로 좁히기</h2><p>‘물이 부족해지자 마을에서는 공동 우물 사용을 제한했다. 하루에 한 집당 두 통까지만 길을 수 있었다.’ 모르는 말 뒤에 단서가 숨어 있다.</p><figure><div class="diagram pair"><div><b>제한했다</b><span>범위를 정했다</span></div><div><b>금지했다</b><span>하지 못하게 했다</span></div></div></figure>
+    <p>두 통은 허용된다. 아무도 물을 길을 수 없는 상황과 구분한다. 낱말을 쉬운 말로 바꾼 뒤 뒤 문장이 여전히 맞는지 읽어 보자.</p><section class="activity"><b>직접 해 보기</b><p>‘우물 사용을 금지했다’가 맞도록 다음 문장을 바꿔 쓰자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>‘수질 검사가 끝날 때까지 누구도 물을 길을 수 없었다.’ 허용되는 양이 달라진 점을 짚어 보자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>027</b></footer></article><article id="p28" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>국어  /  세 줄 요약에서 의견 분리하기</h2><p>‘학생회는 일주일 동안 복도에서 떨어진 종이를 모았다. 월요일 12장, 수요일 7장, 금요일 5장을 주웠다.’ 관찰한 사실과 원인에 대한 생각을 구분해 읽자.</p><figure><div class="bar"><b>월</b><i style="width:100.00%"></i><strong>12</strong></div><div class="bar"><b>수</b><i style="width:58.33%"></i><strong>7</strong></div><div class="bar"><b>금</b><i style="width:41.67%"></i><strong>5</strong></div></figure>
+    <p>첫 줄에 조사 대상, 둘째 줄에 눈에 띄는 변화, 셋째 줄에는 더 확인할 점을 쓴다. 화요일과 목요일 수치는 제시되지 않았으니 매일 줄었다고 쓰지 않는다.</p><section class="activity"><b>직접 해 보기</b><p>월요일과 금요일의 차이를 구하고 ‘포스터 때문에 줄었다’는 결론을 검토하자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>7장 차이다. 포스터를 언제 붙였는지, 다른 조건이 달라졌는지 알 수 없어 원인은 아직 열어 둔다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>028</b></footer></article><article id="p29" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>문학  /  마음을 짐작한 근거</h2><p>‘민아는 새 교실 앞에서 시간표를 세 번 펼쳤다. 문 안에서 이름을 불러 주자 가방끈을 놓고 웃었다.’ 행동이 달라지는 지점에 표시하자.</p><figure><div class="diagram pair"><div><b>이름을 듣기 전</b><span>시간표를 다시 본다</span></div><div><b>들은 뒤</b><span>손을 풀고 웃는다</span></div></div></figure>
+    <p>‘처음에는 긴장했지만 아는 사람을 만나 안심했을 것 같다.’는 해석이다. 등장인물의 행동 두 개가 해석을 뒷받침한다.</p><section class="activity"><b>직접 해 보기</b><p>마지막이 ‘가방끈을 더 세게 쥐었다’로 바뀌면 어떤 해석이 가능할까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>이름이 불려 오히려 부담을 느꼈다는 해석도 가능하다. 대답이 달라도 글에서 단서를 찾았다면 이유를 들어 보자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>029</b></footer></article><article id="p30" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>수학  /  음수의 위치</h2><p>0은 기준점이다. 기온에서는 0도, 건물에서는 기준 층을 약속해 위와 아래를 표시할 수 있다. 수직선의 오른쪽에는 더 큰 수가 놓인다.</p><figure><svg role="img" aria-label="-4에서 -1까지 오른쪽으로 3칸" viewBox="0 0 520 160"><path d="M16 91H504" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M30 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="30" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">-5</text><path d="M76 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="76" y="123" fill="#d54d2b" font-size="17" text-anchor="middle" font-weight="700">-4</text><path d="M122 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="122" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">-3</text><path d="M168 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="168" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">-2</text><path d="M214 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="214" y="123" fill="#d54d2b" font-size="17" text-anchor="middle" font-weight="700">-1</text><path d="M260 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="260" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">0</text><path d="M306 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="306" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">1</text><path d="M352 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="352" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">2</text><path d="M398 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="398" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">3</text><path d="M444 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="444" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">4</text><path d="M490 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="490" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">5</text><circle cx="76" cy="91" r="7" fill="#007970"/><circle cx="214" cy="91" r="7" fill="#d54d2b"/><path d="M76 81V53H214v25m-7 -8l7 8 7 -8" stroke="#d54d2b" stroke-width="3" stroke-dasharray="none" fill="none"/><text x="145.0" y="39" fill="#d54d2b" font-size="22" text-anchor="middle" font-weight="700">+3</text></svg></figure>
+    <p>−4에서 −1까지 오른쪽으로 세 칸이다. −4는 0에서 더 멀지만 수로는 더 작다. 기준점에서 떨어진 거리를 절댓값이라고 한다.</p><section class="activity"><b>직접 해 보기</b><p>−3과 +2 중 더 큰 수와 절댓값이 더 큰 수를 따로 적자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>수는 +2가 더 크고 절댓값은 −3의 절댓값 3이 더 크다. ‘오른쪽’과 ‘먼 쪽’을 나누어 표시하자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>030</b></footer></article><article id="p31" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>수학  /  빼는 수가 음수라면</h2><p>어제 기온은 −3도, 오늘은 +1도다. 어제에서 오늘까지 얼마나 올랐는지 구하려면 오늘 기온에서 어제 기온을 뺀다.</p><figure><svg role="img" aria-label="-3에서 1까지 오른쪽으로 4칸" viewBox="0 0 520 160"><path d="M16 91H504" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M30 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="30" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">-5</text><path d="M76 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="76" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">-4</text><path d="M122 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="122" y="123" fill="#d54d2b" font-size="17" text-anchor="middle" font-weight="700">-3</text><path d="M168 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="168" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">-2</text><path d="M214 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="214" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">-1</text><path d="M260 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="260" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">0</text><path d="M306 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="306" y="123" fill="#d54d2b" font-size="17" text-anchor="middle" font-weight="700">1</text><path d="M352 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="352" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">2</text><path d="M398 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="398" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">3</text><path d="M444 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="444" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">4</text><path d="M490 84v14" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="490" y="123" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">5</text><circle cx="122" cy="91" r="7" fill="#007970"/><circle cx="306" cy="91" r="7" fill="#d54d2b"/><path d="M122 81V53H306v25m-7 -8l7 8 7 -8" stroke="#d54d2b" stroke-width="3" stroke-dasharray="none" fill="none"/><text x="214.0" y="39" fill="#d54d2b" font-size="22" text-anchor="middle" font-weight="700">+4</text></svg></figure>
+    <p>1 − (−3) = 1 + 3 = 4. 수직선에서는 −3부터 0까지 세 칸, 0부터 1까지 한 칸이다. 양쪽 계산이 같은지 확인한다.</p><section class="activity"><b>직접 해 보기</b><p>어제가 −1도이고 오늘이 −4도면 변화량은? 변화 방향을 말로 쓰자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>−4 − (−1) = −3. 3도 내려갔다. 기온 자체와 며칠 사이의 변화량은 다른 질문이다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>031</b></footer></article><article id="p32" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>수학  /  분수의 덧셈을 그림으로</h2><p>같은 크기의 빵을 두고 반 조각과 3분의 1조각을 더한다. 조각 수를 세려면 한 조각의 크기를 먼저 맞춰야 한다.</p><figure><svg role="img" aria-label="6등분한 빵에서 3칸과 2칸을 합하면 5칸" viewBox="0 0 520 160"><rect x="35" y="33" width="70" height="65" rx="6" fill="#007970"/><rect x="111" y="33" width="70" height="65" rx="6" fill="#007970"/><rect x="187" y="33" width="70" height="65" rx="6" fill="#007970"/><rect x="263" y="33" width="70" height="65" rx="6" fill="#f6b54f"/><rect x="339" y="33" width="70" height="65" rx="6" fill="#f6b54f"/><rect x="415" y="33" width="70" height="65" rx="6" fill="#c6ded7"/><text x="146" y="134" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">1/2 = 3/6</text><text x="336" y="134" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">1/3 = 2/6</text><text x="450" y="134" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">1/6</text></svg></figure>
+    <p>반은 6분의 3, 3분의 1은 6분의 2다. 여섯 칸 중 다섯 칸을 채웠으니 5/6이다. 두 분모를 더해 2/5라고 쓰면 원래 반보다 작아진다.</p><section class="activity"><b>직접 해 보기</b><p>같은 크기의 빵 1/4과 1/2을 더하면 얼마일까? 네 칸으로 그리자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>1/4 + 2/4 = 3/4. 1/2보다 크고 1보다 작은지 어림으로 확인한다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>032</b></footer></article><article id="p33" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>수학  /  말에서 식으로</h2><p>색연필 한 자루는 700원이다. 색연필을 몇 자루 사든 포장비는 500원이다. 수량에 따라 달라지는 돈과 고정된 돈을 분리한다.</p><figure><div class="diagram steps"><div><b>1자루</b><span>700 + 500 = 1,200원</span></div><div><b>3자루</b><span>700 × 3 + 500 = 2,600원</span></div><div><b>x자루</b><span>700x + 500원</span></div></div></figure>
+    <p>700x는 700과 x를 곱한다는 뜻이다. 500은 한 번만 더한다. 수량을 한 자루 더 늘릴 때마다 총액이 700원씩 커진다.</p><section class="activity"><b>직접 해 보기</b><p>포장비를 자루마다 500원씩 받는다면 식은 어떻게 바뀔까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>700x + 500x = 1,200x. 세 자루라면 3,600원이다. ‘마다’가 어느 말에 붙는지 확인한다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>033</b></footer></article><article id="p34" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>수학  /  등식의 균형</h2><p>상자 두 개와 추 세 개가 추 열한 개와 균형을 이룬다. 상자 무게가 서로 같고 추의 무게가 모두 같을 때 상자 한 개는 추 몇 개와 같을까?</p><figure><svg role="img" aria-label="같은 상자 두 개와 추 세 개가 추 열한 개와 균형을 이룬 저울" viewBox="0 0 520 160"><path d="M54 90H466M260 90l-24 47h48Z" stroke="#142e46" stroke-width="4" stroke-dasharray="none" fill="none"/><rect x="75" y="39" width="47" height="47" rx="5" fill="#007970"/><rect x="127" y="39" width="47" height="47" rx="5" fill="#007970"/><text x="98" y="69" fill="white" font-size="22" text-anchor="middle" font-weight="700">x</text><text x="150" y="69" fill="white" font-size="22" text-anchor="middle" font-weight="700">x</text><circle cx="188" cy="77" r="9" fill="#f6b54f"/><circle cx="208" cy="77" r="9" fill="#f6b54f"/><circle cx="228" cy="77" r="9" fill="#f6b54f"/><circle cx="316" cy="75" r="10" fill="#f6b54f"/><circle cx="340" cy="75" r="10" fill="#f6b54f"/><circle cx="364" cy="75" r="10" fill="#f6b54f"/><circle cx="388" cy="75" r="10" fill="#f6b54f"/><circle cx="412" cy="75" r="10" fill="#f6b54f"/><circle cx="436" cy="75" r="10" fill="#f6b54f"/><circle cx="316" cy="51" r="10" fill="#f6b54f"/><circle cx="340" cy="51" r="10" fill="#f6b54f"/><circle cx="364" cy="51" r="10" fill="#f6b54f"/><circle cx="388" cy="51" r="10" fill="#f6b54f"/><circle cx="412" cy="51" r="10" fill="#f6b54f"/><text x="142" y="124" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">2x + 3</text><text x="376" y="124" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">11</text></svg></figure>
+    <p>양쪽에서 추 세 개씩을 덜어 내면 상자 두 개가 추 여덟 개와 같다. 양쪽을 2로 나누면 x = 4. 처음 식에 넣어 2 × 4 + 3 = 11인지 확인한다.</p><section class="activity"><b>직접 해 보기</b><p>3x + 2 = 17을 같은 방법으로 풀고 검산하자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>양쪽에서 2를 빼고 3으로 나눈다. x = 5, 검산은 3 × 5 + 2 = 17이다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>034</b></footer></article><article id="p35" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>수학  /  좌표의 순서</h2><p>격자 지도에서 가로 위치를 먼저 읽고 세로 위치를 다음에 읽는다. 출발점은 두 축이 만나는 원점이다. 한 칸은 1이다.</p><figure><svg role="img" aria-label="좌표평면의 B(−2, 1)과 A(2, 1)" viewBox="0 0 520 160"><path d="M80 10V150" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M110 10V150" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M140 10V150" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M170 10V150" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M200 10V150" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M230 10V150" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M260 10V150" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M290 10V150" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M320 10V150" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M350 10V150" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M380 10V150" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M410 10V150" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M440 10V150" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M80 20H440" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M80 50H440" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M80 80H440" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M80 110H440" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M80 140H440" stroke="#c6ded7" stroke-width="1" stroke-dasharray="none" fill="none"/><path d="M80 80H440M260 8V152" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="457" y="86" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">x</text><text x="273" y="17" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">y</text><text x="249" y="100" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">0</text><path d="M200 80V50H260" stroke="#007970" stroke-width="2" stroke-dasharray="4 3" fill="none"/><circle cx="200" cy="50" r="6" fill="#d54d2b"/><text x="200" y="37" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">B</text><text x="200" y="102" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">-2</text><path d="M320 80V50H260" stroke="#007970" stroke-width="2" stroke-dasharray="4 3" fill="none"/><circle cx="320" cy="50" r="6" fill="#d54d2b"/><text x="320" y="37" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">A</text><text x="320" y="102" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">2</text><text x="246" y="45" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">1</text></svg></figure>
+    <p>A는 오른쪽으로 2, 위로 1을 움직인 (2, 1)이다. B는 왼쪽으로 2, 위로 1을 움직인 (−2, 1)이다. 두 점은 세로 위치가 같다.</p><section class="activity"><b>직접 해 보기</b><p>A와 B 사이의 거리는 몇 칸일까? A에서 아래로 두 칸 간 점도 적자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>두 점은 가로로 4칸 떨어져 있다. A에서 아래로 2칸 가면 (2, −1)이다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>035</b></footer></article><article id="p36" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>영어  /  문장의 기둥을 먼저 찾기</h2><p>The boy with two dogs runs fast. 동사와 가장 가까운 명사가 늘 주어인 것은 아니다. 누구의 행동을 말하는지 찾자.</p><figure><div class="diagram flow"><div><b>The boy</b></div><div><b>with two dogs</b></div><div><b>runs fast</b></div></div></figure>
+    <p>with two dogs를 잠깐 가리면 The boy runs fast가 남는다. 두 마리의 개와 함께 있는 한 소년이 달리는 장면이다.</p><section class="activity"><b>직접 해 보기</b><p>The girls in my class (likes / like) music. 어느 말을 잠시 가리고 읽을까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>in my class를 가리면 The girls가 남는다. 여러 명이어서 like를 고른다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>036</b></footer></article><article id="p37" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>영어  /  현재와 과거를 나누는 말</h2><p>I walk home every day. I walked home yesterday. 문장이 언제의 일을 말하는지 나타내는 표현부터 표시한다.</p><figure><div class="diagram time"><div><b>어제</b><span>walked</span></div><div><b>평소</b><span>walk</span></div><div><b>내일</b><span>will walk</span></div></div></figure>
+    <p>반복되는 습관과 이미 끝난 일을 구분한다. 모든 동사에 -ed를 붙이지는 않는다. go의 과거형은 went이므로 예문과 함께 익힌다.</p><section class="activity"><b>직접 해 보기</b><p>We go to the park on Sundays. 매주 일요일 대신 지난 일요일로 바꾸자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>We went to the park last Sunday. 시간을 나타내는 말과 동사가 모두 바뀌었는지 보자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>037</b></footer></article><article id="p38" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>영어  /  연결어로 다음 장면 예상하기</h2><p>I wanted to play outside, but it started to rain. 앞 문장을 읽고 기대한 일이 뒤집어지는 자리에 but이 있다.</p><figure><div class="diagram pair"><div><b>but</b><span>기대와 다른 방향</span></div><div><b>so</b><span>앞일에서 이어진 결과</span></div></div></figure>
+    <p>It started to rain, so we stayed inside. 비가 온 일은 그대로인데 이번에는 그 결과를 이어 말한다. 두 문장을 그림 한 장으로 그려 보자.</p><section class="activity"><b>직접 해 보기</b><p>I was tired, (but / so) I went to bed early. 자연스러운 연결어를 고르고 이유를 말하자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>so. 일찍 잔 것은 피곤함에서 이어지는 결과다. 뒤를 I kept running으로 바꾸면 but이 자연스럽다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>038</b></footer></article><article id="p39" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>영어  /  낱말을 꺼내 쓰는 사흘</h2><p>‘빌리다’와 ‘빌려주다’를 함께 배웠다. 한국어 뜻만 외우면 책이 어느 방향으로 가는지 헷갈린다. 한 장면을 두 사람의 입장에서 말해 보자.</p><figure><div class="diagram steps"><div><b>첫날</b><span>I borrow a book from Mina.</span></div><div><b>다음 날</b><span>Mina lends me a book.</span></div><div><b>사흘째</b><span>역할을 바꿔 두 문장 말하기</span></div></div></figure>
+    <p>책은 Mina에게서 내게 온다. 빌리는 쪽은 borrow, 빌려주는 쪽은 lend를 쓴다. 이 간격은 연습 예시다. 어려운 말은 더 일찍 다시 꺼내도 좋다.</p><section class="activity"><b>직접 해 보기</b><p>내가 준호에게 펜을 빌려주는 장면을 영어 두 문장으로 써 보자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>I lend Junho a pen. Junho borrows a pen from me. 물건을 움직여 방향까지 확인하자.</p></div><small class="source">참고　<a href="https://ies.ed.gov/ncee/WWC/PracticeGuide/1" target="_blank" rel="noopener noreferrer">미국 교육과학연구소 · 학습과 수업 구성 지침 (2007) ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>039</b></footer></article><article id="p40" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>과학  /  입자 그림으로 설명하기</h2><p>닫힌 용기 안의 물이 모두 수증기가 된 모습을 아주 단순하게 그려 보자. 점 하나는 물 입자를 나타내고, 용기 밖으로 나간 입자는 없다.</p><figure><svg role="img" aria-label="물 입자 12개가 액체일 때 아래에 모이고 기체일 때 퍼진 모형" viewBox="0 0 520 160"><rect x="54" y="9" width="176" height="108" rx="9" fill="#142e46"/><rect x="57" y="12" width="170" height="102" rx="7" fill="white"/><text x="142" y="144" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">액체</text><circle cx="87" cy="103" r="7" fill="#007970"/><circle cx="109" cy="100" r="7" fill="#007970"/><circle cx="131" cy="103" r="7" fill="#007970"/><circle cx="153" cy="100" r="7" fill="#007970"/><circle cx="175" cy="103" r="7" fill="#007970"/><circle cx="197" cy="100" r="7" fill="#007970"/><circle cx="87" cy="85" r="7" fill="#007970"/><circle cx="109" cy="82" r="7" fill="#007970"/><circle cx="131" cy="85" r="7" fill="#007970"/><circle cx="153" cy="82" r="7" fill="#007970"/><circle cx="175" cy="85" r="7" fill="#007970"/><circle cx="197" cy="82" r="7" fill="#007970"/><rect x="290" y="9" width="176" height="108" rx="9" fill="#142e46"/><rect x="293" y="12" width="170" height="102" rx="7" fill="white"/><text x="378" y="144" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">기체</text><circle cx="316" cy="26" r="7" fill="#007970"/><circle cx="357" cy="37" r="7" fill="#007970"/><circle cx="398" cy="33" r="7" fill="#007970"/><circle cx="439" cy="29" r="7" fill="#007970"/><circle cx="316" cy="73" r="7" fill="#007970"/><circle cx="357" cy="69" r="7" fill="#007970"/><circle cx="398" cy="65" r="7" fill="#007970"/><circle cx="439" cy="61" r="7" fill="#007970"/><circle cx="316" cy="105" r="7" fill="#007970"/><circle cx="357" cy="101" r="7" fill="#007970"/><circle cx="398" cy="97" r="7" fill="#007970"/><circle cx="439" cy="93" r="7" fill="#007970"/></svg></figure>
+    <p>왼쪽과 오른쪽에서 점의 수는 같다. 기체가 되면 입자 사이의 평균 거리가 멀어진다. 그림은 실제 크기나 거리의 비율을 나타내지 않는다.</p><section class="activity"><b>직접 해 보기</b><p>얼음이 녹아 물이 될 때 밀폐 용기 전체의 질량이 달라질까? 이유를 적자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>물질이 드나들지 않으므로 전체 질량은 같다. 모양이나 부피의 변화만 보고 질량을 판단하지 않는다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>040</b></footer></article><article id="p41" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>과학  /  그래프에서 변화 읽기</h2><p>실온에 둔 물의 온도를 2분 간격으로 쟀다고 하자. 관찰값은 처음 10도, 2분 뒤 14도, 4분 뒤 16도, 6분 뒤 17도다.</p><figure><svg role="img" aria-label="경과 시간 0, 2, 4, 6분에 수온은 각각 10, 14, 16, 17도" viewBox="0 0 520 160"><path d="M66 12V125H483" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="38" y="25" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">℃</text><text x="486" y="150" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">분</text><path d="M100 115 L216 67 L332 43 L448 31" stroke="#007970" stroke-width="4" stroke-dasharray="none" fill="none"/><path d="M100 115V125" stroke="#142e46" stroke-width="1" stroke-dasharray="3 4" fill="none"/><circle cx="100" cy="115" r="6" fill="#d54d2b"/><text x="100" y="102" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">10</text><text x="100" y="150" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">0</text><path d="M216 67V125" stroke="#142e46" stroke-width="1" stroke-dasharray="3 4" fill="none"/><circle cx="216" cy="67" r="6" fill="#d54d2b"/><text x="216" y="54" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">14</text><text x="216" y="150" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">2</text><path d="M332 43V125" stroke="#142e46" stroke-width="1" stroke-dasharray="3 4" fill="none"/><circle cx="332" cy="43" r="6" fill="#d54d2b"/><text x="332" y="30" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">16</text><text x="332" y="150" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">4</text><path d="M448 31V125" stroke="#142e46" stroke-width="1" stroke-dasharray="3 4" fill="none"/><circle cx="448" cy="31" r="6" fill="#d54d2b"/><text x="448" y="18" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">17</text><text x="448" y="150" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">6</text></svg></figure>
+    <p>처음 2분에는 4도, 다음에는 2도, 마지막에는 1도 올랐다. 온도는 계속 높아졌지만 같은 시간 동안 올라간 폭은 줄었다.</p><section class="activity"><b>직접 해 보기</b><p>‘온도가 낮아졌다’와 ‘온도가 오르는 속도가 느려졌다’ 중 그래프에 맞는 말을 고르자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>두 번째다. 마지막 구간에도 16도에서 17도로 올랐다. 8분 뒤 온도는 아직 측정하지 않았다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>041</b></footer></article><article id="p42" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>과학  /  예상과 다른 값 다루기</h2><p>같은 거리에서 공이 굴러간 시간을 세 번 재니 4초, 5초, 9초였다. 눈에 띄는 수가 하나 있어도 이유를 확인하기 전에는 지우지 않는다.</p><figure><div class="bar"><b>1회</b><i style="width:44.44%"></i><strong>4</strong></div><div class="bar"><b>2회</b><i style="width:55.56%"></i><strong>5</strong></div><div class="bar"><b>3회</b><i style="width:100.00%"></i><strong>9</strong></div></figure>
+    <p>세 번째에는 출발 신호를 듣고도 손을 늦게 놓았다는 메모가 있다. 원래 값과 상황을 남기고 놓는 방법을 맞춰 다시 측정한다. 그래프의 단위는 초다.</p><section class="activity"><b>직접 해 보기</b><p>세 값의 평균과 가운데 값을 구하자. 두 값이 왜 다를까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>평균은 18 ÷ 3 = 6초, 순서대로 놓은 가운데 값은 5초다. 큰 값 하나가 평균을 위로 끌어올렸다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>042</b></footer></article><article id="p43" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>사회  /  같은 숫자, 다른 비율</h2><p>가상의 두 학급에서 자전거로 통학하는 사람이 각각 6명이다. 한 학급은 20명, 다른 학급은 30명이다. 어느 학급에서 더 흔할까?</p><figure><svg role="img" aria-label="20명 중 6명과 30명 중 6명" viewBox="0 0 520 160"><text x="142" y="142" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">6 / 20명</text><circle cx="52" cy="34" r="8" fill="#d54d2b"/><circle cx="72" cy="34" r="8" fill="#d54d2b"/><circle cx="92" cy="34" r="8" fill="#d54d2b"/><circle cx="112" cy="34" r="8" fill="#d54d2b"/><circle cx="132" cy="34" r="8" fill="#d54d2b"/><circle cx="152" cy="34" r="8" fill="#d54d2b"/><circle cx="172" cy="34" r="8" fill="#afc6c9"/><circle cx="192" cy="34" r="8" fill="#afc6c9"/><circle cx="212" cy="34" r="8" fill="#afc6c9"/><circle cx="232" cy="34" r="8" fill="#afc6c9"/><circle cx="52" cy="63" r="8" fill="#afc6c9"/><circle cx="72" cy="63" r="8" fill="#afc6c9"/><circle cx="92" cy="63" r="8" fill="#afc6c9"/><circle cx="112" cy="63" r="8" fill="#afc6c9"/><circle cx="132" cy="63" r="8" fill="#afc6c9"/><circle cx="152" cy="63" r="8" fill="#afc6c9"/><circle cx="172" cy="63" r="8" fill="#afc6c9"/><circle cx="192" cy="63" r="8" fill="#afc6c9"/><circle cx="212" cy="63" r="8" fill="#afc6c9"/><circle cx="232" cy="63" r="8" fill="#afc6c9"/><text x="378" y="142" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">6 / 30명</text><circle cx="288" cy="34" r="8" fill="#d54d2b"/><circle cx="308" cy="34" r="8" fill="#d54d2b"/><circle cx="328" cy="34" r="8" fill="#d54d2b"/><circle cx="348" cy="34" r="8" fill="#d54d2b"/><circle cx="368" cy="34" r="8" fill="#d54d2b"/><circle cx="388" cy="34" r="8" fill="#d54d2b"/><circle cx="408" cy="34" r="8" fill="#afc6c9"/><circle cx="428" cy="34" r="8" fill="#afc6c9"/><circle cx="448" cy="34" r="8" fill="#afc6c9"/><circle cx="468" cy="34" r="8" fill="#afc6c9"/><circle cx="288" cy="63" r="8" fill="#afc6c9"/><circle cx="308" cy="63" r="8" fill="#afc6c9"/><circle cx="328" cy="63" r="8" fill="#afc6c9"/><circle cx="348" cy="63" r="8" fill="#afc6c9"/><circle cx="368" cy="63" r="8" fill="#afc6c9"/><circle cx="388" cy="63" r="8" fill="#afc6c9"/><circle cx="408" cy="63" r="8" fill="#afc6c9"/><circle cx="428" cy="63" r="8" fill="#afc6c9"/><circle cx="448" cy="63" r="8" fill="#afc6c9"/><circle cx="468" cy="63" r="8" fill="#afc6c9"/><circle cx="288" cy="92" r="8" fill="#afc6c9"/><circle cx="308" cy="92" r="8" fill="#afc6c9"/><circle cx="328" cy="92" r="8" fill="#afc6c9"/><circle cx="348" cy="92" r="8" fill="#afc6c9"/><circle cx="368" cy="92" r="8" fill="#afc6c9"/><circle cx="388" cy="92" r="8" fill="#afc6c9"/><circle cx="408" cy="92" r="8" fill="#afc6c9"/><circle cx="428" cy="92" r="8" fill="#afc6c9"/><circle cx="448" cy="92" r="8" fill="#afc6c9"/><circle cx="468" cy="92" r="8" fill="#afc6c9"/></svg></figure>
+    <p>인원은 같지만 전체에서 차지하는 비율은 6 ÷ 20 = 30%, 6 ÷ 30 = 20%다. 두 비율의 차이는 10%포인트라고 읽는다.</p><section class="activity"><b>직접 해 보기</b><p>40명 중 10명이 자전거로 온다면 두 반 사이 어디에 들어갈까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>25%다. 30%와 20% 사이에 놓인다. 인원과 비율을 답에 함께 쓰자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>043</b></footer></article><article id="p44" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>사회  /  축척으로 거리 재기</h2><p>축척이 1 대 10,000인 지도에서 1cm는 실제 10,000cm다. 100cm가 1m이므로 실제로는 100m에 해당한다.</p><figure><div class="diagram flow"><div><b>지도 1cm</b></div><div><b>실제 10,000cm</b></div><div><b>실제 100m</b></div></div></figure>
+    <p>학교에서 도서관까지 지도 위 길을 따라 3.5cm라면 실제 거리는 350m다. 두 지점을 직선으로 이은 길이와 길을 따라 잰 길이는 다를 수 있다.</p><section class="activity"><b>직접 해 보기</b><p>지도 위에서 2cm를 걷고 오른쪽으로 돌아 4cm를 더 간다. 실제 이동 거리는?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>6 × 100 = 600m. 지도 이미지를 확대해서 출력했다면 축척 막대도 함께 확인한다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>044</b></footer></article><article id="p45" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>역사  /  사건의 앞뒤를 연결하기</h2><p>새로운 문자가 만들어졌다고 곧바로 모든 사람이 읽게 될까? 훈민정음 창제와 반포 사이에 시간 차이가 있다는 점을 살펴보자.</p><figure><div class="diagram time"><div><b>1443</b><span>창제</span></div><div><b>1446</b><span>반포</span></div><div><b>그 뒤</b><span>활용</span></div></div></figure>
+    <p>창제는 글자를 만든 일, 반포는 널리 알린 일이다. 새 문자가 실제로 쓰였다는 근거를 찾으려면 사람들이 남긴 글이나 인쇄물을 더 살펴야 한다.</p><section class="activity"><b>직접 해 보기</b><p>두 연도의 차이를 구하고 ‘만든 해’와 ‘널리 알린 해’를 구별하는 질문을 쓰자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>3년 차이다. “글자를 완성한 때와 백성에게 알린 때는 각각 언제인가?”처럼 두 동작을 구분한다.</p></div><small class="source">참고　<a href="https://www.hangeul.go.kr/library/about/information" target="_blank" rel="noopener noreferrer">국립한글박물관 · 한글도서관 소개 ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>045</b></footer></article><article id="p46" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>역사  /  기록을 쓴 사람의 자리</h2><p>아래 두 문장은 사료 읽기 연습을 위해 만든 가상의 장터 기록이다. 관리와 상인은 같은 날을 다르게 볼 수 있다.</p><figure><div class="diagram pair"><div><b>관리</b><span>길이 넓어져 수레가 잘 지나갔다</span></div><div><b>상인</b><span>가게가 옮겨져 손님이 줄었다</span></div></div></figure>
+    <p>한쪽을 거짓이라고 단정하기 전에 두 문장이 관찰한 대상을 나눈다. 수레의 이동과 가게의 손님 수는 같은 지표가 아니다.</p><section class="activity"><b>직접 해 보기</b><p>상인의 주장을 더 알아보려면 어떤 기록을 찾아야 할까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>이전과 이후 같은 요일의 손님 수나 장부를 비교할 수 있다. 날씨와 장날 여부도 확인한다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>046</b></footer></article><article id="p47" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>도덕  /  두 가치가 부딪치는 순간</h2><p>모둠 친구가 개인 사정으로 약속한 일을 못 했다. 공정한 역할 분담과 친구를 배려하는 마음을 함께 지키려면 어떤 합의가 필요할까?</p><figure><div class="diagram pair"><div><b>공정</b><span>한 사람에게 일이 몰리지 않게</span></div><div><b>배려</b><span>사적인 이유를 공개하지 않게</span></div></div></figure>
+    <p>“오늘은 내가 정리를 맡을게. 다음 시간에 네가 확인표를 만들어 줄 수 있을까?” 일정을 조정하면서도 상대가 맡을 일을 직접 선택할 기회를 준다.</p><section class="activity"><b>직접 해 보기</b><p>뒤늦게 참여한 친구가 자료 정리를 맡고 싶다고 말하면 어떻게 조정할까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>남은 작업을 함께 적고 다른 구성원에게도 역할 조정이 괜찮은지 묻는다. 사정을 설명하라고 강요하지 않는다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>047</b></footer></article><article id="p48" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>기술·가정  /  예산에 맞게 선택하기</h2><p>모둠 준비비는 8,000원이다. 색지 3묶음은 묶음당 1,200원, 풀 2개는 개당 900원이다. 남은 돈으로 2,000원짜리 테이프를 살 수 있을까?</p><figure><div class="bar"><b>색지</b><i style="width:100.00%"></i><strong>3600</strong></div><div class="bar"><b>풀</b><i style="width:50.00%"></i><strong>1800</strong></div><div class="bar"><b>테이프</b><i style="width:55.56%"></i><strong>2000</strong></div></figure>
+    <p>색지와 풀은 합계 5,400원이다. 처음 예산에서 빼면 2,600원이 남으므로 테이프도 살 수 있다. 막대 길이는 품목별 금액을 나타낸다.</p><section class="activity"><b>직접 해 보기</b><p>테이프까지 산 뒤 잔액을 구하자. 풀을 한 개 더 사려면 얼마가 모자랄까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>600원이 남는다. 900원짜리 풀을 추가하려면 300원이 더 필요하다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>048</b></footer></article><article id="p49" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>정보  /  반복을 표로 추적하기</h2><p>처음 합계를 0으로 둔 뒤 2, 4, 6을 차례로 더한다. 컴퓨터가 처리할 때마다 이전 값과 새 값을 나눠 적어 보자.</p><figure><div class="diagram steps"><div><b>첫 반복</b><span>0 + 2 → 2</span></div><div><b>둘째 반복</b><span>2 + 4 → 6</span></div><div><b>셋째 반복</b><span>6 + 6 → 12</span></div></div></figure>
+    <p>합계를 0으로 만드는 일을 반복 안에 넣으면 매번 앞의 합이 사라진다. 반복하기 전에 한 번만 필요한 일을 따로 표시하자.</p><section class="activity"><b>직접 해 보기</b><p>초기화를 반복문 안에 넣었다면 마지막에 출력되는 값은 무엇일까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>마지막에도 0에서 6만 더하므로 6이다. 입력이 하나뿐이면 이 오류를 놓칠 수 있어 세 개로 검사한다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>049</b></footer></article><article id="p50" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">03　과목별 공부 실험실</a><span>예비 중1　 /　 2027</span></header>
+    <h2>한문과 예술  /  보이는 차이를 말하기</h2><p>음악의 강약과 미술의 명암에는 서로 대비되는 한자가 있다. 強은 강하다, 弱은 약하다, 明은 밝다, 暗은 어둡다는 뜻이다.</p><figure><div class="diagram grid"><div><b>強</b><span>힘 있게</span></div><div><b>弱</b><span>여리게</span></div><div><b>明</b><span>빛을 받는 면</span></div><div><b>暗</b><span>그늘진 면</span></div></div></figure>
+    <p>한 소절을 작게 불렀다가 크게 부른 뒤, 같은 크기의 원을 연한 색과 진한 색으로 칠해 보자. 소리의 세기와 색의 밝기를 구별한다.</p><section class="activity"><b>직접 해 보기</b><p>‘빠르게’와 ‘강하게’는 어떻게 다를까? 손뼉을 치며 하나씩만 바꿔 보자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>빠르기는 박 사이의 시간 간격, 강약은 소리의 세기다. 같은 속도에서도 강약을 바꿀 수 있다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>050</b></footer></article><article id="p51" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>AI와 공부할 때 먼저 할 일</h2><p>AI가 매끄럽게 쓴 답을 읽으면 나도 설명할 수 있을 것 같다. 그 느낌을 확인하려면 창을 닫고 처음부터 다시 풀어 봐야 한다.</p><figure><div class="diagram flow"><div><b>내 첫 시도</b></div><div><b>힌트 하나</b></div><div><b>혼자 다시 풀기</b></div></div></figure>
+    <p>고등학교 수학 수업에서 진행된 연구에서는 AI를 쓰는 동안의 연습 성과와 도움 없이 본 시험 결과가 달랐다. 연구 참여자와 도구가 달라지면 결과도 달라질 수 있다.</p><section class="activity"><b>직접 해 보기</b><p>내가 첫 번째로 시도한 문장이나 계산 한 줄을 보관하자. 어디까지 혼자 했을까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>AI 없이 같은 원리를 새 문제에 써 볼 수 있는지 확인한다. 이것이 이 장의 마지막 검사다.</p></div><small class="source">참고　<a href="https://pubmed.ncbi.nlm.nih.gov/40560616/" target="_blank" rel="noopener noreferrer">Bastani 외 · 생성형 AI와 수학 학습 연구 (PNAS, 2025) ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>051</b></footer></article><article id="p52" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>안전한 연습 공간 만들기</h2><p>서비스마다 나이와 보호자 동의 조건이 다르다. 먼저 보호자나 선생님과 이용 조건을 확인한다. 이용할 수 없다면 뒤의 질문 카드를 짝과 번갈아 읽어도 된다.</p><figure><div class="diagram pair"><div><b>빼기</b><span>이름, 학교, 얼굴, 연락처</span></div><div><b>남기기</b><span>개념, 가상 숫자, 내가 만든 문장</span></div></div></figure>
+    <p>“우리 반 성적표를 사진으로 줄게” 대신 “가상의 점수 70, 80, 90으로 평균 문제를 내 줘”라고 요청한다. 다른 사람의 과제 원문도 보내지 않는다.</p><section class="activity"><b>직접 해 보기</b><p>학교 이름, 반, 친구 이름이 적힌 설문 사진을 쓰지 않고 그래프를 연습하는 방법은?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>‘가상의 세 모둠이 4권, 6권, 5권을 읽었다’처럼 새 자료를 직접 만든다.</p></div><small class="source">참고　<a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&amp;boardSeq=104984&amp;lev=0&amp;m=020402&amp;opType=N&amp;page=3&amp;s=moe&amp;searchType=null&amp;statusYN=W" target="_blank" rel="noopener noreferrer">교육부 · 수행평가 시 인공지능 활용 관리 방안 (2025) ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>052</b></footer></article><article id="p53" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>좋은 요청은 필요한 도움을 좁힌다</h2><p>프롬프트는 AI에 건네는 요청문이다. 내가 무엇을 아는지, 어디서 막혔는지, 어느 정도의 도움을 원하는지 말하면 다음 행동이 분명해진다.</p><figure><div class="diagram steps"><div><b>목표</b><span>음수의 뺄셈을 설명하고 싶어</span></div><div><b>막힘</b><span>마이너스 두 개가 헷갈려</span></div><div><b>요청</b><span>정답 없이 방향만 물어봐</span></div></div></figure>
+    <p>“다 알려 줘”보다 “수직선의 시작점을 내가 고를 수 있도록 첫 질문만 해 줘. 내 답을 기다려 줘”라고 요청해 본다.</p><section class="activity"><b>직접 해 보기</b><p>영어의 일반동사와 be동사를 구별하는 연습에 맞춰 요청문을 만들자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>“I am happy와 I play를 비교하고 싶어. 내가 동사를 먼저 고르도록 문장 하나만 줘.”처럼 작은 단위면 충분하다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>053</b></footer></article><article id="p54" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>한 번에 힌트 하나</h2><p>문제는 3x + 4 = 19다. 양쪽에 같은 연산을 해야 한다는 사실은 알지만 무엇부터 할지 떠오르지 않는다.</p><figure><div class="diagram steps"><div><b>내 질문</b><span>어느 항부터 살펴볼까?</span></div><div><b>받을 힌트</b><span>x에 붙지 않은 수는 무엇일까?</span></div><div><b>내 행동</b><span>양쪽에서 4를 뺀다</span></div></div></figure>
+    <p>힌트를 받은 순간 화면을 덮고 나머지를 직접 풀자. 3x = 15에서 양쪽을 3으로 나누면 x = 5다. 이 과정을 말로도 설명한다.</p><section class="activity"><b>직접 해 보기</b><p>4x + 7 = 27을 풀어 보자. 첫 행동을 선택한 이유도 적자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>양쪽에서 7을 빼면 4x = 20이고 x = 5다. 검산하면 4 × 5 + 7 = 27이다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>054</b></footer></article><article id="p55" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>틀린 풀이에 질문 붙이기</h2><p>오류가 있는 풀이를 모두 다시 써 달라고 하면 처음 어긋난 지점을 놓치기 쉽다. 먼저 각 줄에 번호를 붙이고 근거를 적어 본다.</p><figure><div class="diagram steps"><div><b>①</b><span>2(x + 3) = 14</span></div><div><b>②</b><span>2x + 3 = 14</span></div><div><b>③</b><span>2x = 11</span></div></div></figure>
+    <p>“첫 번째로 틀린 줄 번호만 알려 줘. 이유는 내가 말할게.” ②에서 2를 3에도 곱해야 한다. 첫 오류를 고친 다음 아래 식을 새로 써야 한다.</p><section class="activity"><b>직접 해 보기</b><p>처음 식을 괄호부터 풀어 계산하고, 양쪽을 2로 먼저 나누는 방법과 비교하자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>두 방법 모두 x = 4다. 한쪽 방법으로 다른 쪽의 실수를 찾을 수 있다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>055</b></footer></article><article id="p56" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>내 글의 주인은 나</h2><p>나의 주장과 이유가 연결되는지 확인하고 싶다. 연습용 문장을 먼저 쓴 뒤 독자의 질문만 요청한다. 평가 과제는 19쪽의 허용 범위를 확인한다.</p><figure><div class="diagram pair"><div><b>첫 문장</b><span>학교에 나무가 많아야 한다</span></div><div><b>독자의 질문</b><span>어디에서 누구에게 도움이 될까?</span></div></div></figure>
+    <p>“내 문장을 바꾸지 말고 근거가 빠진 곳을 질문으로 알려 줘.” 질문을 읽고 ‘점심에 운동장 그늘이 부족하다’는 내 관찰을 덧붙인다.</p><section class="activity"><b>직접 해 보기</b><p>‘학교에 벤치를 더 놓자’에 대해 독자가 물을 두 질문을 적자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>‘현재 몇 개나 있을까?’, ‘쉬는 시간에 서 있는 사람은 몇 명일까?’처럼 자료를 찾아 답할 수 있는 질문이 좋다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>056</b></footer></article><article id="p57" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>영어 대화 상대를 직접 설계하기</h2><p>가상의 도서관에서 책을 빌리는 상황을 연습한다. 대화 상대는 사서, 나는 학생이다. 한 번에 한 문장씩 주고받자.</p><figure><div class="diagram flow"><div><b>책 찾기</b></div><div><b>기간 묻기</b></div><div><b>감사 전하기</b></div></div></figure>
+    <p>“쉬운 영어로 사서 역할을 해 줘. 한 문장씩 묻고, 세 차례 뒤에 내가 고칠 표현 하나만 알려 줘.” 내 첫 문장은 I’m looking for a book about space.다.</p><section class="activity"><b>직접 해 보기</b><p>책을 얼마나 오래 빌릴 수 있는지 한 문장으로 물어보자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>How long can I keep it? 대화 중 막힌 표현은 다음 날 상대 역할을 바꿔 다시 말해 본다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>057</b></footer></article><article id="p58" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>과학 설명에 반례 찾기</h2><p>AI가 ‘무거운 물체는 항상 물에 가라앉는다’고 말했다고 하자. ‘항상’이라는 말을 만나면 한 가지 예외가 있는지 찾아보자.</p><figure><div class="diagram pair"><div><b>작은 금속 동전</b><span>가라앉을 수 있다</span></div><div><b>커다란 배</b><span>물 위에 뜰 수 있다</span></div></div></figure>
+    <p>배는 내부에 빈 공간이 있어서 배 전체의 평균 밀도와 물의 밀도를 비교해야 한다. 무게 하나로 판단할 수 없다. 교과서의 뜨고 가라앉기 단원을 확인하자.</p><section class="activity"><b>직접 해 보기</b><p>AI에게 정답보다 어떤 비교를 부탁할 수 있을까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>“같은 재료의 모양을 바꾸어 뜨는 경우와 가라앉는 경우를 비교할 질문을 줘.” 답은 교과서 예와 대조하자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>058</b></footer></article><article id="p59" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>진짜 있는 출처인지 확인하기</h2><p>AI가 제시한 근거에 제목과 날짜가 있어도 원문이 실제로 있는지 확인해야 한다. 해당 기관에서 제목을 검색하고, 본문 속 주장을 찾는다.</p><figure><div class="diagram flow"><div><b>원문 열기</b></div><div><b>해당 문장 찾기</b></div><div><b>조건 대조</b></div></div></figure>
+    <p>‘전국 모든 중학교의 자유학기는 1학기’라는 주장의 근거로 인천 자료 한 개를 받았다. 문서를 찾았어도 전국을 대표하지 못한다. 지역 한정 사실로 좁힌다.</p><section class="activity"><b>직접 해 보기</b><p>자료의 제목은 찾았는데 해당 수치가 없다면 내 글에 어떻게 표시할까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>확인되지 않은 수치는 빼고 ‘확인 중’으로 노트에만 남긴다. 비슷한 제목이 곧 근거가 되지는 않는다.</p></div><small class="source">참고　<a href="https://www.ice.go.kr/upload/ice/na/bbs_1671/2026/10/b78a3c2ebc7b4e13aca7b6108c09a721.pdf#page=24" target="_blank" rel="noopener noreferrer">인천교육청 · 2027학년도 중학교 교육과정 편성·운영 도움자료 ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>059</b></footer></article><article id="p60" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>그래프의 시작점 의심하기</h2><p>두 막대의 높이 차이가 두 배로 보이면 실제 수도 두 배일까? 아래 가상 자료는 48명과 50명이다. 왼쪽 그림은 46명부터, 오른쪽은 0명부터 그렸다.</p><figure><svg role="img" aria-label="48명과 50명, 두 그래프의 세로축은 각각 46명과 0명에서 시작" viewBox="0 0 520 160"><path d="M55 12V124h165" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="37" y="129" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">46</text><text x="130" y="150" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">46명부터</text><rect x="73" y="76" width="53" height="48" rx="0" fill="#007970"/><text x="100" y="69" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">48</text><rect x="143" y="28" width="53" height="96" rx="0" fill="#d54d2b"/><text x="170" y="21" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">50</text><path d="M310 12V124h165" stroke="#142e46" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="292" y="129" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">0</text><text x="385" y="150" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">0명부터</text><rect x="328" y="28" width="53" height="96" rx="0" fill="#007970"/><text x="355" y="21" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">48</text><rect x="398" y="24" width="53" height="100" rx="0" fill="#d54d2b"/><text x="425" y="17" fill="#142e46" font-size="17" text-anchor="middle" font-weight="700">50</text></svg></figure>
+    <p>실제 차이는 두 명이다. 왼쪽의 보이는 길이는 2와 4여서 차이가 과장된다. 막대로 양을 비교할 때는 보통 0부터 그리는 편이 읽기 쉽다.</p><section class="activity"><b>직접 해 보기</b><p>AI가 만든 그래프에 축 숫자가 없다면 확인할 것을 세 가지 적자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>기준점, 단위, 원자료 숫자를 먼저 확인한다. 기준점을 바꿔 보아도 실제 자료가 바뀌지 않는다는 점을 기억하자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>060</b></footer></article><article id="p61" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>두 답이 다를 때의 심판</h2><p>같은 문제에 두 답이 나왔다. 답변이 길거나 자신 있게 쓰였다는 점만으로 고르지 말자. 작은 숫자를 넣어 결과를 시험할 수 있다.</p><figure><div class="diagram pair"><div><b>답 A</b><span>(a + b)² = a² + b²</span></div><div><b>답 B</b><span>(a + b)² = a² + 2ab + b²</span></div></div></figure>
+    <p>a = 1, b = 2라면 왼쪽은 9다. A의 오른쪽은 5이므로 틀린 식이다. B는 9지만 한 번 맞았다고 항상 맞는다는 증명이 되지는 않는다.</p><section class="activity"><b>직접 해 보기</b><p>(a + b)(a + b)에서 앞 괄호의 각 항을 뒤 괄호에 곱해 보자. 선택 심화 문제다.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>a² + ab + ba + b²에서 ab와 ba가 같으므로 2ab로 묶인다. 반례와 증명은 하는 일이 다르다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>061</b></footer></article><article id="p62" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>이미지와 설명의 짝 확인하기</h2><p>사진 한 장을 보고 장소와 날짜를 알 수 있을까? 사진에 직접 보이는 것과 설명을 믿어야만 알 수 있는 것을 나눠 적는다.</p><figure><div class="diagram grid"><div><b>보이는 것</b><span>젖은 도로</span></div><div><b>설명에만 있음</b><span>지난주 폭우</span></div><div><b>확인할 점</b><span>최초 게시 시각</span></div><div><b>판단 보류</b><span>촬영 장소</span></div></div></figure>
+    <p>사진의 게시일이 오늘이어도 촬영일은 다를 수 있다. 안내문 속 사진이 실제 기록인지, 설명을 위해 만든 그림인지 확인하고 사용할 권한도 살핀다.</p><section class="activity"><b>직접 해 보기</b><p>직접 그린 가상 실험 그림 아래 설명 한 줄을 쓰자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>‘관찰 방법을 보여 주기 위해 직접 그린 모식도이며 실제 실험 사진이 아님.’처럼 그림의 역할을 밝힌다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>062</b></footer></article><article id="p63" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>추천 목록 밖의 목소리</h2><p>한쪽 입장만 담긴 자료를 여러 번 읽어도 반대쪽이 왜 걱정하는지 알기 어렵다. 검색어를 바꾸어 다른 질문을 던져 보자.</p><figure><div class="diagram pair"><div><b>처음 검색</b><span>학교 텃밭의 좋은 점</span></div><div><b>다음 검색</b><span>학교 텃밭의 물 관리와 비용</span></div></div></figure>
+    <p>‘찬반을 한 줄씩’ 요청한 뒤 각각의 근거가 실제 학교에 해당하는지 확인한다. 텃밭을 돌볼 사람이 있는지, 방학에는 어떻게 할지 물어볼 수 있다.</p><section class="activity"><b>직접 해 보기</b><p>체육대회 종목을 정하는 문제에서 잘 들리지 않는 의견은 누구의 것일까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>달리기가 부담스러운 친구, 운영을 맡은 친구, 관람하는 친구도 있다. 그 사람에게 직접 묻기 전에 생각을 단정하지 않는다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>063</b></footer></article><article id="p64" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>AI 없이 다시 보는 작은 시험</h2><p>연습을 마친 뒤 스스로 만든 질문을 종이에 남긴다. 다음 날에는 답과 대화 기록을 가리고 풀어 본다. 수월했던 때와 막힌 때의 차이를 표시한다.</p><figure><div class="diagram steps"><div><b>도움 있음</b><span>첫 줄을 보고 이어 풀었다</span></div><div><b>도움 없음</b><span>처음부터 풀었다</span></div><div><b>다른 문제</b><span>조건을 바꿔서 풀었다</span></div></div></figure>
+    <p>첫날에는 사과 세 개와 포장비를 식으로 썼다. 다음 날에는 택시 기본요금과 추가요금이 주어진 가상 상황을 식으로 옮긴다. 고정되는 돈이 무엇인지 설명한다.</p><section class="activity"><b>직접 해 보기</b><p>기본 1,000원에 한 구간마다 200원인 놀이 기차의 x구간 이용료는?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>1,000 + 200x원이다. 다섯 구간이면 2,000원이다. 설명이 막히면 33쪽으로 돌아간다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>064</b></footer></article><article id="p65" class="paper " style="--accent:#6a4997">
+    <header><a href="#p2">04　AI와 함께, 다시 혼자</a><span>예비 중1　 /　 2027</span></header>
+    <h2>내 AI 사용 약속 만들기</h2><p>도구를 쓰기 전과 쓴 뒤에 무엇을 확인할지 한 문장씩 정하자. 과제를 시작할 때마다 새로 결정하는 부담이 줄어든다.</p><figure><div class="diagram grid"><div><b>시작 전</b><span>허용 범위 질문</span></div><div><b>입력 전</b><span>개인정보 지우기</span></div><div><b>사용 중</b><span>원문과 대조</span></div><div><b>사용 후</b><span>화면 덮고 설명</span></div></div></figure>
+    <p>‘선생님이 허용한 부분에만 쓰고, 도구가 제안한 내용과 내가 바꾼 내용을 구분해 기록하겠다.’ 나에게 특히 어려운 행동을 한 가지 덧붙인다.</p><section class="activity"><b>직접 해 보기</b><p>111~120쪽에서 질문 하나를 고르고 도구 없이 짝과 할 수 있게 바꿔 보자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>“한 번에 하나씩 질문해 줘”를 “내가 대답하는 동안 정답 카드를 뒤집어 둬”로 바꿀 수 있다.</p></div><small class="source">참고　<a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&amp;boardSeq=104984&amp;lev=0&amp;m=020402&amp;opType=N&amp;page=3&amp;s=moe&amp;searchType=null&amp;statusYN=W" target="_blank" rel="noopener noreferrer">교육부 · 수행평가 시 인공지능 활용 관리 방안 (2025) ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>065</b></footer></article><article id="p66" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">05　내 공부를 관찰하는 법</a><span>예비 중1　 /　 2027</span></header>
+    <h2>내 공부를 한 발 떨어져 보기</h2><p>메타인지는 내가 무엇을 알고 모르는지 살피고, 그에 맞춰 공부 방법을 고르는 힘이다. 방법을 언제 바꿀지 결정할 기준도 함께 정한다.</p><figure><svg role="img" aria-label="계획, 점검, 평가 후 다시 계획으로" viewBox="0 0 520 160"><path d="M121 66H400M170 60l8 6-8 6M333 60l8 6-8 6M430 96Q430 140 260 140T90 102m-7 9 7-9 7 9" stroke="#142e46" stroke-width="3" stroke-dasharray="none" fill="none"/><circle cx="90" cy="66" r="42" fill="#142e46"/><text x="90" y="73" fill="white" font-size="20" text-anchor="middle" font-weight="700">계획</text><circle cx="260" cy="66" r="42" fill="#007970"/><text x="260" y="73" fill="white" font-size="20" text-anchor="middle" font-weight="700">점검</text><circle cx="430" cy="66" r="42" fill="#d54d2b"/><text x="430" y="73" fill="white" font-size="20" text-anchor="middle" font-weight="700">평가</text></svg></figure>
+    <p>‘열 문제를 풀겠다’에서 시작해 보자. 세 문제를 푼 뒤 두 번 같은 실수를 했다면 바로 예시로 돌아간다. 마지막에는 처음 틀린 유형을 혼자 풀어 본다.</p><section class="activity"><b>직접 해 보기</b><p>지금 읽은 단원 하나를 고르고 무엇을 할 때 잠시 멈출지 정하자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>‘두 문단을 읽고도 주제를 말하지 못하면 첫 문단으로 돌아가 중심 낱말 두 개를 찾겠다.’</p></div><small class="source">참고　<a href="https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition-and-self-regulation" target="_blank" rel="noopener noreferrer">EEF · 메타인지와 자기조절 학습 지도 지침 (2025) ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>066</b></footer></article><article id="p67" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">05　내 공부를 관찰하는 법</a><span>예비 중1　 /　 2027</span></header>
+    <h2>예상 점수와 실제 결과</h2><p>노트를 덮기 전에 다섯 문제 중 몇 개를 맞힐지 예상한다. 답을 확인한 뒤 예상과 실제의 차이가 큰 개념에 표시한다.</p><figure><div class="bar"><b>예상</b><i style="width:100.00%"></i><strong>5</strong></div><div class="bar"><b>실제</b><i style="width:60.00%"></i><strong>3</strong></div><div class="bar"><b>재도전</b><i style="width:80.00%"></i><strong>4</strong></div></figure>
+    <p>예상은 다섯 개였고 실제로는 세 개를 맞혔다. 틀린 두 문제는 읽을 때 익숙했지만 식을 직접 쓰지 못했다. 다른 문제 다섯 개로 다시 확인하니 네 개를 맞혔다. 모두 예시 수치다.</p><section class="activity"><b>직접 해 보기</b><p>실제 결과가 예상보다 좋을 때는 무엇을 기록할까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>도움 없이 성공한 방법을 찾아 쓴다. 자신감이 낮아도 실제로 해낸 근거를 저장해 두자.</p></div><small class="source">참고　<a href="https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition-and-self-regulation" target="_blank" rel="noopener noreferrer">EEF · 메타인지와 자기조절 학습 지도 지침 (2025) ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>067</b></footer></article><article id="p68" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">05　내 공부를 관찰하는 법</a><span>예비 중1　 /　 2027</span></header>
+    <h2>백지에 그려 보는 3분</h2><p>자료를 덮고 기억해 내는 연습을 인출 연습이라고 한다. 처음부터 빈 종이 한 장을 다 채우려 하면 막막하다. 세 칸만 그려 보자.</p><figure><div class="diagram time"><div><b>1분</b><span>뜻</span></div><div><b>1분</b><span>예</span></div><div><b>1분</b><span>헷갈린 점</span></div></div></figure>
+    <p>절댓값을 배웠다면 첫 칸에 ‘0까지의 거리’, 둘째 칸에 ‘−4도 +4도 거리 4’, 셋째 칸에 ‘거리와 크기는 같은가?’를 쓴다.</p><section class="activity"><b>직접 해 보기</b><p>교과서를 열고 빠진 조건만 다른 색으로 추가하자. 표시한 부분만 가리고 한 번 더 말해 보자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>틀린 기억을 그대로 두지 않도록 원문과 맞춰 보는 단계까지 마쳐야 한다.</p></div><small class="source">참고　<a href="https://ies.ed.gov/ncee/WWC/PracticeGuide/1" target="_blank" rel="noopener noreferrer">미국 교육과학연구소 · 학습과 수업 구성 지침 (2007) ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>068</b></footer></article><article id="p69" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">05　내 공부를 관찰하는 법</a><span>예비 중1　 /　 2027</span></header>
+    <h2>간격을 두고 꺼내기</h2><p>공부한 것을 여러 날에 나눠 다시 떠올리면 오래 기억하는 연습이 된다. 복습 간격은 과목과 난이도에 맞춘다. 아래 숫자는 일정 예시다.</p><figure><div class="diagram time"><div><b>오늘</b><span>배우기</span></div><div><b>1일 뒤</b><span>회상</span></div><div><b>3일 뒤</b><span>변형</span></div><div><b>7일 뒤</b><span>점검</span></div></div></figure>
+    <p>오늘 문장 다섯 개를 만들었다. 내일은 동사만 가리고, 사흘 뒤에는 주어를 바꾸고, 일주일 뒤에는 그림만 보고 말한다.</p><section class="activity"><b>직접 해 보기</b><p>일주일 뒤 시험이라고 하자. 모르는 단어와 쉽게 떠오르는 단어를 언제 다시 확인할까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>막힌 말은 오늘 예문에서 다시 보고 내일 꺼낸다. 쉬운 말은 며칠 후 섞어서 확인한다. 모든 사람에게 맞는 고정 비율은 없다.</p></div><small class="source">참고　<a href="https://ies.ed.gov/ncee/WWC/PracticeGuide/1" target="_blank" rel="noopener noreferrer">미국 교육과학연구소 · 학습과 수업 구성 지침 (2007) ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>069</b></footer></article><article id="p70" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">05　내 공부를 관찰하는 법</a><span>예비 중1　 /　 2027</span></header>
+    <h2>풀이 예시의 한 줄 가리기</h2><p>완성된 예시를 읽고 바로 다음 예시로 넘어가면 풀이를 따라갈 수 있는지 확인하기 어렵다. 가운데 줄만 가리고 연결해 보자.</p><figure><div class="diagram steps"><div><b>첫 줄</b><span>5x − 4 = 16</span></div><div><b>가린 줄</b><span>어떤 식이 필요할까?</span></div><div><b>마지막</b><span>x = 4</span></div></div></figure>
+    <p>답에서 거꾸로 가도 된다. x = 4에서 양쪽에 5를 곱하면 5x = 20이다. 첫 줄에서 양쪽에 4를 더해도 같은 줄이 나온다.</p><section class="activity"><b>직접 해 보기</b><p>이번에는 3x − 2 = 10의 마지막 두 줄을 가리고 직접 마치자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>3x = 12, x = 4. 예시와 답은 같아도 더하는 수와 나누는 수는 달라진다.</p></div><small class="source">참고　<a href="https://ies.ed.gov/ncee/WWC/PracticeGuide/1" target="_blank" rel="noopener noreferrer">미국 교육과학연구소 · 학습과 수업 구성 지침 (2007) ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>070</b></footer></article><article id="p71" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">05　내 공부를 관찰하는 법</a><span>예비 중1　 /　 2027</span></header>
+    <h2>세 가지 색으로 오답 줄이기</h2><p>오답노트에는 모든 풀이를 옮길 필요가 없다. 실수가 시작된 줄과 바꿀 행동을 찾자. 색연필이 없으면 번호나 기호만 써도 좋다.</p><figure><div class="diagram steps"><div><b>① 원래 풀이</b><span>−2 + 5 = −7</span></div><div><b>② 고칠 점</b><span>더할 때 오른쪽으로</span></div><div><b>③ 다시 풀기</b><span>−3 + 5 = 2</span></div></div></figure>
+    <p>첫 줄의 정답은 +3이다. ‘부호 주의’보다 ‘수직선에서 출발점과 화살표를 따로 표시한다’가 다음에 실천하기 쉽다.</p><section class="activity"><b>직접 해 보기</b><p>최근 오답의 원인을 개념, 조건 읽기, 계산, 표현 중 하나로 나눠 보자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>같은 종류가 쌓이면 그 원인에 맞는 연습을 고른다. 조건 누락이라면 질문의 마지막 낱말에 동그라미를 친다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>071</b></footer></article><article id="p72" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">05　내 공부를 관찰하는 법</a><span>예비 중1　 /　 2027</span></header>
+    <h2>고쳐야 할 원인은 어디에</h2><p>한 주 동안 같은 문제의 재시도는 빼고 처음 틀린 문제마다 가장 큰 원인 하나를 골랐다. 가상의 기록을 막대 길이로 읽어 보자.</p><figure><div class="bar"><b>개념</b><i style="width:40.00%"></i><strong>2</strong></div><div class="bar"><b>조건</b><i style="width:100.00%"></i><strong>5</strong></div><div class="bar"><b>계산</b><i style="width:60.00%"></i><strong>3</strong></div><div class="bar"><b>표현</b><i style="width:20.00%"></i><strong>1</strong></div></figure>
+    <p>네 영역의 합은 11건이다. 이 학생은 문제에 나온 단위나 예외 조건을 놓친 경우가 많았다. 다음 주에는 풀이 전에 단위에 표시하기로 했다.</p><section class="activity"><b>직접 해 보기</b><p>다음 주에 20문제 중 3개에서 조건을 놓쳤다. 첫 주보다 비율이 줄었다고 말할 수 있을까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>첫 주에 푼 전체 문제 수가 없어 비교할 수 없다. 두 주의 전체 문제 수를 함께 기록하자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>072</b></footer></article><article id="p73" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">05　내 공부를 관찰하는 법</a><span>예비 중1　 /　 2027</span></header>
+    <h2>집중 시간의 길이를 바꿔 보기</h2><p>30분 공부와 10분 휴식, 다시 30분 공부는 시도해 볼 수 있는 한 가지 조합이다. 긴 시간이 부담되면 15분부터 실험한다.</p><figure><div class="bar"><b>처음 읽기</b><i style="width:100.00%"></i><strong>15</strong></div><div class="bar"><b>쉬기</b><i style="width:33.33%"></i><strong>5</strong></div><div class="bar"><b>덮고 쓰기</b><i style="width:100.00%"></i><strong>15</strong></div></figure>
+    <p>스마트폰 알림을 잠시 끄고 첫 구간에는 교과서 두 쪽을 읽는다. 쉬고 나서 기억나는 말을 적고 맞춰 본다. 막대의 단위는 분이다.</p><section class="activity"><b>직접 해 보기</b><p>내일은 첫 구간만 5분 늘려 보자. 무엇을 비교할까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>읽은 쪽수와 스스로 설명한 핵심 두 가지를 함께 비교한다. 한 번의 결과로 길이를 고정할 필요는 없다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>073</b></footer></article><article id="p74" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">05　내 공부를 관찰하는 법</a><span>예비 중1　 /　 2027</span></header>
+    <h2>섞어 풀 때 방법부터 고르기</h2><p>덧셈 문제만 연달아 풀면 다음 문제도 덧셈이라고 짐작할 수 있다. 다른 유형을 조금 섞어 어떤 계산이 필요한지 먼저 말해 보자.</p><figure><div class="diagram pair"><div><b>상황 A</b><span>2도에서 3도 내렸다</span></div><div><b>상황 B</b><span>2도에서 3도가 됐다</span></div></div></figure>
+    <p>A의 3은 변한 양이다. 2 − 3 = −1도다. B의 3은 도착한 온도다. 3 − 2 = 1도만큼 올랐다. 숫자가 같아도 질문이 다르다.</p><section class="activity"><b>직접 해 보기</b><p>‘5권에서 2권 줄었다’와 ‘5권에서 2권이 됐다’의 남은 수를 각각 구하자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>첫 경우에는 3권, 둘째는 2권이다. 풀이에 앞서 ‘변화량’인지 ‘최종값’인지 표시한다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>074</b></footer></article><article id="p75" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">05　내 공부를 관찰하는 법</a><span>예비 중1　 /　 2027</span></header>
+    <h2>금요일에 쓰는 다음 주 사용법</h2><p>주간 회고는 일주일을 점수로 매기는 시간이 아니다. 다음 주에도 쓸 방법과 버려도 되는 일을 골라 시간을 아끼자.</p><figure><div class="diagram grid"><div><b>유지</b><span>수직선 먼저 그리기</span></div><div><b>중단</b><span>틀린 문제 통째로 옮기기</span></div><div><b>시작</b><span>단위에 동그라미</span></div><div><b>확인</b><span>금요일 새 문제 두 개</span></div></div></figure>
+    <p>한 번에 여러 습관을 바꾸면 어떤 것이 도움이 됐는지 알기 어렵다. 이번에는 계산 전 단위 표시 하나만 새로 해 본다.</p><section class="activity"><b>직접 해 보기</b><p>‘다음 주에 더 열심히’라는 다짐을 관찰할 수 있는 행동으로 바꾸자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>‘화요일과 목요일 저녁에 지난주 문제를 하나씩 다시 풀고 막힌 줄에 표시한다.’ 날짜와 행동이 모두 있다.</p></div><small class="source">참고　<a href="https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition-and-self-regulation" target="_blank" rel="noopener noreferrer">EEF · 메타인지와 자기조절 학습 지도 지침 (2025) ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>075</b></footer></article><article id="p76" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">06　입학 후 첫 100일</a><span>예비 중1　 /　 2027</span></header>
+    <h2>첫 100일의 지도</h2><p>입학일을 1일로 잡아 달력을 펼쳐 보자. 학교마다 시험과 행사가 다르므로 날짜보다 각 구간에서 익힐 행동에 집중한다.</p><figure><div class="diagram time"><div><b>1~7일</b><span>길</span></div><div><b>8~30일</b><span>습관</span></div><div><b>31~60일</b><span>참여</span></div><div><b>61~100일</b><span>조정</span></div></div></figure>
+    <p>첫 주에는 길과 사람을 익힌다. 한 달 동안 과제 알림과 준비물을 관리한다. 그다음에는 수업에서 질문해 보고 피드백을 받아 계획을 손본다.</p><section class="activity"><b>직접 해 보기</b><p>등교 첫날 모르는 일이 생겼을 때 찾아갈 곳 두 곳을 적자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>교실과 교무실 위치를 표시한다. 담임 선생님께 학교에서 도움을 받을 다른 공간도 물어보자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>076</b></footer></article><article id="p77" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">06　입학 후 첫 100일</a><span>예비 중1　 /　 2027</span></header>
+    <h2>1~7일  /  교실을 찾아가는 시간</h2><p>음악실과 과학실로 이동할 때는 쉬는 시간 안에 교재를 챙기고 다음 교실을 찾아야 한다. 학교에서 받은 배치도에 이동 순서를 표시한다.</p><figure><div class="diagram flow"><div><b>교실</b><span>준비물</span></div><div><b>계단</b><span>층 확인</span></div><div><b>특별실</b><span>자리 확인</span></div></div></figure>
+    <p>예를 들어 10분 중 준비 2분, 이동 4분, 자리 정리 2분을 쓰면 2분이 남는다. 실제 쉬는 시간은 학교 시간표를 보고 바꾼다.</p><section class="activity"><b>직접 해 보기</b><p>가방 속에서 찾느라 가장 오래 걸린 물건은 무엇이었나? 넣을 곳을 정하자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>자주 쓰는 준비물을 한 주머니에 모은 뒤 다음 날 찾는 시간이 줄었는지 보자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>077</b></footer></article><article id="p78" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">06　입학 후 첫 100일</a><span>예비 중1　 /　 2027</span></header>
+    <h2>1~7일  /  처음 만난 친구와 대화</h2><p>새 반에서 말을 걸기 어렵다면 함께 보고 있는 물건이나 일정에서 시작해 보자. 짧게 대답해도 괜찮은 질문이면 상대도 편하다.</p><figure><div class="diagram pair"><div><b>시작</b><span>다음 시간 어디로 가는지 알아?</span></div><div><b>제안</b><span>괜찮으면 같이 찾아볼까?</span></div></div></figure>
+    <p>친구가 다른 약속이 있다고 하면 “알겠어. 다음에 보자”라고 마친다. 한 번의 대답만으로 그 친구가 나를 어떻게 생각하는지 판단하지 않는다.</p><section class="activity"><b>직접 해 보기</b><p>혼자 있는 친구를 모둠에 초대하는 짧은 말을 써 보자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>“우리랑 같이 해 볼래? 생각해 보고 말해 줘도 돼.” 거절하거나 생각할 여유를 남긴다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>078</b></footer></article><article id="p79" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">06　입학 후 첫 100일</a><span>예비 중1　 /　 2027</span></header>
+    <h2>8~14일  /  안내를 한곳에 모으기</h2><p>학교 안내, 칠판, 교과별 공지에 일정이 흩어질 수 있다. 종이 수첩이나 학교가 허용한 도구 한 곳에 다음 세 줄을 남긴다.</p><figure><div class="diagram steps"><div><b>무엇</b><span>미술 수업에 재활용 종이</span></div><div><b>언제</b><span>다음 수요일 첫 시간</span></div><div><b>어디서 확인</b><span>미술 수업 공지</span></div></div></figure>
+    <p>친구의 말과 안내가 다르다면 누가 틀렸는지부터 묻기보다 공지가 수정됐는지 확인한다. 바뀐 날짜 옆에는 확인한 날을 적자.</p><section class="activity"><b>직접 해 보기</b><p>‘다음 주에 준비물 있음’이라는 메모에 무엇이 더 필요할까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>과목, 정확한 요일, 물건과 수량, 확인할 곳을 붙인다. 모르는 부분에는 물음표를 남겼다가 다음 수업에 묻는다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>079</b></footer></article><article id="p80" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">06　입학 후 첫 100일</a><span>예비 중1　 /　 2027</span></header>
+    <h2>15~30일  /  질문을 건네는 문장</h2><p>“전부 모르겠어요”라는 말밖에 나오지 않으면 교과서 한 지점을 손가락으로 짚자. 알고 있는 부분부터 말하면 도와줄 사람이 출발점을 찾기 쉽다.</p><figure><div class="diagram flow"><div><b>여기까지 이해</b></div><div><b>이 줄에서 멈춤</b></div><div><b>한 가지 질문</b></div></div></figure>
+    <p>“선생님, 양쪽에 3을 더하는 건 이해했어요. 다음 줄에서 왜 양쪽을 2로 나누는지 한 번만 더 보여 주실 수 있을까요?”</p><section class="activity"><b>직접 해 보기</b><p>영어 지문에서 대명사 it이 무엇을 가리키는지 모를 때 질문을 쓰자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>“앞 문장에 책과 가방이 모두 나와요. 어떤 단서를 보면 it이 무엇인지 고를 수 있나요?”</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>080</b></footer></article><article id="p81" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">06　입학 후 첫 100일</a><span>예비 중1　 /　 2027</span></header>
+    <h2>31~45일  /  모둠 약속에 여백 두기</h2><p>발표를 잘하는 친구가 매번 발표하면 다른 친구는 연습할 기회를 잃는다. 역할을 작게 나누고 다음 차시에 바꿔 보자.</p><figure><div class="diagram grid"><div><b>진행</b><span>차례 확인</span></div><div><b>기록</b><span>결정 한 줄</span></div><div><b>발표</b><span>핵심 장면</span></div><div><b>검토</b><span>근거 확인</span></div></div></figure>
+    <p>세 명뿐이라면 진행과 발표를 한 사람이 맡고 기록과 검토를 번갈아 한다. 역할표에는 이름 대신 가, 나, 다를 써도 충분하다.</p><section class="activity"><b>직접 해 보기</b><p>한 사람이 결석하면 남은 일이 무엇인지 어디서 확인할까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>공동 기록에 ‘한 일, 남은 일, 다시 만날 시간’을 남긴다. 결석한 친구에게도 선택할 일을 남겨 두자.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>081</b></footer></article><article id="p82" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">06　입학 후 첫 100일</a><span>예비 중1　 /　 2027</span></header>
+    <h2>46~60일  /  첫 평가 준비</h2><p>정기시험이 예정되어 있다면 범위를 확인한다. 자유학기라면 수업 중 발표나 실습 하나를 골라 같은 방식으로 준비할 수 있다.</p><figure><div class="diagram time"><div><b>7일 전</b><span>범위</span></div><div><b>4일 전</b><span>회상</span></div><div><b>2일 전</b><span>점검</span></div><div><b>전날</b><span>정리</span></div></div></figure>
+    <p>준비 기간이 일주일이라면 첫날에 단원별 질문을 적는다. 중간에 자료 없이 대답해 보고 마지막에는 자주 틀린 조건만 살펴본다. 날짜는 예시다.</p><section class="activity"><b>직접 해 보기</b><p>내가 실제로 준비할 활동 하나에서 ‘준비가 됐다’는 증거를 정해 보자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>예를 들어 과학에서 변인 세 가지를 사례와 함께 말할 수 있다면, 새 실험에도 적용해 본다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>082</b></footer></article><article id="p83" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">06　입학 후 첫 100일</a><span>예비 중1　 /　 2027</span></header>
+    <h2>61~75일  /  결과를 받았을 때</h2><p>결과를 친구와 비교하기 전에 내가 세운 목표가 무엇이었는지 찾는다. 채점 기준이 이해되지 않을 때는 해당 문항과 풀이를 함께 가져간다.</p><figure><div class="diagram pair"><div><b>사실</b><span>근거를 한 개만 썼다</span></div><div><b>다음 행동</b><span>다른 근거를 한 개 더 찾는다</span></div></div></figure>
+    <p>“두 번째 근거를 넣으려면 같은 조사에서 숫자 하나를 더 써도 되나요?”처럼 다음 행동으로 이어지는 질문을 만든다. 확인 절차와 기한은 학교 안내에 따른다.</p><section class="activity"><b>직접 해 보기</b><p>지금 바로 바꿀 수 있는 일과 설명을 듣고 결정할 일을 구분하자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>빠뜨린 단위는 지금 고칠 수 있다. ‘근거의 다양성’이 어떤 뜻인지는 수업 예시와 함께 물어볼 수 있다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>083</b></footer></article><article id="p84" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">06　입학 후 첫 100일</a><span>예비 중1　 /　 2027</span></header>
+    <h2>76~90일  /  혼자 해결하기 어려울 때</h2><p>친구의 놀림이 반복되거나 단체 대화방에서 누군가를 계속 배제한다면 혼자 떠안지 말자. 믿을 수 있는 어른에게 구체적인 상황을 알린다.</p><figure><div class="diagram flow"><div><b>무슨 일이 있었나</b></div><div><b>누구에게 알릴까</b></div><div><b>어떤 도움이 필요한가</b></div></div></figure>
+    <p>“이번 주 두 번 모둠 대화에서 저만 빠졌어요. 다음 모둠 활동 전에 선생님과 따로 이야기하고 싶어요.” 사실을 말하고 바라는 도움을 붙인다.</p><section class="activity"><b>직접 해 보기</b><p>학교에서 이야기할 어른 한 명과 집에서 이야기할 어른 한 명을 떠올리자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>급하거나 불안한 상황이라면 날짜를 기다리지 말고 바로 도움을 청한다. 개인 대화 화면을 공개 게시판에 올리지 않는다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>084</b></footer></article><article id="p85" class="paper " style="--accent:#ae4a21">
+    <header><a href="#p2">06　입학 후 첫 100일</a><span>예비 중1　 /　 2027</span></header>
+    <h2>91~100일  /  나에게 보내는 편지</h2><p>첫날에는 낯설었지만 지금은 자연스러운 행동을 하나 떠올리자. 공부뿐 아니라 친구에게 먼저 인사한 일이나 교실을 혼자 찾은 일도 좋다.</p><figure><div class="diagram steps"><div><b>첫날</b><span>모든 준비물을 한꺼번에 넣었다</span></div><div><b>지금</b><span>다음 날 시간표를 확인한다</span></div><div><b>다음 달</b><span>일요일에 한 주를 먼저 살핀다</span></div></div></figure>
+    <p>내가 달라진 이유를 작은 행동에서 찾는다. ‘예전보다 부지런해졌다’보다 ‘잠들기 전 시간표를 한 번 본다’가 다음 달에도 해 볼 수 있는 약속이다.</p><section class="activity"><b>직접 해 보기</b><p>100일 전의 나에게 고마운 일 한 줄, 다음 달의 나에게 부탁 한 줄을 적자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>편지를 보관할 날짜를 쓰고 한 달 뒤 다시 읽는다. 지금의 나에게 맞지 않는 계획은 바꿔도 된다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>085</b></footer></article><article id="p86" class="paper planner" style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>01–05일　내 출발점 찾기</h2><p>하루 한 칸씩 해 보자. 마치면 체크하고, 빈 줄에는 기억하고 싶은 말이나 다시 시도할 일을 적자.</p><label class="task" id="day1"><input type="checkbox" data-day="1">
+                <span><b>01일</b>　<a href="#p6">6쪽</a>에서 의자 이야기의 사실 두 개 적기</span></label><label class="task" id="day2"><input type="checkbox" data-day="2">
+                <span><b>02일</b>　<a href="#p7">7쪽</a>에서 수직선에 −3과 +2 표시하기</span></label><label class="task" id="day3"><input type="checkbox" data-day="3">
+                <span><b>03일</b>　<a href="#p8">8쪽</a>의 두 주어와 동사를 표로 짝짓기</span></label><label class="task" id="day4"><input type="checkbox" data-day="4">
+                <span><b>04일</b>　막힌 한 문제를 골라 첫 줄을 다시 쓰기</span></label><label class="task" id="day5"><input type="checkbox" data-day="5">
+                <span><b>05일</b>　안 보고 답한 문항 수와 예상 문항 수 비교</span></label>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>086</b></footer></article><article id="p87" class="paper planner" style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>06–10일　설명하는 수학</h2><p>하루 한 칸씩 해 보자. 마치면 체크하고, 빈 줄에는 기억하고 싶은 말이나 다시 시도할 일을 적자.</p><label class="task" id="day6"><input type="checkbox" data-day="6">
+                <span><b>06일</b>　<a href="#p30">30쪽</a>의 −4와 −1을 거리와 위치로 설명하기</span></label><label class="task" id="day7"><input type="checkbox" data-day="7">
+                <span><b>07일</b>　<a href="#p31">31쪽</a>에서 기온을 반대로 바꿔 변화량 구하기</span></label><label class="task" id="day8"><input type="checkbox" data-day="8">
+                <span><b>08일</b>　<a href="#p32">32쪽</a> 그림을 그려 1/2 + 1/6 계산하기</span></label><label class="task" id="day9"><input type="checkbox" data-day="9">
+                <span><b>09일</b>　어제 식을 그림 없이 다시 풀고 검산하기</span></label><label class="task" id="day10"><input type="checkbox" data-day="10">
+                <span><b>10일</b>　동생에게 분모를 맞추는 이유를 두 문장으로 설명</span></label>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>087</b></footer></article><article id="p88" class="paper planner" style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>11–15일　한 문단 깊이 읽기</h2><p>하루 한 칸씩 해 보자. 마치면 체크하고, 빈 줄에는 기억하고 싶은 말이나 다시 시도할 일을 적자.</p><label class="task" id="day11"><input type="checkbox" data-day="11">
+                <span><b>11일</b>　<a href="#p26">26쪽</a> 글의 새 제목을 두 개 만들기</span></label><label class="task" id="day12"><input type="checkbox" data-day="12">
+                <span><b>12일</b>　<a href="#p27">27쪽</a>의 ‘제한’과 ‘금지’로 한 문장씩 쓰기</span></label><label class="task" id="day13"><input type="checkbox" data-day="13">
+                <span><b>13일</b>　<a href="#p28">28쪽</a> 막대에서 확인할 수 없는 사실 한 가지 적기</span></label><label class="task" id="day14"><input type="checkbox" data-day="14">
+                <span><b>14일</b>　<a href="#p29">29쪽</a> 인물의 마음을 행동 두 개로 설명하기</span></label><label class="task" id="day15"><input type="checkbox" data-day="15">
+                <span><b>15일</b>　읽은 글에서 관찰과 내 해석을 나눠 적기</span></label>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>088</b></footer></article><article id="p89" class="paper planner" style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>16–20일　영어 문장을 만드는 습관</h2><p>하루 한 칸씩 해 보자. 마치면 체크하고, 빈 줄에는 기억하고 싶은 말이나 다시 시도할 일을 적자.</p><label class="task" id="day16"><input type="checkbox" data-day="16">
+                <span><b>16일</b>　<a href="#p36">36쪽</a> 예문에서 주어를 복수로 바꿔 말하기</span></label><label class="task" id="day17"><input type="checkbox" data-day="17">
+                <span><b>17일</b>　<a href="#p37">37쪽</a>에서 go와 went를 써서 내 일과 말하기</span></label><label class="task" id="day18"><input type="checkbox" data-day="18">
+                <span><b>18일</b>　<a href="#p38">38쪽</a>에서 but과 so를 바꿔 뒷부분 완성하기</span></label><label class="task" id="day19"><input type="checkbox" data-day="19">
+                <span><b>19일</b>　<a href="#p39">39쪽</a>의 borrow와 lend로 한 장면 두 번 쓰기</span></label><label class="task" id="day20"><input type="checkbox" data-day="20">
+                <span><b>20일</b>　책 없이 어제와 오늘의 일을 영어로 한 문장씩 말하기</span></label>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>089</b></footer></article><article id="p90" class="paper planner" style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>21–25일　준비물과 기준표</h2><p>하루 한 칸씩 해 보자. 마치면 체크하고, 빈 줄에는 기억하고 싶은 말이나 다시 시도할 일을 적자.</p><label class="task" id="day21"><input type="checkbox" data-day="21">
+                <span><b>21일</b>　<a href="#p4">4쪽</a> 일정에 실제 준비물 한 가지 대입하기</span></label><label class="task" id="day22"><input type="checkbox" data-day="22">
+                <span><b>22일</b>　<a href="#p5">5쪽</a>을 참고해 학교 평가계획 찾는 경로 적기</span></label><label class="task" id="day23"><input type="checkbox" data-day="23">
+                <span><b>23일</b>　<a href="#p12">12쪽</a> 가상 점수에서 수행 점수만 2점 바꿔 보기</span></label><label class="task" id="day24"><input type="checkbox" data-day="24">
+                <span><b>24일</b>　<a href="#p13">13쪽</a>의 기준 한 가지를 질문으로 바꾸기</span></label><label class="task" id="day25"><input type="checkbox" data-day="25">
+                <span><b>25일</b>　지필 80점 두 번과 수행 35점의 환산점수 확인</span></label>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>090</b></footer></article><article id="p91" class="paper planner" style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>26–30일　주장과 근거 연결</h2><p>하루 한 칸씩 해 보자. 마치면 체크하고, 빈 줄에는 기억하고 싶은 말이나 다시 시도할 일을 적자.</p><label class="task" id="day26"><input type="checkbox" data-day="26">
+                <span><b>26일</b>　<a href="#p14">14쪽</a> 도서관 예시에서 입장과 근거 분리하기</span></label><label class="task" id="day27"><input type="checkbox" data-day="27">
+                <span><b>27일</b>　<a href="#p16">16쪽</a> 모둠 역할을 바꿔 내 기여 한 줄 쓰기</span></label><label class="task" id="day28"><input type="checkbox" data-day="28">
+                <span><b>28일</b>　<a href="#p18">18쪽</a>을 보며 읽은 책의 출처 한 줄 쓰기</span></label><label class="task" id="day29"><input type="checkbox" data-day="29">
+                <span><b>29일</b>　<a href="#p21">21쪽</a>의 반대 의견을 내 말로 옮기기</span></label><label class="task" id="day30"><input type="checkbox" data-day="30">
+                <span><b>30일</b>　30초 동안 의견, 이유, 사례, 제안을 순서대로 말하기</span></label>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>091</b></footer></article><article id="p92" class="paper planner" style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>31–35일　작은 과학 탐구</h2><p>하루 한 칸씩 해 보자. 마치면 체크하고, 빈 줄에는 기억하고 싶은 말이나 다시 시도할 일을 적자.</p><label class="task" id="day31"><input type="checkbox" data-day="31">
+                <span><b>31일</b>　<a href="#p15">15쪽</a> 실험에서 바꿀 조건 하나 고르기</span></label><label class="task" id="day32"><input type="checkbox" data-day="32">
+                <span><b>32일</b>　<a href="#p40">40쪽</a> 입자 그림에서 점 개수를 세어 비교하기</span></label><label class="task" id="day33"><input type="checkbox" data-day="33">
+                <span><b>33일</b>　<a href="#p41">41쪽</a> 그림을 가리고 네 온도 값으로 꺾은선 그리기</span></label><label class="task" id="day34"><input type="checkbox" data-day="34">
+                <span><b>34일</b>　<a href="#p42">42쪽</a> 가운데 값과 평균을 다시 구하기</span></label><label class="task" id="day35"><input type="checkbox" data-day="35">
+                <span><b>35일</b>　예상과 다른 값이 나왔을 때의 행동을 말하기</span></label>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>092</b></footer></article><article id="p93" class="paper planner" style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>36–40일　식과 그림 오가기</h2><p>하루 한 칸씩 해 보자. 마치면 체크하고, 빈 줄에는 기억하고 싶은 말이나 다시 시도할 일을 적자.</p><label class="task" id="day36"><input type="checkbox" data-day="36">
+                <span><b>36일</b>　<a href="#p33">33쪽</a>에서 색연필 4자루의 가격 계산하기</span></label><label class="task" id="day37"><input type="checkbox" data-day="37">
+                <span><b>37일</b>　<a href="#p34">34쪽</a> 저울 그림으로 2x + 3 = 15 풀기</span></label><label class="task" id="day38"><input type="checkbox" data-day="38">
+                <span><b>38일</b>　<a href="#p35">35쪽</a>에서 A와 B의 세로 위치를 한 칸 올리기</span></label><label class="task" id="day39"><input type="checkbox" data-day="39">
+                <span><b>39일</b>　<a href="#p43">43쪽</a>에서 25명 중 5명을 백분율로 나타내기</span></label><label class="task" id="day40"><input type="checkbox" data-day="40">
+                <span><b>40일</b>　처음 틀렸던 문제 하나의 조건을 바꿔 재시험하기</span></label>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>093</b></footer></article><article id="p94" class="paper planner" style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>41–45일　AI와 자료 읽기</h2><p>하루 한 칸씩 해 보자. 마치면 체크하고, 빈 줄에는 기억하고 싶은 말이나 다시 시도할 일을 적자.</p><label class="task" id="day41"><input type="checkbox" data-day="41">
+                <span><b>41일</b>　<a href="#p52">52쪽</a>을 참고해 가상의 연습 자료 만들기</span></label><label class="task" id="day42"><input type="checkbox" data-day="42">
+                <span><b>42일</b>　<a href="#p53">53쪽</a> 세 단계를 넣어 힌트 요청문 만들기</span></label><label class="task" id="day43"><input type="checkbox" data-day="43">
+                <span><b>43일</b>　<a href="#p59">59쪽</a> 사례의 출처를 열어 적용 지역 찾기</span></label><label class="task" id="day44"><input type="checkbox" data-day="44">
+                <span><b>44일</b>　<a href="#p60">60쪽</a> 두 그래프의 실제 차이 설명하기</span></label><label class="task" id="day45"><input type="checkbox" data-day="45">
+                <span><b>45일</b>　<a href="#p66">66쪽</a>의 점검 순서로 도움 없이 문제 하나 풀기</span></label>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>094</b></footer></article><article id="p95" class="paper planner" style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>46–50일　학교생활 예행연습</h2><p>하루 한 칸씩 해 보자. 마치면 체크하고, 빈 줄에는 기억하고 싶은 말이나 다시 시도할 일을 적자.</p><label class="task" id="day46"><input type="checkbox" data-day="46">
+                <span><b>46일</b>　<a href="#p76">76쪽</a>의 네 구간에서 가장 궁금한 일 표시하기</span></label><label class="task" id="day47"><input type="checkbox" data-day="47">
+                <span><b>47일</b>　<a href="#p77">77쪽</a>을 보며 쉬는 시간 10분 배분하기</span></label><label class="task" id="day48"><input type="checkbox" data-day="48">
+                <span><b>48일</b>　<a href="#p78">78쪽</a>을 읽고 새 친구에게 할 제안 한 줄 적기</span></label><label class="task" id="day49"><input type="checkbox" data-day="49">
+                <span><b>49일</b>　<a href="#p80">80쪽</a> 예시로 선생님께 질문 한 번 연습하기</span></label><label class="task" id="day50"><input type="checkbox" data-day="50">
+                <span><b>50일</b>　준비물, 교실, 질문이 모두 담긴 하루 시간표 완성</span></label>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>095</b></footer></article><article id="p96" class="paper planner" style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>51–55일　내게 맞는 복습법</h2><p>하루 한 칸씩 해 보자. 마치면 체크하고, 빈 줄에는 기억하고 싶은 말이나 다시 시도할 일을 적자.</p><label class="task" id="day51"><input type="checkbox" data-day="51">
+                <span><b>51일</b>　<a href="#p67">67쪽</a>처럼 다섯 문제의 예상 정답 수 기록하기</span></label><label class="task" id="day52"><input type="checkbox" data-day="52">
+                <span><b>52일</b>　<a href="#p68">68쪽</a> 세 칸에 어제 배운 내용 떠올리기</span></label><label class="task" id="day53"><input type="checkbox" data-day="53">
+                <span><b>53일</b>　<a href="#p71">71쪽</a>처럼 첫 오류와 고칠 행동을 한 줄씩 적기</span></label><label class="task" id="day54"><input type="checkbox" data-day="54">
+                <span><b>54일</b>　<a href="#p72">72쪽</a>에서 가장 긴 막대가 뜻하는 것 설명하기</span></label><label class="task" id="day55"><input type="checkbox" data-day="55">
+                <span><b>55일</b>　나에게 맞는 공부 구간 길이와 그 이유 한 줄 적기</span></label>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>096</b></footer></article><article id="p97" class="paper planner" style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>56–60일　입학 전 정리</h2><p>하루 한 칸씩 해 보자. 마치면 체크하고, 빈 줄에는 기억하고 싶은 말이나 다시 시도할 일을 적자.</p><label class="task" id="day56"><input type="checkbox" data-day="56">
+                <span><b>56일</b>　국어 지문 하나를 사실 두 줄과 질문 한 줄로 요약하기</span></label><label class="task" id="day57"><input type="checkbox" data-day="57">
+                <span><b>57일</b>　수학에서 가장 나아진 유형 한 문제를 혼자 풀기</span></label><label class="task" id="day58"><input type="checkbox" data-day="58">
+                <span><b>58일</b>　영어로 내가 좋아하는 장소를 세 문장으로 말하기</span></label><label class="task" id="day59"><input type="checkbox" data-day="59">
+                <span><b>59일</b>　입학 뒤 첫 주에 실천할 습관 하나 정하기</span></label><label class="task" id="day60"><input type="checkbox" data-day="60">
+                <span><b>60일</b>　첫날 기록과 비교하고 다음 7일 계획을 한 줄로 남기기</span></label>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>097</b></footer></article><article id="p98" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>오늘의 실험 한 장</h2><p>37일차의 예를 보며 오늘 할 일을 작게 나눠 보자. 필요하면 이 쪽만 여러 장 인쇄해서 쓴다.</p><section class="worksheet"><b>01　날짜와 장소 / 저녁 식사 뒤, 책상에서 15분</b><div class="rule"></div></section><section class="worksheet"><b>02　한 가지 목표 / 등식의 균형 설명하기</b><div class="rule"></div></section><section class="worksheet"><b>03　교과서를 덮고 풀 문제 / 2x + 3 = 15</b><div class="rule"></div></section><section class="worksheet"><b>04　확인할 증거 / 구한 수를 원래 식에 넣어 보기</b><div class="rule"></div></section><section class="worksheet"><b>05　다음 날 첫 행동 / 상자 수를 바꿔 풀기</b><div class="rule"></div></section>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>098</b></footer></article><article id="p99" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>처음 틀린 줄을 찾는 노트</h2><p>마지막 답이 틀렸다면 위로 거슬러 올라가자. 내 생각이 처음 달라진 줄을 찾고, 그 줄만 고쳐서 다시 시작한다.</p><section class="worksheet"><b>01　날짜와 문제 / 수학 31쪽, 기온의 변화</b><div class="rule"></div></section><section class="worksheet"><b>02　처음 어긋난 줄 / 1 − (−3)을 1 − 3으로 썼다</b><div class="rule"></div></section><section class="worksheet"><b>03　원인 / 괄호 속 음수의 부호를 놓쳤다</b><div class="rule"></div></section><section class="worksheet"><b>04　바꿀 행동 / 수직선에 시작과 끝을 먼저 찍는다</b><div class="rule"></div></section><section class="worksheet"><b>05　재도전 / −4도에서 +2도가 되면 몇 도 올랐을까?</b><div class="rule"></div></section>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>099</b></footer></article><article id="p100" class="paper " style="--accent:#225a9b">
+    <header><a href="#p2">07　60일 실천 노트</a><span>예비 중1　 /　 2027</span></header>
+    <h2>60일 뒤, 첫날의 나와 만나기</h2><p>처음 만든 노트와 오늘의 노트를 나란히 놓자. 매일 채웠는지와 별개로, 혼자 할 수 있게 된 일을 찾아보자.</p><section class="worksheet"><b>01　첫날 혼자 하기 어려웠던 일</b><div class="rule"></div></section><section class="worksheet"><b>02　오늘 도움 없이 다시 풀어 본 한 문제</b><div class="rule"></div></section><section class="worksheet"><b>03　달라진 풀이를 보여 주는 문장이나 그림</b><div class="rule"></div></section><section class="worksheet"><b>04　아직 도움이 필요한 곳과 도움을 구할 사람</b><div class="rule"></div></section><section class="worksheet"><b>05　다음 7일 동안 한 번 더 할 행동과 확인할 날짜</b><div class="rule"></div></section>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>100</b></footer></article><article id="p101" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">08　가족이 함께 읽는 장</a><span>예비 중1　 /　 2027</span></header>
+    <h2>부모와 아이의 첫 회의</h2><p>입학할 학교에서 가장 기대되는 일과 걱정되는 일을 하나씩 말한다. 어른은 해결책을 꺼내기 전에 어떤 도움을 원하는지 묻는다.</p><figure><div class="diagram pair"><div><b>부모</b><span>내가 무엇을 도와줄까?</span></div><div><b>학생</b><span>일단 길 찾기부터 해 볼래요</span></div></div></figure>
+    <p>첫 회의는 짧아도 좋다. 일요일에 통학로를 함께 살펴보고 다음에는 아이가 먼저 길을 설명하도록 약속한다. 혼자 가기 어렵다면 더 연습한다.</p><section class="activity"><b>직접 해 보기</b><p>아이와 어른이 각각 한 가지씩 맡을 일을 적자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>학생은 시간표를 확인하고 어른은 함께 살펴볼 시간을 비운다. 맡은 일을 일주일 뒤 바꿔도 좋다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>101</b></footer></article><article id="p102" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">08　가족이 함께 읽는 장</a><span>예비 중1　 /　 2027</span></header>
+    <h2>학교의 단어를 집에서 풀어 읽기</h2><p>평가 안내문에는 낯선 표현이 많다. 특히 영역별 만점과 반영 비율이 같은 숫자로 보이면 각 숫자의 단위부터 확인한다.</p><figure><div class="diagram grid"><div><b>영역</b><span>무엇을 하나</span></div><div><b>배점</b><span>몇 점 만점인가</span></div><div><b>반영</b><span>학기 성적의 몇 %인가</span></div><div><b>기준</b><span>어떤 행동을 보나</span></div></div></figure>
+    <p>20점 만점 활동에서 16점을 얻고 학기 반영 비율이 10%라면 16 ÷ 20 × 10 = 8점이다. 이 계산은 단순 비례로 환산하는 예시다. 실제 환산표가 있다면 그것을 따른다.</p><section class="activity"><b>직접 해 보기</b><p>15점 만점에 12점이고 20% 반영한다면 학기에 몇 점을 더할까?</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>12 ÷ 15 × 20 = 16점. 학교 자료에 환산점수가 따로 표기돼 있는지도 확인한다.</p></div><small class="source">참고　<a href="https://www.schoolinfo.go.kr/si/pi/pnsipi_a01_l0.do?searchYear=2026" target="_blank" rel="noopener noreferrer">학교알리미 · 2026년 공시 항목과 시기 ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>102</b></footer></article><article id="p103" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">08　가족이 함께 읽는 장</a><span>예비 중1　 /　 2027</span></header>
+    <h2>학습 자료는 한 가지씩 시험하기</h2><p>새 교재를 고르기 전에 현재 자료의 어떤 부분에서 막혔는지 묻자. 설명이 어려운 경우와 연습량이 부족한 경우에는 서로 다른 자료가 도움이 된다.</p><figure><div class="diagram flow"><div><b>막힌 지점</b></div><div><b>짧은 체험</b></div><div><b>독립 풀이</b></div></div></figure>
+    <p>중1 정수와 유리수 곱셈을 연습하고 싶다면 EBSMath의 ‘연산 마스터’ 활동을 찾아본다. 시작하기 전 한 문제를 풀고 마친 뒤 새 문제 하나를 설명한다.</p><section class="activity"><b>직접 해 보기</b><p>“재미있었다” 외에 활동 뒤에 확인할 행동 하나를 고르자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>부호가 다른 두 수의 곱이 음수임을 예로 들고 새 문제를 혼자 풀어 보게 한다. 어렵다면 수직선과 기초 연산부터 다시 살핀다.</p></div><small class="source">참고　<a href="https://www.ebsmath.co.kr/cosCenter/noticeView?anocLcnCd=002&amp;anocSno=470&amp;c.page=1" target="_blank" rel="noopener noreferrer">EBSMath · 연산 마스터 안내 ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>103</b></footer></article><article id="p104" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">08　가족이 함께 읽는 장</a><span>예비 중1　 /　 2027</span></header>
+    <h2>학원 상담에 가져갈 세 가지 질문</h2><p>진도표만으로 내 아이가 어느 지점에서 도움을 받을지 알기 어렵다. 예시 문제와 피드백 방법을 요청하면 수업을 구체적으로 비교할 수 있다.</p><figure><div class="diagram steps"><div><b>출발점</b><span>어떤 문제로 이해를 확인하나요?</span></div><div><b>과정</b><span>오답 이유를 누가 어떻게 묻나요?</span></div><div><b>다음 주</b><span>혼자 다시 풀 기회가 있나요?</span></div></div></figure>
+    <p>두 수업의 예시를 같은 기준으로 적는다. 이동 시간과 과제에 필요한 시간도 아이에게 물어본다. 선택하고 나서도 다시 점검할 날짜를 정한다.</p><section class="activity"><b>직접 해 보기</b><p>새 수업을 넣으면 기존의 어떤 시간이 줄어드는지 달력에 표시하자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>일주일 후 아이가 설명할 수 있게 된 것과 계속 부담되는 일을 각각 한 가지씩 듣는다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>104</b></footer></article><article id="p105" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">08　가족이 함께 읽는 장</a><span>예비 중1　 /　 2027</span></header>
+    <h2>계획을 지키지 못한 날</h2><p>‘왜 또 안 했어?’라는 질문으로 대화를 시작하면 아이는 계획이 무너진 이유보다 변명거리를 먼저 찾을 수 있다. 실제 하루를 순서대로 복원해 보자.</p><figure><div class="diagram time"><div><b>귀가</b></div><div><b>예상 밖 일정</b></div><div><b>남은 시간</b></div><div><b>다시 시작</b></div></div></figure>
+    <p>“오늘 모둠 준비가 늦게 끝났구나. 남은 시간에 영어 문장 한 개를 말해 볼까, 아니면 내일 첫 활동으로 둘까?” 두 선택 모두 실행할 수 있는 제안이어야 한다.</p><section class="activity"><b>직접 해 보기</b><p>자녀가 선택하기 어려워할 때 어디까지 도와줄지 정해 보자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>부모는 남은 시간을 알려 주고 아이는 가장 작은 행동을 고른다. 지나간 네 날을 하루에 몰아서 하지 않는다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>105</b></footer></article><article id="p106" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">08　가족이 함께 읽는 장</a><span>예비 중1　 /　 2027</span></header>
+    <h2>성적표를 함께 펼치는 순서</h2><p>아이에게 먼저 보고 싶은 과목을 고르게 하자. 한 점수에서 출발해 답안 한 장과 다음에 시도할 행동 한 가지까지 연결한다.</p><figure><div class="diagram flow"><div><b>아이의 설명</b></div><div><b>실제 답안</b></div><div><b>다음 시도</b></div></div></figure>
+    <p>“시간이 부족했어.” “어느 문제에서 오래 걸렸는지 보자.” “조건을 다시 읽다가 오래 걸렸어.” “다음에는 조건에 표시하는 방법을 시험해 볼까?”</p><section class="activity"><b>직접 해 보기</b><p>부모가 결론을 대신 내린 문장을 하나 찾아 열린 질문으로 바꿔 보자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>“연습이 부족했네”를 “다시 풀 때 어느 단계부터 도움이 필요할까?”로 바꾼다. 아이가 대답할 시간을 둔다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>106</b></footer></article><article id="p107" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">08　가족이 함께 읽는 장</a><span>예비 중1　 /　 2027</span></header>
+    <h2>중학교 3년의 큰 그림</h2><p>2027년 3월 중학교에 입학해 통상적으로 진급하면 2030년 고등학교에 입학하고 2033학년도 대입을 맞는다. 2028학년도 대입 발표를 이 아이의 확정 규칙으로 받아들이지 말자.</p><figure><div class="diagram time"><div><b>2027</b><span>중1</span></div><div><b>2029</b><span>중3</span></div><div><b>2030</b><span>고1</span></div><div><b>2033</b><span>대입</span></div></div></figure>
+    <p>중1은 여러 과목에서 흥미를 찾고, 중2는 관심 분야의 읽을거리나 탐구를 넓히고, 중3은 학교별 교육과정과 진로를 살핀다. 입시 규정은 해당 학년도 발표를 확인한다.</p><section class="activity"><b>직접 해 보기</b><p>아이가 요즘 자주 묻는 질문 하나를 과목 두 개와 연결해 보자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>‘왜 도시가 더울까?’는 과학의 온도 측정과 사회의 토지 이용으로 이어질 수 있다.</p></div><small class="source">참고　<a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&amp;boardSeq=96578&amp;lev=0&amp;m=020402&amp;opType=N+&amp;page=1&amp;s=moe&amp;searchType=null&amp;statusYN=W" target="_blank" rel="noopener noreferrer">교육부 · 2028학년도 대입 개편 확정안 (2023) ↗</a></small>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>107</b></footer></article><article id="p108" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">08　가족이 함께 읽는 장</a><span>예비 중1　 /　 2027</span></header>
+    <h2>가족의 디지털 약속</h2><p>화면 사용 시간을 이야기할 때는 화면에서 한 일도 함께 듣자. 과학 설명 영상을 보고 실험을 기록한 시간과 다음 영상을 계속 넘긴 시간은 다르다.</p><figure><div class="diagram grid"><div><b>장소</b><span>어디서 함께 볼까</span></div><div><b>목적</b><span>무엇을 확인할까</span></div><div><b>끝</b><span>언제 닫을까</span></div><div><b>기록</b><span>무엇이 남았나</span></div></div></figure>
+    <p>공용 기기에서는 학습 기록을 다른 사람이 볼 수 있다. 웹판은 이 브라우저에 진행 기록을 남긴다. 이름과 학교를 적지 말고 사용 뒤 필요하면 기록을 지우자.</p><section class="activity"><b>직접 해 보기</b><p>다음 영상을 열기 전에 가족이 함께 사용할 질문을 정하자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>“방금 본 장면에서 한 가지를 직접 그릴 수 있을까?” 대답을 시도한 다음 다음 활동을 고른다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>108</b></footer></article><article id="p109" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">08　가족이 함께 읽는 장</a><span>예비 중1　 /　 2027</span></header>
+    <h2>가족 학습 회의 10분</h2><p>지난주 기록 하나를 앞에 둔다. 첫 3분에는 아이가 보여 주고 싶은 것을 설명한다. 다음 4분에는 막혔던 일을 듣고 마지막 3분에는 함께 할 행동을 정한다.</p><figure><div class="bar"><b>보여 주기</b><i style="width:75.00%"></i><strong>3</strong></div><div class="bar"><b>들어 주기</b><i style="width:100.00%"></i><strong>4</strong></div><div class="bar"><b>정하기</b><i style="width:75.00%"></i><strong>3</strong></div></figure>
+    <p>예를 들어 이번 주에는 문제를 푼 뒤 한 줄 이유를 쓰기로 했다. 아이는 토요일에 한 장을 고른다. 보호자는 이유를 듣고 이해한 내용을 자기 말로 되돌려 준다.</p><section class="activity"><b>직접 해 보기</b><p>오늘 회의에서 다음 주에도 남기고 싶은 말 한 줄을 적자.</p>
+    <div class="rule"></div></section>
+    <div class="answer"><b>풀이와 생각거리</b><p>“설명을 들으니 네가 왜 그 답을 골랐는지 알겠어.” 결과가 달라지기 전에도 구체적인 과정은 인정할 수 있다.</p></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>109</b></footer></article><article id="p110" class="paper " style="--accent:#00736b">
+    <header><a href="#p2">08　가족이 함께 읽는 장</a><span>예비 중1　 /　 2027</span></header>
+    <h2>원문으로 돌아가는 길</h2><p>2026년 12월 기준으로 살펴본 자료다. 제목을 누르면 원문이나 안내가 열린다. 교육청 지침은 해당 지역과 학년도를 먼저 확인하자.</p><ol class="refs"><li><a href="https://www.ice.go.kr/upload/ice/na/bbs_1671/2026/10/b78a3c2ebc7b4e13aca7b6108c09a721.pdf#page=24" target="_blank" rel="noopener noreferrer">인천교육청 · 2027학년도 중학교 교육과정 편성·운영 도움자료 ↗</a></li><li><a href="https://www.pen.go.kr/upload/dep07/na/bbs_2629/ntt_1164293/doc_0f52v747a%3D62v10%3D4evfa%3Dbav22%3D210av4340vd5c3_v1958.pdf#page=10" target="_blank" rel="noopener noreferrer">부산교육청 · 2026학년도 중학교 학업성적관리 시행지침 ↗</a></li><li><a href="https://www.schoolinfo.go.kr/si/pi/pnsipi_a01_l0.do?searchYear=2026" target="_blank" rel="noopener noreferrer">학교알리미 · 2026년 공시 항목과 시기 ↗</a></li><li><a href="https://star.moe.go.kr/web/contents/m30103.do?id=113843&amp;schM=view" target="_blank" rel="noopener noreferrer">교육부 학교생활기록부 종합지원센터 · 과제형 평가 (2026) ↗</a></li><li><a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&amp;boardSeq=104984&amp;lev=0&amp;m=020402&amp;opType=N&amp;page=3&amp;s=moe&amp;searchType=null&amp;statusYN=W" target="_blank" rel="noopener noreferrer">교육부 · 수행평가 시 인공지능 활용 관리 방안 (2025) ↗</a></li><li><a href="https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition-and-self-regulation" target="_blank" rel="noopener noreferrer">EEF · 메타인지와 자기조절 학습 지도 지침 (2025) ↗</a></li><li><a href="https://ies.ed.gov/ncee/WWC/PracticeGuide/1" target="_blank" rel="noopener noreferrer">미국 교육과학연구소 · 학습과 수업 구성 지침 (2007) ↗</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/40560616/" target="_blank" rel="noopener noreferrer">Bastani 외 · 생성형 AI와 수학 학습 연구 (PNAS, 2025) ↗</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/40833419/" target="_blank" rel="noopener noreferrer">위 논문의 정정 공지 (2025) ↗</a></li><li><a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&amp;boardSeq=96578&amp;lev=0&amp;m=020402&amp;opType=N+&amp;page=1&amp;s=moe&amp;searchType=null&amp;statusYN=W" target="_blank" rel="noopener noreferrer">교육부 · 2028학년도 대입 개편 확정안 (2023) ↗</a></li><li><a href="https://www.hangeul.go.kr/library/about/information" target="_blank" rel="noopener noreferrer">국립한글박물관 · 한글도서관 소개 ↗</a></li><li><a href="https://www.ebsmath.co.kr/cosCenter/noticeView?anocLcnCd=002&amp;anocSno=470&amp;c.page=1" target="_blank" rel="noopener noreferrer">EBSMath · 연산 마스터 안내 ↗</a></li></ol><aside>6학년 3반 교실 연구소　·　무료 배포판　2.0<br><a href="https://parkain707.github.io/middle-school-ebook/">https://parkain707.github.io/middle-school-ebook/</a></aside>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>110</b></footer></article><article id="p111" class="paper cards" style="--accent:#6a4997">
+    <header><a href="#p2">09　AI 질문 카드 50</a><span>예비 중1　 /　 2027</span></header>
+    <h2>국어와 읽기</h2><p>연습용으로 한 문장씩 골라 쓰자. 도구의 연령 조건과 학교의 허용 범위를 먼저 확인하고, 개인정보와 실제 평가 문제는 입력하지 않는다.</p><div class="prompt"><b>01</b><span>나는 글에서 예와 주장을 구분하고 싶어. 네가 네 문장짜리 짧은 글을 만들고 주장 한 줄을 내가 고를 때까지 기다려 줘.</span><button class="screen" aria-label="1번 질문 복사">복사</button></div><div class="prompt"><b>02</b><span>비슷한 뜻의 ‘제한’과 ‘금지’ 중 하나만 자연스러운 빈칸 문제를 내고 내 선택의 이유부터 물어봐.</span><button class="screen" aria-label="2번 질문 복사">복사</button></div><div class="prompt"><b>03</b><span>아래에 내가 만든 요약을 붙일게. 빠진 근거가 있는지 질문 하나만 해 줘. 새 문장을 대신 쓰지 마.</span><button class="screen" aria-label="3번 질문 복사">복사</button></div><div class="prompt"><b>04</b><span>인물의 기분을 직접 말하지 않는 짧은 장면을 만들어 줘. 내가 단서 두 개를 찾으면 다른 해석도 물어봐.</span><button class="screen" aria-label="4번 질문 복사">복사</button></div><div class="prompt"><b>05</b><span>같은 주제의 서로 다른 제목을 제시해 줘. 더 정확한 제목을 고를 수 있도록 가상의 본문 세 문장도 줘.</span><button class="screen" aria-label="5번 질문 복사">복사</button></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>111</b></footer></article><article id="p112" class="paper cards" style="--accent:#6a4997">
+    <header><a href="#p2">09　AI 질문 카드 50</a><span>예비 중1　 /　 2027</span></header>
+    <h2>수학과 수 감각</h2><p>연습용으로 한 문장씩 골라 쓰자. 도구의 연령 조건과 학교의 허용 범위를 먼저 확인하고, 개인정보와 실제 평가 문제는 입력하지 않는다.</p><div class="prompt"><b>06</b><span>−4와 −2 중 더 큰 수를 고르는 문제를 내 줘. 틀리면 수직선에서 어느 쪽이 오른쪽인지 먼저 물어봐.</span><button class="screen" aria-label="6번 질문 복사">복사</button></div><div class="prompt"><b>07</b><span>온도가 음수에서 양수로 바뀌는 가상의 이야기를 지어 줘. 처음 온도와 변화량 중 무엇이 미지수인지 내가 말할게.</span><button class="screen" aria-label="7번 질문 복사">복사</button></div><div class="prompt"><b>08</b><span>분모가 다른 두 분수를 더하는 문제 하나를 내 줘. 통분한 내 그림을 말로 설명하면 칸 수가 맞는지만 확인해 줘.</span><button class="screen" aria-label="8번 질문 복사">복사</button></div><div class="prompt"><b>09</b><span>절댓값이 같지만 서로 다른 수를 찾게 질문해 줘. 그다음 두 수의 합을 내가 예상하게 해 줘.</span><button class="screen" aria-label="9번 질문 복사">복사</button></div><div class="prompt"><b>10</b><span>정답이 0이 되는 덧셈을 내가 세 개 만들게. 공통 규칙이 무엇인지 내 말로 정리하게 해 줘.</span><button class="screen" aria-label="10번 질문 복사">복사</button></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>112</b></footer></article><article id="p113" class="paper cards" style="--accent:#6a4997">
+    <header><a href="#p2">09　AI 질문 카드 50</a><span>예비 중1　 /　 2027</span></header>
+    <h2>수학과 추론</h2><p>연습용으로 한 문장씩 골라 쓰자. 도구의 연령 조건과 학교의 허용 범위를 먼저 확인하고, 개인정보와 실제 평가 문제는 입력하지 않는다.</p><div class="prompt"><b>11</b><span>고정 비용과 물건 한 개 값이 있는 상황을 만들어 줘. 식을 먼저 보여 주지 말고 내가 x의 뜻을 정하게 해 줘.</span><button class="screen" aria-label="11번 질문 복사">복사</button></div><div class="prompt"><b>12</b><span>방정식 풀이에서 한 줄만 틀린 예시를 줘. 내가 줄 번호와 이유를 둘 다 말할 때까지 어디가 틀렸는지 숨겨 줘.</span><button class="screen" aria-label="12번 질문 복사">복사</button></div><div class="prompt"><b>13</b><span>정수 좌표 한 점을 제시하고 가로축에 대칭인 점을 물어봐. 내 답에서 어느 좌표가 바뀌었는지 되물어 줘.</span><button class="screen" aria-label="13번 질문 복사">복사</button></div><div class="prompt"><b>14</b><span>같은 결과가 나오는 서로 다른 계산 순서를 비교하고 싶어. 괄호가 있는 쉬운 일차방정식 한 개만 내 줘.</span><button class="screen" aria-label="14번 질문 복사">복사</button></div><div class="prompt"><b>15</b><span>가상의 두 반에서 같은 인원인데 비율이 다른 사례를 만들어 줘. 내가 전체 수를 먼저 찾도록 기다려 줘.</span><button class="screen" aria-label="15번 질문 복사">복사</button></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>113</b></footer></article><article id="p114" class="paper cards" style="--accent:#6a4997">
+    <header><a href="#p2">09　AI 질문 카드 50</a><span>예비 중1　 /　 2027</span></header>
+    <h2>영어와 말하기</h2><p>연습용으로 한 문장씩 골라 쓰자. 도구의 연령 조건과 학교의 허용 범위를 먼저 확인하고, 개인정보와 실제 평가 문제는 입력하지 않는다.</p><div class="prompt"><b>16</b><span>쉬운 영어로 날씨를 묻는 친구가 되어 줘. 한 문장씩 두 번 주고받은 뒤 내가 고칠 점 하나만 말해 줘.</span><button class="screen" aria-label="16번 질문 복사">복사</button></div><div class="prompt"><b>17</b><span>일반동사 현재형이 들어간 문장을 줘. 주어를 한 명에서 여러 명으로 바꾸는 건 내가 할게.</span><button class="screen" aria-label="17번 질문 복사">복사</button></div><div class="prompt"><b>18</b><span>학교 도서관에서 책을 찾는 영어 대화를 연습하자. 내가 막히면 영어 낱말 한 개만 힌트로 줘.</span><button class="screen" aria-label="18번 질문 복사">복사</button></div><div class="prompt"><b>19</b><span>but과 so 중 하나가 필요한 두 문장을 만들어 줘. 내가 이유를 한국어로 설명하면 의미가 맞는지 확인해 줘.</span><button class="screen" aria-label="19번 질문 복사">복사</button></div><div class="prompt"><b>20</b><span>내가 쓴 세 문장의 시제가 중간에 바뀌는지 알려 줘. 문장 전체를 고치지 말고 해당 동사만 표시해 줘.</span><button class="screen" aria-label="20번 질문 복사">복사</button></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>114</b></footer></article><article id="p115" class="paper cards" style="--accent:#6a4997">
+    <header><a href="#p2">09　AI 질문 카드 50</a><span>예비 중1　 /　 2027</span></header>
+    <h2>과학과 탐구</h2><p>연습용으로 한 문장씩 골라 쓰자. 도구의 연령 조건과 학교의 허용 범위를 먼저 확인하고, 개인정보와 실제 평가 문제는 입력하지 않는다.</p><div class="prompt"><b>21</b><span>얼음이 녹는 시간에 영향을 줄 만한 조건 세 가지를 줘. 어떤 변인 하나만 바꿀지 내가 정하고 이유를 말할게.</span><button class="screen" aria-label="21번 질문 복사">복사</button></div><div class="prompt"><b>22</b><span>가상의 온도 측정값 네 개를 같은 시간 간격으로 만들어 줘. 내가 변화량을 말한 뒤 계산을 확인해 줘.</span><button class="screen" aria-label="22번 질문 복사">복사</button></div><div class="prompt"><b>23</b><span>실험 기록에 단위 하나가 빠진 표를 만들어 줘. 빠진 곳을 찾으면 왜 중요한지 내게 질문해 줘.</span><button class="screen" aria-label="23번 질문 복사">복사</button></div><div class="prompt"><b>24</b><span>밀폐된 용기 속 물이 증발할 때 달라지는 것과 유지되는 것을 하나씩 물어봐. 먼저 입자 그림을 말로 설명할게.</span><button class="screen" aria-label="24번 질문 복사">복사</button></div><div class="prompt"><b>25</b><span>세 번의 측정값 중 하나가 크게 다른 가상의 상황을 만들어 줘. 원인을 단정하지 말고 추가 기록을 묻게 해 줘.</span><button class="screen" aria-label="25번 질문 복사">복사</button></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>115</b></footer></article><article id="p116" class="paper cards" style="--accent:#6a4997">
+    <header><a href="#p2">09　AI 질문 카드 50</a><span>예비 중1　 /　 2027</span></header>
+    <h2>사회와 역사</h2><p>연습용으로 한 문장씩 골라 쓰자. 도구의 연령 조건과 학교의 허용 범위를 먼저 확인하고, 개인정보와 실제 평가 문제는 입력하지 않는다.</p><div class="prompt"><b>26</b><span>가상의 통학 통계로 인원과 비율을 구별하는 문제를 내 줘. 자료를 실제 통계와 혼동하지 않게 연습용이라고 표시해 줘.</span><button class="screen" aria-label="26번 질문 복사">복사</button></div><div class="prompt"><b>27</b><span>역사 사건에 대해 내가 쓴 원인과 결과를 읽고 순서만으로 인과관계를 단정한 곳을 질문으로 짚어 줘.</span><button class="screen" aria-label="27번 질문 복사">복사</button></div><div class="prompt"><b>28</b><span>같은 가상의 장터를 상인과 관리가 다르게 묘사한 문장을 줘. 두 사람에게 공통된 관찰을 내가 찾을게.</span><button class="screen" aria-label="28번 질문 복사">복사</button></div><div class="prompt"><b>29</b><span>축척 1 대 10,000 지도에서 두 구간을 걷는 짧은 문제를 만들어 줘. cm를 m로 바꾸는 과정은 내가 쓸게.</span><button class="screen" aria-label="29번 질문 복사">복사</button></div><div class="prompt"><b>30</b><span>자료에 담긴 지역과 시기를 확인하는 연습을 하자. 어느 한 지역의 결론을 전국으로 넓힌 가상 문장을 하나만 줘.</span><button class="screen" aria-label="30번 질문 복사">복사</button></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>116</b></footer></article><article id="p117" class="paper cards" style="--accent:#6a4997">
+    <header><a href="#p2">09　AI 질문 카드 50</a><span>예비 중1　 /　 2027</span></header>
+    <h2>정보와 디지털 문해력</h2><p>연습용으로 한 문장씩 골라 쓰자. 도구의 연령 조건과 학교의 허용 범위를 먼저 확인하고, 개인정보와 실제 평가 문제는 입력하지 않는다.</p><div class="prompt"><b>31</b><span>두 수 중 큰 수를 찾는 절차를 내가 말할게. 두 수가 같을 때 어떤 일이 생기는지 질문해 줘.</span><button class="screen" aria-label="31번 질문 복사">복사</button></div><div class="prompt"><b>32</b><span>반복문에서 한 줄만 위치가 잘못된 짧은 의사 코드를 줘. 실행하기 전에 내가 결과를 예상하게 해 줘.</span><button class="screen" aria-label="32번 질문 복사">복사</button></div><div class="prompt"><b>33</b><span>화려한 제목과 신중한 본문으로 된 가상 뉴스 한 문단을 써 줘. 제목이 놓친 조건을 내가 찾을게.</span><button class="screen" aria-label="33번 질문 복사">복사</button></div><div class="prompt"><b>34</b><span>가상의 자료 출처 카드에 필요한 항목 하나를 비워 줘. 찾을 수 없는 진짜 논문 이름은 만들지 마.</span><button class="screen" aria-label="34번 질문 복사">복사</button></div><div class="prompt"><b>35</b><span>같은 두 값을 서로 다른 기준점으로 그리는 활동을 하자. 축의 시작점을 바꿔도 변하지 않는 사실을 질문해 줘.</span><button class="screen" aria-label="35번 질문 복사">복사</button></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>117</b></footer></article><article id="p118" class="paper cards" style="--accent:#6a4997">
+    <header><a href="#p2">09　AI 질문 카드 50</a><span>예비 중1　 /　 2027</span></header>
+    <h2>토론과 발표</h2><p>연습용으로 한 문장씩 골라 쓰자. 도구의 연령 조건과 학교의 허용 범위를 먼저 확인하고, 개인정보와 실제 평가 문제는 입력하지 않는다.</p><div class="prompt"><b>36</b><span>학교 텃밭을 주제로 나와 다른 의견을 말해 줘. 내가 네 주장을 정확히 요약했는지 먼저 확인해 줘.</span><button class="screen" aria-label="36번 질문 복사">복사</button></div><div class="prompt"><b>37</b><span>내 의견을 들은 청중 역할을 해 줘. 가장 궁금한 점을 한 가지 묻고 내 대답을 기다려 줘.</span><button class="screen" aria-label="37번 질문 복사">복사</button></div><div class="prompt"><b>38</b><span>협동과 공정이 부딪치는 가상의 모둠 상황을 만들어 줘. 내가 고른 대안으로 불편해질 사람이 있는지 물어봐.</span><button class="screen" aria-label="38번 질문 복사">복사</button></div><div class="prompt"><b>39</b><span>내가 만든 발표의 세 소제목을 보고 순서가 자연스러운지 확인할 질문 한 개를 줘. 대본은 쓰지 마.</span><button class="screen" aria-label="39번 질문 복사">복사</button></div><div class="prompt"><b>40</b><span>도서관 운영 시간을 주제로 내가 제시한 근거가 누구의 입장을 빠뜨렸을지 한 가지 질문해 줘.</span><button class="screen" aria-label="40번 질문 복사">복사</button></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>118</b></footer></article><article id="p119" class="paper cards" style="--accent:#6a4997">
+    <header><a href="#p2">09　AI 질문 카드 50</a><span>예비 중1　 /　 2027</span></header>
+    <h2>계획과 복습</h2><p>연습용으로 한 문장씩 골라 쓰자. 도구의 연령 조건과 학교의 허용 범위를 먼저 확인하고, 개인정보와 실제 평가 문제는 입력하지 않는다.</p><div class="prompt"><b>41</b><span>오늘 25분이 있어. 내가 공부할 두 주제를 말하면 가장 중요한 것부터 고르도록 질문 두 개를 차례대로 해 줘.</span><button class="screen" aria-label="41번 질문 복사">복사</button></div><div class="prompt"><b>42</b><span>내가 개념 하나를 가르치는 역할을 맡을게. 너는 쉬운 예를 요구하는 학생처럼 한 번에 질문 하나만 해 줘.</span><button class="screen" aria-label="42번 질문 복사">복사</button></div><div class="prompt"><b>43</b><span>어제 공부한 세 낱말을 줄게. 한 번에 하나씩 뜻을 가리고 예문으로 물어봐. 틀리면 잠시 뒤 다시 물어봐.</span><button class="screen" aria-label="43번 질문 복사">복사</button></div><div class="prompt"><b>44</b><span>내가 반복해서 틀린 이유를 말할게. 개념 이해, 조건 읽기, 계산, 표현 중 무엇인지 스스로 나누게 도와줘.</span><button class="screen" aria-label="44번 질문 복사">복사</button></div><div class="prompt"><b>45</b><span>이번 주 계획에서 제대로 된 일 하나와 막힌 일 하나를 물어봐. 다음 주에 바꿀 행동은 내가 선택할게.</span><button class="screen" aria-label="45번 질문 복사">복사</button></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>119</b></footer></article><article id="p120" class="paper cards" style="--accent:#6a4997">
+    <header><a href="#p2">09　AI 질문 카드 50</a><span>예비 중1　 /　 2027</span></header>
+    <h2>보호자와 함께</h2><p>연습용으로 한 문장씩 골라 쓰자. 도구의 연령 조건과 학교의 허용 범위를 먼저 확인하고, 개인정보와 실제 평가 문제는 입력하지 않는다.</p><div class="prompt"><b>46</b><span>아이와 번갈아 풀 수 있는 생활 속 분수 문제를 하나 내 줘. 두 사람이 서로 다른 방법을 설명하게 해 줘.</span><button class="screen" aria-label="46번 질문 복사">복사</button></div><div class="prompt"><b>47</b><span>아이가 모른다고 할 때 정답을 바로 말하지 않고 던질 수 있는 짧은 질문 세 개를 만들어 줘.</span><button class="screen" aria-label="47번 질문 복사">복사</button></div><div class="prompt"><b>48</b><span>선택지가 두 개인 가상의 주말 시간표를 만들어 줘. 아이가 각 시간표의 장단점을 비교하게 해 줘.</span><button class="screen" aria-label="48번 질문 복사">복사</button></div><div class="prompt"><b>49</b><span>중학교 첫 주에 담임 선생님께 물어볼 만한 상황을 하나 제시해 줘. 부모와 아이가 역할을 바꿔 연습할게.</span><button class="screen" aria-label="49번 질문 복사">복사</button></div><div class="prompt"><b>50</b><span>60일 계획을 마친 뒤 가족이 함께 답할 회고 질문을 세 개만 만들어 줘. 성적보다 직접 달라진 행동을 물어봐.</span><button class="screen" aria-label="50번 질문 복사">복사</button></div>
+    <footer><a href="#p1">꿈을 여는 공부의 새벽　2.0</a><b>120</b></footer></article></main>
+<script>'use strict';
+const $ = selector => document.querySelector(selector);
+const all = selector => Array.from(document.querySelectorAll(selector));
+const make = tag => document.createElement(tag);
+const key = 'dawn.study.v2';
+const days = all('[data-day]');
+let errors = [0,0,0,0];
+function unavailable(){
+  $('#privacy').textContent = '현재 브라우저에서는 기록을 저장할 수 없습니다. 창을 닫기 전에 따로 기록해 주세요.';
+}
+try {
+  const saved = JSON.parse(localStorage.getItem(key));
+  if (saved) {
+    days.forEach((day,i) => day.checked = saved.days?.[i] === true);
+    errors = errors.map((_,i) => Number.isSafeInteger(saved.errors?.[i]) && saved.errors[i]>=0 ? saved.errors[i] : 0);
+  }
+} catch { unavailable(); }
+function save(){
+  try { localStorage.setItem(key, JSON.stringify({days:days.map(d=>d.checked),errors})); }
+  catch { unavailable(); }
+}
+function progress(){
+  const total = days.filter(d=>d.checked).length;
+  const next = days.find(d=>!d.checked);
+  $('#total').value = total;
+  $('#count').textContent = total+' / 60일　'+Math.round(total*100/60)+'%';
+  $('#next').replaceChildren();
+  $('#done').disabled = !next;
+  if (!next) {
+    $('#next').innerHTML = '60일을 마쳤어요. <a href="#p100">첫날과 비교하기</a>';
+    return;
+  }
+  const link = make('a');
+  link.href = '#day'+next.dataset.day;
+  link.textContent = next.nextElementSibling.textContent;
+  $('#next').append(link);
+  $('#done').onclick = () => { next.checked=true; save(); progress(); };
+}
+days.forEach(day => day.onchange = () => { save(); progress(); });
+progress();
+$('#jump').onsubmit = e => {
+  e.preventDefault();
+  location.hash = 'p'+Number($('#jump input').value);
+};
 
-  <!-- TOP 긴급 공지 바 -->
-  <div class="bg-amber-400 text-slate-950 font-bold text-center py-2.5 px-4 text-sm md:text-base flex items-center justify-center gap-2">
-    <span class="animate-bounce">⚡</span>
-    <span>[공식 출시] 예비 중1 공부 비법 완결본 교재값: <span class="text-red-700 font-extrabold underline">7만 미소</span> (경제앱으로 박희망에게 입금 시 즉시 발송!)</span>
-  </div>
+const questions = [
+  ['의자를 놓은 날은?', '화요일','수요일',0,'수요일은 자리가 다 찬 것을 관찰한 날이다.'],
+  ['독서량도 늘었을까?', '늘었다','알 수 없다',1,'읽은 양을 잰 기록은 없다.'],
+  ['−3과 −1 중 더 큰 수는?', '−3','−1',1,'수직선에서 오른쪽에 있는 −1이다.'],
+  ['2에서 왼쪽으로 다섯 칸 가면?', '−3','7',0,'왼쪽으로 가면 2에서 5를 뺀다.'],
+  ['친구들의 이동 방법은?', '걷기','자전거',1,'ride bikes는 자전거를 탄다는 뜻이다.'],
+  ['Mina and Jun ___ together.', 'walk','walks',0,'두 명이므로 walk를 쓴다.']
+];
+questions.forEach(([q,a,b]) => {
+  const label = make('label'), select = make('select');
+  select.add(new Option('선택',''));
+  select.add(new Option(a,'0'));
+  select.add(new Option(b,'1'));
+  select.required = true;
+  label.append(q,select);
+  $('#quiz button').before(label);
+});
+$('#quiz').onchange = () => $('#feedback').replaceChildren();
+$('#quiz').onsubmit = e => {
+  e.preventDefault();
+  const result = $('#feedback');
+  result.replaceChildren();
+  const fields = all('#quiz select');
+  ['국어','수학','영어'].forEach((subject,i) => {
+    const misses = [2*i,2*i+1].filter(j=>Number(fields[j].value)!==questions[j][3]);
+    const p = make('p'), link = make('a');
+    link.href = '#p'+(i+6);
+    link.textContent = subject+' '+(2-misses.length)+'/2　'+(i+6)+'쪽';
+    p.append(link,'　',misses.length ? misses.map(j=>questions[j][4]).join(' ') : '이유도 설명해 보자.');
+    result.append(p);
+  });
+};
+const fields = [[95,100,30],[95,100,30],[32,40,40]].map((values,i) => {
+  const title = make('span');
+  title.textContent = ['지필 1','지필 2','수행'][i];
+  $('#scores').append(title);
+  return values.map((v,j) => {
+    const el = make('input');
+    el.type='number'; el.step='any'; el.min=0; el.value=v;
+    el.setAttribute('aria-label',title.textContent+' '+['점수','만점','비율'][j]);
+    $('#scores').append(el);
+    return el;
+  });
+});
+function grade(){
+  const data = fields.map(row=>row.map(el=>el.valueAsNumber));
+  if(data.some(([score,max,w])=>![score,max,w].every(Number.isFinite)||score<0||score>max||max<=0||w<0||w>100))
+    return '점수는 0부터 만점까지, 만점은 0보다 크게, 비율은 0~100으로 입력하자.';
+  if(Math.abs(data.reduce((s,row)=>s+row[2],0)-100)>1e-7) return '반영 비율의 합을 100%로 맞춰 보자.';
+  const sums=data.map(([score,max,w])=>score/max*w);
+  const round = n=>Number(n.toFixed(2));
+  return '환산 점수 '+round(sums.reduce((s,v)=>s+v,0))+' / 100점　(영역별 '+sums.map(round).join(', ')+', 소수 둘째 자리까지 표시)';
+}
+$('#scores').oninput = () => $('#grade').textContent = grade();
+$('#scores').oninput();
 
-  <!-- HERO SECTION -->
-  <header class="gradient-hero text-white pt-16 pb-20 px-4 relative overflow-hidden">
-    <div class="max-w-3xl mx-auto text-center relative z-10">
-      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-400/30 text-xs md:text-sm font-semibold mb-6">
-        <i class="fa-solid fa-graduation-cap"></i> 2026-2027 예비 중1 & 초6 학부모 필독서
-      </div>
-      <h1 class="text-3xl md:text-5xl font-black leading-tight mb-4 tracking-tight">
-        "초등학교 때 맨날 100점 맞던 우리 아이,<br/>
-        <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-rose-300 to-cyan-300">중학교 첫 시험에서 58점을 받았습니다."</span>
-      </h1>
-      <p class="text-slate-300 text-base md:text-lg mb-8 max-w-xl mx-auto leading-relaxed">
-        초등 올백의 함정에서 벗어나 사교육비 500만 원을 아끼는<br class="hidden sm:block"/>
-        <strong>상위 1% 자율주도 중학교 공부 시크릿 전자책 + 60일 실행 워크북</strong>
-      </p>
-
-      <!-- 3D 도서 목업 및 구매 박스 -->
-      <div class="bg-white/10 backdrop-blur-md p-6 rounded-3xl border border-white/20 max-w-lg mx-auto card-shadow">
-        <div class="flex justify-center mb-6">
-          <img src="cover.jpg" alt="꿈을 여는 공부의 새벽 - 예비 중학생을 위한 빛나는 시작" class="w-64 md:w-72 h-auto rounded-2xl shadow-2xl border-2 border-white/30 transform hover:scale-105 transition duration-300">
-        </div>
-        <div class="text-left bg-slate-900/60 p-4 rounded-xl border border-white/10 mb-5">
-          <div class="flex justify-between items-center text-sm mb-1">
-            <span class="text-slate-400">정가</span>
-            <span class="text-slate-400 line-through">100,000 미소</span>
-          </div>
-          <div class="flex justify-between items-baseline">
-            <span class="text-amber-400 font-extrabold text-sm">특별 할인가</span>
-            <div>
-              <span id="current-price" class="text-3xl md:text-4xl font-black text-white">70,000</span>
-              <span class="text-lg font-bold text-slate-200">미소</span>
-            </div>
-          </div>
-        </div>
-
-        <a href="#buy-now" class="w-full block bg-gradient-to-r from-amber-400 to-yellow-500 hover:from-amber-300 hover:to-yellow-400 text-slate-950 font-black py-4 rounded-2xl text-lg md:text-xl shadow-lg transform active:scale-95 transition pulse-glow text-center">
-          <i class="fa-solid fa-bolt mr-1"></i> 결제 즉시 다운로드 받기
-        </a>
-        <div class="flex items-center justify-center gap-4 mt-3 text-xs text-slate-300">
-          <span><i class="fa-solid fa-check text-cyan-400"></i> 결제 즉시 자동 발송</span>
-          <span><i class="fa-solid fa-check text-cyan-400"></i> 정식 44페이지 대형 완결본</span>
-          <span><i class="fa-solid fa-check text-cyan-400"></i> 워크북 템플릿 포함</span>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- 메인 상세페이지 (와디즈형 카드뉴스 7장 구성) -->
-  <main class="max-w-2xl mx-auto px-4 py-12 space-y-12">
-
-    <!-- CARD 1: 충격의 현실 (시각적 그래프 탑재) -->
-    <div class="bg-white rounded-3xl p-6 md:p-8 card-shadow border border-slate-100">
-      <span class="text-xs font-bold text-cyan-600 uppercase tracking-widest">Card 01 / Shocking Truth</span>
-      <h2 class="text-2xl font-black text-slate-900 mt-2 mb-4 leading-snug">
-        초등 성적표의 '매우 잘함'은<br/><span class="text-rose-600 underline">달콤한 착시 현상</span>입니다
-      </h2>
-      <p class="text-slate-600 text-sm md:text-base leading-relaxed mb-6">
-        초등학교 단원평가는 시험 전날 문제집 몇 장만 풀어도 누구나 90점을 받습니다. 
-        하지만 중학교 첫 중간고사를 치르는 순간, 상위 30% 안에 들던 아이들의 절반이 60점대로 추락합니다.
-      </p>
-
-      <!-- 📊 [시각 인포그래픽: 초등 vs 중학 90점 이상 비율 격차] -->
-      <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 mb-6">
-        <h4 class="text-xs font-bold text-slate-700 mb-3 flex items-center justify-between">
-          <span>📊 [90점 이상 비율 시각 비교]</span>
-          <span class="text-rose-500 font-semibold text-[11px]">무려 4배 급감!</span>
-        </h4>
-        <div class="space-y-3 text-xs font-semibold">
-          <div>
-            <div class="flex justify-between mb-1">
-              <span class="text-slate-600">초등학교 단원평가 90점 이상</span>
-              <span class="text-blue-600 font-bold">약 62%</span>
-            </div>
-            <div class="w-full bg-slate-200 h-3 rounded-full overflow-hidden">
-              <div class="bg-blue-500 h-full rounded-full transition-all duration-1000" style="width: 62%"></div>
-            </div>
-          </div>
-          <div>
-            <div class="flex justify-between mb-1">
-              <span class="text-slate-600">중학교 첫 내신 90점 이상 (A등급)</span>
-              <span class="text-rose-600 font-bold">약 16%</span>
-            </div>
-            <div class="w-full bg-slate-200 h-3 rounded-full overflow-hidden">
-              <div class="bg-rose-500 h-full rounded-full transition-all duration-1000" style="width: 16%"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-2 gap-4 text-center">
-        <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200">
-          <span class="text-xs text-slate-500 font-semibold">초등학교 단원평가</span>
-          <div class="text-xl font-bold text-slate-700 mt-1">90~100점 흔함</div>
-          <p class="text-xs text-slate-400 mt-1">단기 기억 위주 암기</p>
-        </div>
-        <div class="bg-rose-50 p-4 rounded-2xl border border-rose-200">
-          <span class="text-xs text-rose-500 font-semibold">중학교 첫 시험</span>
-          <div class="text-xl font-bold text-rose-600 mt-1">평균 50~60점대</div>
-          <p class="text-xs text-rose-400 mt-1">수행평가 + 범위 3배 폭발</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- CARD 2: 진짜 원인 분석 (성적 역전 시각 그래프 탑재) -->
-    <div class="bg-white rounded-3xl p-6 md:p-8 card-shadow border border-slate-100">
-      <span class="text-xs font-bold text-cyan-600 uppercase tracking-widest">Card 02 / The Root Cause</span>
-      <h2 class="text-2xl font-black text-slate-900 mt-2 mb-4 leading-snug">
-        중학교 성적의 절반은<br/><span class="text-cyan-600">'수행평가(40~50%)'</span>에서 결정됩니다
-      </h2>
-      <p class="text-slate-600 text-sm md:text-base leading-relaxed mb-4">
-        지필고사 95점을 맞고도 B등급으로 밀려나는 이유를 아시나요? 
-        매주 제출해야 하는 보고서, 서술형 평가, 발표에서 감점을 당하기 때문입니다.
-      </p>
-
-      <!-- 📈 [시각화: 학생 A vs 학생 B 성적 역전 그래프] -->
-      <div class="bg-gradient-to-r from-slate-900 to-indigo-950 text-white p-5 rounded-2xl mb-6 shadow-inner">
-        <h4 class="text-xs font-bold text-amber-400 mb-3 flex items-center justify-between">
-          <span>📈 [수행평가 감점에 따른 성적 역전 시각화]</span>
-          <span class="text-[11px] bg-amber-400/20 text-amber-300 px-2 py-0.5 rounded-full">충격 실화</span>
-        </h4>
-        <div class="space-y-4 text-xs">
-          <!-- 학생 A -->
-          <div>
-            <div class="flex justify-between items-center mb-1">
-              <span class="font-bold text-slate-300">학생 A (지필 95점 + 수행 -8점 감점)</span>
-              <span class="text-rose-400 font-extrabold text-sm">최종 87점 (B등급 🔻)</span>
-            </div>
-            <div class="w-full bg-white/20 h-4 rounded-full overflow-hidden flex">
-              <div class="bg-blue-400 h-full text-[9px] flex items-center justify-center font-bold" style="width: 57%">지필 57점</div>
-              <div class="bg-rose-500 h-full text-[9px] flex items-center justify-center font-bold" style="width: 30%">수행 30점</div>
-            </div>
-          </div>
-          <!-- 학생 B -->
-          <div>
-            <div class="flex justify-between items-center mb-1">
-              <span class="font-bold text-slate-300">학생 B (지필 86점 + 수행 만점)</span>
-              <span class="text-emerald-400 font-extrabold text-sm">최종 91.6점 (A등급 🏆)</span>
-            </div>
-            <div class="w-full bg-white/20 h-4 rounded-full overflow-hidden flex">
-              <div class="bg-blue-400 h-full text-[9px] flex items-center justify-center font-bold" style="width: 51.6%">지필 51.6점</div>
-              <div class="bg-emerald-400 h-full text-[9px] flex items-center justify-center font-bold text-slate-950" style="width: 40%">수행 40점 만점!</div>
-            </div>
-          </div>
-        </div>
-        <p class="text-[11px] text-slate-300 mt-3 border-t border-white/10 pt-2 text-center">
-          💡 <strong>결론</strong>: 수행평가 감점 0점을 사수하는 아이가 무조건 전교권을 차지합니다.
-        </p>
-      </div>
-
-      <div class="bg-amber-50 rounded-2xl p-4 border border-amber-200 text-sm space-y-2 text-slate-800">
-        <div class="flex items-center gap-2 font-bold text-amber-900">
-          <i class="fa-solid fa-triangle-exclamation"></i> 학부모가 모르는 중학교의 3대 덫:
-        </div>
-        <div>1. <strong>자유학기제의 덫</strong>: 1년 동안 시험 없다고 놀다가 중2 때 박살남</div>
-        <div>2. <strong>양치기 문제풀이의 한계</strong>: 개념 이해 없는 단순 문제풀이의 한계 직면</div>
-        <div>3. <strong>어휘력 붕괴</strong>: 비문학 독해력이 부족해 수학/과학 서술형 문제를 이해 못함</div>
-      </div>
-    </div>
-
-    <!-- CARD 3: 솔루션 공개 -->
-    <div class="bg-white rounded-3xl p-6 md:p-8 card-shadow border border-slate-100">
-      <span class="text-xs font-bold text-cyan-600 uppercase tracking-widest">Card 03 / Secret Formula</span>
-      <h2 class="text-2xl font-black text-slate-900 mt-2 mb-4 leading-snug">
-        상위 1% 전교권 아이들이<br/>몰래 실천하는 <span class="text-emerald-600">3대 공부 근육</span>
-      </h2>
-      <div class="space-y-4">
-        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
-          <div class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center font-black flex-shrink-0">1</div>
-          <div>
-            <h3 class="font-bold text-slate-900">수학 3색 오답노트 & 3분 설명법</h3>
-            <p class="text-xs md:text-sm text-slate-500 mt-1">공식을 아무것도 모르는 동생에게 3분 동안 설명할 수 있는 개념 체화법</p>
-            <!-- 🎨 [시각화: 3색 오답노트 실제 작성 박스] -->
-            <div class="mt-3 p-3 bg-white rounded-xl border border-slate-200 text-[11px] space-y-1.5 shadow-sm">
-              <div class="flex items-center gap-2">
-                <span class="w-3 h-3 rounded-full bg-slate-900 flex-shrink-0"></span>
-                <span class="text-slate-800 font-semibold">[검정펜]</span>
-                <span class="text-slate-500">내가 푼 틀린 풀이 및 오류 지점 (빨간 밑줄)</span>
-              </div>
-              <div class="flex items-center gap-2">
-                <span class="w-3 h-3 rounded-full bg-blue-600 flex-shrink-0"></span>
-                <span class="text-blue-700 font-semibold">[파란펜]</span>
-                <span class="text-blue-600">출제자의 핵심 개념 키워드 1줄 요약</span>
-              </div>
-              <div class="flex items-center gap-2">
-                <span class="w-3 h-3 rounded-full bg-emerald-500 flex-shrink-0"></span>
-                <span class="text-emerald-700 font-semibold">[초록펜]</span>
-                <span class="text-emerald-600">3일 뒤 백지 재시험 완료 서명 및 날짜</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
-          <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-black flex-shrink-0">2</div>
-          <div>
-            <h3 class="font-bold text-slate-900">수행평가 루브릭 역분석 만점 공식</h3>
-            <p class="text-xs md:text-sm text-slate-500 mt-1">선생님의 채점 기준표를 100% 해킹해 감점 0점을 만드는 두괄식 서술법</p>
-          </div>
-        </div>
-        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
-          <div class="w-10 h-10 rounded-xl bg-cyan-600 text-white flex items-center justify-center font-black flex-shrink-0">3</div>
-          <div>
-            <h3 class="font-bold text-slate-900">하루 15분 비문학 3줄 요약 훈련</h3>
-            <p class="text-xs md:text-sm text-slate-500 mt-1">국어, 역사, 과학 교과서의 문해력을 수직 상승시키는 어휘력 치트키</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- CARD 4: 책 내부 목차 및 구성 -->
-    <div class="bg-white rounded-3xl p-6 md:p-8 card-shadow border border-slate-100">
-      <span class="text-xs font-bold text-cyan-600 uppercase tracking-widest">Card 04 / Inside Look</span>
-      <h2 class="text-2xl font-black text-slate-900 mt-2 mb-4 leading-snug">
-        전자책 구성 & 목차 요약
-      </h2>
-      <div class="border rounded-2xl divide-y text-sm">
-        <div class="p-3.5 bg-slate-50 font-bold text-slate-800 flex justify-between">
-          <span>Part 1. 초등 공부 vs 중등 공부의 결정적 차이 3가지</span>
-          <span class="text-xs text-cyan-600 font-semibold">12 Page</span>
-        </div>
-        <div class="p-3.5 bg-white text-slate-700 flex justify-between">
-          <span>Part 2. 전교 1등의 10대 전 과목(국·영·수·과·사·역사·도덕·기가·정보·한문·음미체) 초격차 공부법</span>
-          <span class="text-xs text-cyan-600 font-semibold">28 Page</span>
-        </div>
-        <div class="p-3.5 bg-white text-slate-700 flex justify-between">
-          <span>Part 3. 초6 겨울방학 60일 완벽 역전 루틴 플래너 & 출력용 서식</span>
-          <span class="text-xs text-cyan-600 font-semibold">10 Page</span>
-        </div>
-        <div class="p-3.5 bg-cyan-50 font-bold text-cyan-900 flex justify-between">
-          <span>🎁 특별부록: 학생용 전교 1등 십계명 + 학부모용 3년 입시 로드맵 & 대화법</span>
-          <span class="text-xs text-cyan-600 font-semibold">10 Page</span>
-        </div>
-      </div>
-      <div class="mt-4 text-center">
-        <button onclick="openPreviewModal()" class="text-sm font-bold text-cyan-600 hover:text-cyan-700 underline">
-          <i class="fa-regular fa-file-pdf mr-1"></i> [첫 3페이지 무료 미리보기 클릭]
-        </button>
-      </div>
-    </div>
-
-    <!-- CARD 5: 특별 제공 혜택 -->
-    <div class="bg-gradient-to-br from-indigo-900 to-slate-900 text-white rounded-3xl p-6 md:p-8 card-shadow">
-      <span class="text-xs font-bold text-amber-400 uppercase tracking-widest">Card 05 / Exclusive Bonus</span>
-      <h2 class="text-2xl font-black mt-2 mb-4">
-        오늘 구매자에게만 제공되는<br/><span class="text-amber-300">2대 한정판 특별 부록</span>
-      </h2>
-      <div class="space-y-4 text-sm">
-        <div class="bg-white/10 p-4 rounded-2xl border border-white/20 flex gap-3">
-          <span class="text-2xl">📑</span>
-          <div>
-            <h4 class="font-bold text-white text-base">부록 1. 초6 겨울방학 60일 데일리 플래너 (출력용 PDF)</h4>
-            <p class="text-slate-300 text-xs mt-1">스마트폰을 내려놓고 스스로 하루 계획을 세우는 30-10-30 몰입 양식지</p>
-          </div>
-        </div>
-        <div class="bg-white/10 p-4 rounded-2xl border border-white/20 flex gap-3">
-          <span class="text-2xl">🎓</span>
-          <div>
-            <h4 class="font-bold text-white text-base">부록 2. 학부모 전용: 사교육비 500만 미소 아끼는 중등 3년 입시 로드맵</h4>
-            <p class="text-slate-300 text-xs mt-1">고교학점제 시대, 중학교 내신 산출 방식과 사춘기 자녀 감정 코칭 가이드</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- CARD 6: 실시간 생생 리뷰 -->
-    <div class="bg-white rounded-3xl p-6 md:p-8 card-shadow border border-slate-100">
-      <span class="text-xs font-bold text-cyan-600 uppercase tracking-widest">Card 06 / Real Reviews</span>
-      <h2 class="text-2xl font-black text-slate-900 mt-2 mb-6">
-        먼저 읽어본 학부모님들의 솔직한 후기
-      </h2>
-      <div class="space-y-4">
-        <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100 text-sm">
-          <div class="flex items-center justify-between mb-2">
-            <span class="font-bold text-slate-800">목동 예비 중1 맘 (김** 님)</span>
-            <div class="text-amber-400 text-xs">★★★★★</div>
-          </div>
-          <p class="text-slate-600 text-xs md:text-sm">
-            "학원 설명회에서는 비싼 특강 들으라고만 해서 불안했는데, 이 책을 읽고 아이와 겨울방학 루틴을 잡았습니다. 수행평가 감점 0점 공식은 정말 소름 돋네요."
-          </p>
-        </div>
-        <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100 text-sm">
-          <div class="flex items-center justify-between mb-2">
-            <span class="font-bold text-slate-800">분당 초6 학생 (이** 군)</span>
-            <div class="text-amber-400 text-xs">★★★★★</div>
-          </div>
-          <p class="text-slate-600 text-xs md:text-sm">
-            "엄마가 사줘서 읽었는데 잔소리가 아니라 진짜 전교 1등 형이 비밀 알려주는 것 같아서 재밌었어요. 수학 3색 오답노트 바로 시작했습니다!"
-          </p>
-        </div>
-      </div>
-    </div>
-
-    <!-- CARD 7: 다이내믹 프라이싱 & 최종 결제 폼 -->
-    <div id="buy-now" class="bg-white rounded-3xl p-6 md:p-8 card-shadow border-2 border-amber-400">
-      <span class="text-xs font-bold text-amber-600 uppercase tracking-widest">Card 07 / Final Offer</span>
-      <h2 class="text-2xl font-black text-slate-900 mt-2 mb-2">
-        지금 바로 신청하세요
-      </h2>
-      <p class="text-xs text-slate-500 mb-6">
-        ※ 교재값: 70,000 미소 (경제앱으로 박희망에게 입금 확인 즉시 이메일로 자동 발송됩니다)
-      </p>
-
-      <!-- 구매 폼 시뮬레이션 -->
-      <form id="order-form" onsubmit="handleOrder(event)" class="space-y-4">
-        <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">받으실 분 성함</label>
-          <input type="text" id="buyer-name" required placeholder="예: 홍길동" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-cyan-500 text-sm">
-        </div>
-        <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">전자책 수신용 이메일 주소 (PDF 즉시 발송)</label>
-          <input type="email" id="buyer-email" required placeholder="example@naver.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-cyan-500 text-sm">
-        </div>
-        <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">연락처</label>
-          <input type="tel" id="buyer-phone" required placeholder="010-1234-5678" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-cyan-500 text-sm">
-        </div>
-
-        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-xs text-slate-500 space-y-1">
-          <div class="flex justify-between font-bold text-slate-800 text-sm mb-1">
-            <span>최종 교재값</span>
-            <span class="text-red-600 text-lg font-black">70,000 미소</span>
-          </div>
-          <p class="font-bold text-cyan-700">• 결제 수단: 경제앱으로 박희망에게 입금</p>
-          <p>• 발송 방법: 경제앱 입금 확인 즉시 이메일로 다운로드 링크 자동 발송</p>
-        </div>
-
-        <button type="submit" class="w-full bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-slate-950 font-black py-4 rounded-2xl text-lg shadow-lg transform active:scale-95 transition">
-          7만 미소로 즉시 구매하기 (경제앱 입금)
-        </button>
-      </form>
-
-      <!-- ⚖️ 환불 및 법적 규정 (Sentinel 무결점 감사 반영) -->
-      <div class="mt-6 pt-6 border-t border-slate-200 text-[11px] text-slate-400 leading-relaxed space-y-1">
-        <p class="font-bold text-slate-500">📌 [전자상거래법에 따른 청약철회 및 환불 규정 안내]</p>
-        <p>• 본 상품은 전자상거래 등에서의 소비자보호에 관한 법률 제17조 제2항 제5호에 따른 <strong>‘디지털 콘텐츠’</strong>로, 결제 완료 후 이메일 발송 및 다운로드 링크가 제공된 이후에는 청약철회(환불)가 불가능합니다.</p>
-        <p>• 파일 손상 또는 다운로드 오류 발생 시 24시간 이내 무상 재발송을 보장합니다.</p>
-      </div>
-    </div>
-
-  </main>
-
-  <!-- 진짜 3페이지 무료 미리보기 리더기 모달 -->
-  <div id="preview-modal" class="fixed inset-0 bg-black/70 backdrop-blur-md z-50 hidden flex items-center justify-center p-3 md:p-6">
-    <div class="bg-white rounded-3xl max-w-2xl w-full p-5 md:p-7 max-h-[90vh] flex flex-col shadow-2xl border border-slate-200">
-      
-      <!-- 모달 헤더 & 닫기 버튼 -->
-      <div class="flex justify-between items-center pb-3 border-b border-slate-200">
-        <div class="flex items-center gap-2">
-          <span class="text-xl">📖</span>
-          <div>
-            <h3 class="text-base md:text-lg font-black text-slate-900">《꿈을 여는 공부의 새벽》 실전 3페이지 미리보기</h3>
-            <p class="text-[11px] text-slate-400">실제 본권 전자책의 1~3페이지 전문을 그대로 열람하실 수 있습니다.</p>
-          </div>
-        </div>
-        <button onclick="closePreviewModal()" class="text-slate-400 hover:text-slate-700 text-3xl font-light leading-none">&times;</button>
-      </div>
-
-      <!-- 페이지 전환 탭 -->
-      <div class="flex gap-1.5 my-3 bg-slate-100 p-1 rounded-xl text-xs font-bold text-slate-600">
-        <button onclick="goToPage(1)" id="tab-btn-1" class="flex-1 py-2 rounded-lg bg-white text-cyan-600 shadow-sm transition">
-          1P. 표지 & 정식 목차
-        </button>
-        <button onclick="goToPage(2)" id="tab-btn-2" class="flex-1 py-2 rounded-lg text-slate-500 hover:text-slate-800 transition">
-          2P. 프롤로그 전문
-        </button>
-        <button onclick="goToPage(3)" id="tab-btn-3" class="flex-1 py-2 rounded-lg text-slate-500 hover:text-slate-800 transition">
-          3P. 수행평가 만점 공식
-        </button>
-      </div>
-
-      <!-- 페이지 본문 컨테이너 (스크롤 가능) -->
-      <div class="flex-1 overflow-y-auto pr-1 text-slate-700 text-xs md:text-sm leading-relaxed space-y-4 bg-slate-50/50 p-4 rounded-2xl border border-slate-100">
-        
-        <!-- ================= PAGE 1 ================= -->
-        <div id="page-1" class="space-y-4">
-          <div class="text-center py-4 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
-            <span class="inline-block px-3 py-1 bg-cyan-100 text-cyan-800 text-[11px] font-bold rounded-full mb-2">PAGE 01 • 도서 정보 및 전체 목차</span>
-            <h2 class="text-lg md:text-xl font-black text-slate-900">《꿈을 여는 공부의 새벽》</h2>
-            <p class="text-xs text-slate-500 mt-1">예비 중학생을 위한 빛나는 시작 : 자기주도 학습법과 미래의 로드맵</p>
-            <p class="text-[11px] text-slate-400 mt-2">2026-2027 최신 2022 개정 교육과정 반영판 | <strong>지은이: 6학년 3반 담임 선생님</strong></p>
-          </div>
-
-          <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm space-y-3">
-            <h4 class="font-bold text-slate-900 border-b pb-2 text-xs md:text-sm flex items-center justify-between">
-              <span>📑 [본권 정식 목차]</span>
-              <span class="text-slate-400 font-normal">정식 44페이지 대형 완결본</span>
-            </h4>
-            <ul class="text-xs space-y-2 text-slate-600">
-              <li class="font-bold text-slate-800">📌 [프롤로그] 초등 100점의 배신과 중학 성적의 숨겨진 메커니즘 (p.2~5)</li>
-              <li class="pl-3">• 초등 단원평가 100점의 위험한 착시 현상</li>
-              <li class="pl-3">• 점수의 절반을 가르는 복병: 수행평가(40~50%)의 수학적 실체</li>
-              <li class="font-bold text-slate-800 mt-2">🧭 [Part 1] 중학교 수행평가 감점 0점 공식 (루브릭 역분석) (p.6~15)</li>
-              <li class="pl-3">• 국어/사회: PREP 4단계 서평 및 논술 보고서 템플릿</li>
-              <li class="pl-3">• 과학: 조작변인·통제변인·오차분석 4요소 체크리스트</li>
-              <li class="pl-3">• 영어: 1분 스피치 & 영작 감점 방지 3계명</li>
-              <li class="font-bold text-slate-800 mt-2">📚 [Part 2] 전교 1등의 10대 전 과목 초격차 실전 공부법 (p.16~45)</li>
-              <li class="pl-3">• 수학: 백지 개념 복습법 & 3색 오답노트 시스템</li>
-              <li class="pl-3">• 영어: 문법 5대 기둥 & 망각곡선 3일 누적 암기법</li>
-              <li class="pl-3">• 국어·역사·도덕·기가·정보·한문·음미체 복병 과목 100% 공략법</li>
-              <li class="font-bold text-slate-800 mt-2">⏰ [Part 3] 초6 겨울방학 60일 완벽 역전 루틴 플래너 & 출력 서식 (p.46~52)</li>
-              <li class="font-bold text-slate-800 mt-2">🎁 [특별부록 1&2] 학생용 전교 1등 십계명 + 학부모용 3년 입시 로드맵 (p.53~60)</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- ================= PAGE 2 ================= -->
-        <div id="page-2" class="space-y-4 hidden">
-          <div class="text-center py-2 border-b">
-            <span class="inline-block px-3 py-1 bg-cyan-100 text-cyan-800 text-[11px] font-bold rounded-full">PAGE 02 • 프롤로그 전문</span>
-            <h3 class="text-base font-black text-slate-900 mt-2">"초등 성적표의 '매우 잘함'은 달콤한 착시 현상입니다"</h3>
-          </div>
-
-          <p class="leading-relaxed">
-            초등학교 시절 성적표에 찍힌 '매우 잘함'과 단원평가 100점 시험지들을 보며 안도하셨습니까? 냉정하게 말씀드립니다. 그것은 아이의 진짜 실력이 아니라 <strong>‘단기 기억의 착시’</strong>입니다.
-          </p>
-
-          <div class="bg-amber-50 p-3.5 rounded-xl border border-amber-200 text-xs space-y-1.5 text-slate-800">
-            <p class="font-bold text-amber-900">⚠️ 초등 시험과 중학교 시험의 결정적 차이:</p>
-            <p>1. <strong>시험 범위의 폭발</strong>: 교과서 20쪽에서 150쪽 이상으로 3~5배 이상 급증</p>
-            <p>2. <strong>문제 유형의 급변</strong>: 단순 암기형 단답식 → 복합 사고력 및 서술형 30%</p>
-            <p>3. <strong>성적의 급락</strong>: 초등 올백 맞던 아이의 절반이 중1 첫 시험에서 50~60점대 성적표를 받아 들고 멘붕에 빠짐</p>
-          </div>
-
-          <p class="leading-relaxed">
-            초등학교 때는 시험 전날 문제집 몇 장만 풀어도 누구나 90점을 받았습니다. 하지만 중학교는 배운 내용이 누적되어 출제됩니다. '공부하는 방법'과 '공부 근육'을 미리 만들지 않은 채 중학교에 올라간 아이는 첫 시험에서 좌절을 겪고 "나는 공부를 못하나 봐"라며 수포자, 영포자의 길로 들어서게 됩니다.
-          </p>
-          <p class="leading-relaxed">
-            이 책은 그 비극을 막기 위해 쓰였습니다. 사교육에 수백만 원을 쏟아붓지 않고도, 스스로 교과서 개념을 씹어 삼키고 상위 1%로 도약하는 구체적인 행동 매뉴얼을 전수합니다.
-          </p>
-        </div>
-
-        <!-- ================= PAGE 3 ================= -->
-        <div id="page-3" class="space-y-4 hidden">
-          <div class="text-center py-2 border-b">
-            <span class="inline-block px-3 py-1 bg-cyan-100 text-cyan-800 text-[11px] font-bold rounded-full">PAGE 03 • Part 1 본문 발췌 전문</span>
-            <h3 class="text-base font-black text-slate-900 mt-2">점수의 절반을 가르는 복병: 수행평가(40~50%)의 실체</h3>
-          </div>
-
-          <p class="leading-relaxed">
-            많은 학부모님과 학생들이 지필고사(중간고사)에만 목숨을 겁니다. 하지만 중학교 성적의 40~50%는 매주 치러지는 <strong>‘수행평가’</strong>에서 갈립니다.
-          </p>
-
-          <div class="bg-rose-50 p-3 rounded-xl border border-rose-200 text-xs">
-            <p class="font-bold text-rose-800 mb-1">🚨 충격적인 성적 산출 공식의 진실</p>
-            <p>• <strong>학생 A</strong>: 중간지필 95점 + 수행평가 감점(-8점) → <strong>최종 87점 (B등급 추락!)</strong></p>
-            <p>• <strong>학생 B</strong>: 중간지필 86점 + 수행평가 만점(40점 확보) → <strong>최종 91.6점 (A등급 달성!)</strong></p>
-          </div>
-
-          <h4 class="font-bold text-slate-900 text-sm mt-3">💡 국어·사회 수행평가: PREP 4단계 만점 서술 공식</h4>
-          <p class="text-xs text-slate-600">선생님은 주관적으로 채점하지 않고 공시된 '루브릭'에 따라 채점합니다. 줄거리 나열을 버리고 아래 4단계를 지키면 무조건 감점 0점입니다.</p>
-
-          <div class="bg-white p-3 rounded-xl border border-slate-200 text-xs space-y-1.5 font-mono">
-            <p><span class="font-bold text-blue-600">[P-주장]</span> "나는 주인공의 선택이 사회적 편견을 깬 용기 있는 행동이었다고 본다."</p>
-            <p><span class="font-bold text-indigo-600">[R-이유]</span> "왜냐하면 당시 제도는 여성의 교육 기회를 원천 박탈하고 있었기 때문이다."</p>
-            <p><span class="font-bold text-emerald-600">[E-근거]</span> "작품 2장에서 주인공이 야학에 몰래 찾아가 글을 배우던 장면이 이를 증명한다."</p>
-            <p><span class="font-bold text-amber-600">[P-결론]</span> "따라서 이 선택은 현대 사회의 유리천장 극복에도 큰 교훈을 준다."</p>
-          </div>
-
-          <div class="bg-amber-100/70 p-3.5 rounded-xl border border-amber-300 text-center">
-            <p class="font-bold text-amber-900 text-xs md:text-sm">🔥 4페이지부터는 수학 3색 오답노트와 10대 전 과목 비법이 시작됩니다!</p>
-            <p class="text-[11px] text-amber-700 mt-1">사교육비 500만 미소을 아끼는 60일 실행 플래너 본권을 지금 즉시 소장하세요.</p>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- 모달 하단 페이지네이션 & CTA 컨트롤러 -->
-      <div class="pt-3 border-t border-slate-200 flex items-center justify-between mt-2">
-        <button onclick="changePage(-1)" id="prev-page-btn" class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold text-slate-600 hover:bg-slate-100 disabled:opacity-30 disabled:pointer-events-none transition">
-          ◀ 이전 페이지
-        </button>
-        <span id="page-indicator" class="text-xs font-extrabold text-cyan-700">1 / 3 페이지</span>
-        <button onclick="changePage(1)" id="next-page-btn" class="px-3 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-bold shadow-sm transition">
-          다음 페이지 ▶
-        </button>
-      </div>
-
-    </div>
-  </div>
-
-  <footer class="bg-slate-900 text-slate-400 text-center py-8 text-xs border-t border-slate-800">
-    <p>© 2026-2027 6학년 3반 교실 연구소. All rights reserved.</p>
-    <p class="mt-1">문의: 6학년 3반 담임 선생님 | 경제앱으로 박희망에게 입금</p>
-  </footer>
-
-  <script>
-    let currentPreviewPage = 1;
-
-    function openPreviewModal() {
-      document.getElementById('preview-modal').classList.remove('hidden');
-      goToPage(1);
-    }
-    function closePreviewModal() {
-      document.getElementById('preview-modal').classList.add('hidden');
-    }
-
-    function goToPage(page) {
-      currentPreviewPage = page;
-      for (let i = 1; i <= 3; i++) {
-        const pageEl = document.getElementById(`page-${i}`);
-        const tabBtn = document.getElementById(`tab-btn-${i}`);
-        if (pageEl && tabBtn) {
-          if (i === page) {
-            pageEl.classList.remove('hidden');
-            tabBtn.className = "flex-1 py-2 rounded-lg bg-white text-cyan-600 shadow-sm transition font-bold";
-          } else {
-            pageEl.classList.add('hidden');
-            tabBtn.className = "flex-1 py-2 rounded-lg text-slate-500 hover:text-slate-800 transition font-normal";
-          }
-        }
-      }
-      document.getElementById('page-indicator').innerText = `${page} / 3 페이지`;
-      document.getElementById('prev-page-btn').disabled = (page === 1);
-      document.getElementById('next-page-btn').disabled = (page === 3);
-    }
-
-    function changePage(delta) {
-      const targetPage = currentPreviewPage + delta;
-      if (targetPage >= 1 && targetPage <= 3) {
-        goToPage(targetPage);
-      }
-    }
-
-    async function handleOrder(e) {
-      e.preventDefault();
-      const name = document.getElementById('buyer-name').value;
-      const email = document.getElementById('buyer-email').value;
-      const phone = document.getElementById('buyer-phone') ? document.getElementById('buyer-phone').value : '';
-
-      try {
-        const response = await fetch('/api/order', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ name, email, phone })
-        });
-        const data = await response.json();
-        if (data.success) {
-          alert(`[주문 접수 및 DB 등록 완료]\n\n주문번호: ${data.order_id}\n신청자: ${data.buyer_name}님\n발송 이메일: ${data.buyer_email}\n교재값: 70,000 미소\n결제 수단: 경제앱으로 박희망에게 입금\n\n경제앱으로 70,000 미소 입금이 확인되는 즉시 등록하신 이메일로 전자책 다운로드 링크가 자동 발송됩니다.`);
-          return;
-        }
-      } catch (err) {
-        console.warn('API connection offline, running local fallback alert:', err);
-      }
-
-      alert(`[입금 및 주문 신청 완료]\n\n신청자: ${name}님\n발송 이메일: ${email}\n교재값: 70,000 미소\n결제 수단: 경제앱으로 박희망에게 입금\n\n경제앱으로 70,000 미소 입금이 확인되는 즉시 등록하신 이메일로 전자책 다운로드 링크가 자동 발송됩니다.`);
-    }
-  </script>
-</body>
-</html>
-
-
+const names = ['개념','조건','계산','표현'];
+const hints = ['개념을 내 말과 예시 하나로 설명하자.','문제에서 주어진 조건에 먼저 표시하자.','부호를 소리 내어 읽고 역산하자.','단위와 결론을 모두 썼는지 확인하자.'];
+function chart(){
+  const total = errors.reduce((a,b)=>a+b,0);
+  all('#errorlist .row').forEach((row,i)=>{
+    row.querySelector('span').textContent = names[i]+' '+errors[i]+'건';
+    row.querySelector('progress').max = total || 1;
+    row.querySelector('progress').value = errors[i];
+    row.querySelector('button').disabled = !errors[i];
+  });
+  $('#tip').textContent=total ? '총 '+total+'건　'+hints.filter((h,i)=>errors[i]===Math.max(...errors)).join(' ') : '기록을 더하면 가장 자주 틀린 원인에 맞는 연습법이 보인다.';
+}
+names.forEach((name,i)=>{
+  const row = make('div');
+  row.className = 'row';
+  row.innerHTML='<span></span><progress aria-label="'+name+' 비중"></progress>';
+  [-1,1].forEach(step=>{
+    const b=make('button');
+    b.textContent=step>0?'+':'−';
+    b.setAttribute('aria-label',name+(step>0?' 추가':' 빼기'));
+    b.onclick=()=>{ errors[i]=Math.max(0,errors[i]+step); save(); chart(); };
+    row.append(b);
+  });
+  $('#errorlist').append(row);
+});
+chart();
+$('#reset').onclick=()=>{
+  if(!confirm('이 브라우저에 저장한 60일 미션과 오답 기록을 모두 지울까요?')) return;
+  days.forEach(d=>d.checked=false);
+  errors.fill(0);
+  try { localStorage.removeItem(key); } catch { unavailable(); }
+  progress(); chart();
+};
+all('.cards').forEach(card=>{
+  const link = make('a');
+  link.textContent=card.querySelector('h2').textContent;
+  link.href='#'+card.id;
+  $('#topics').append(link,make('br'));
+});
+let timer;
+all('.prompt button').forEach(b=>b.onclick=async()=>{
+  const prompt=b.previousElementSibling;
+  try {
+    await navigator.clipboard.writeText(prompt.textContent);
+    $('#notice').textContent='질문을 복사했어요.';
+  } catch {
+    const range=document.createRange();
+    range.selectNodeContents(prompt);
+    getSelection().removeAllRanges();
+    getSelection().addRange(range);
+    $('#notice').textContent='선택된 문장을 직접 복사해 주세요.';
+  }
+  clearTimeout(timer);
+  timer=setTimeout(()=>$('#notice').textContent='',3000);
+});
+</script></body></html>
