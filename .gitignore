@@ -1,5 +1,12 @@
-﻿sent_emails/
+sent_emails/
 __pycache__/
 *.pyc
 .vscode/
 .idea/
+*.db
+*.db-*
+*.sqlite*
+mail_config.json
+sales_state.json
+.env*
+node_modules/

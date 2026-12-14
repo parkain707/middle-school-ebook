@@ -1,0 +1,12 @@
+ice|인천교육청 · 2027학년도 중학교 교육과정 편성·운영 도움자료|https://www.ice.go.kr/upload/ice/na/bbs_1671/2026/10/b78a3c2ebc7b4e13aca7b6108c09a721.pdf#page=24
+grade|부산교육청 · 2026학년도 중학교 학업성적관리 시행지침|https://www.pen.go.kr/upload/dep07/na/bbs_2629/ntt_1164293/doc_0f52v747a%3D62v10%3D4evfa%3Dbav22%3D210av4340vd5c3_v1958.pdf#page=10
+info|학교알리미 · 2026년 공시 항목과 시기|https://www.schoolinfo.go.kr/si/pi/pnsipi_a01_l0.do?searchYear=2026
+rule|교육부 학교생활기록부 종합지원센터 · 과제형 평가 (2026)|https://star.moe.go.kr/web/contents/m30103.do?id=113843&schM=view
+ai|교육부 · 수행평가 시 인공지능 활용 관리 방안 (2025)|https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=104984&lev=0&m=020402&opType=N&page=3&s=moe&searchType=null&statusYN=W
+eef|EEF · 메타인지와 자기조절 학습 지도 지침 (2025)|https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition-and-self-regulation
+ies|미국 교육과학연구소 · 학습과 수업 구성 지침 (2007)|https://ies.ed.gov/ncee/WWC/PracticeGuide/1
+study|Bastani 외 · 생성형 AI와 수학 학습 연구 (PNAS, 2025)|https://pubmed.ncbi.nlm.nih.gov/40560616/
+errata|위 논문의 정정 공지 (2025)|https://pubmed.ncbi.nlm.nih.gov/40833419/
+exam|교육부 · 2028학년도 대입 개편 확정안 (2023)|https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=96578&lev=0&m=020402&opType=N+&page=1&s=moe&searchType=null&statusYN=W
+hangul|국립한글박물관 · 한글도서관 소개|https://www.hangeul.go.kr/library/about/information
+ebs|EBSMath · 연산 마스터 안내|https://www.ebsmath.co.kr/cosCenter/noticeView?anocLcnCd=002&anocSno=470&c.page=1
