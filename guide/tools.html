@@ -1,11 +1,14 @@
 <nav class="rail screen" aria-label="빠른 이동"><div>
 <a href="#desk">학습 도구</a><a href="#p2">목차</a>
-<form id="jump"><input type="number" required min="1" max="120" aria-label="이동할 쪽" placeholder="1">쪽<button>이동</button></form>
+<form id="jump"><input type="number" required min="1" max="{page_count}" aria-label="이동할 쪽" placeholder="1">쪽<button>이동</button></form>
 <a class="action" href="./ebook_final.pdf" download>PDF 무료 저장</a>
 </div></nav>
 <section class="dock screen" id="desk">
 <div class="row"><h2>꿈을 여는 공부의 새벽 2.0</h2><a href="#p1">책 펼치기 ↓</a></div>
-<p>2027 예비 중1　·　120쪽 전체 무료</p>
+<p>2027 예비 중1　·　{page_count}쪽 전체 무료</p>
+<div class="launch"><b>AI와 생각을 겨뤄 보자</b>
+<p>먼저 내 생각을 적고, AI에게 다른 설명을 부탁해 보자. 답을 그대로 베끼면 스스로 판단할 기회를 놓친다.</p>
+<a href="#p101">14과목 프롬프트 고르기</a>　<a href="#p102">AI 답변 검증하기</a></div>
 <noscript>책은 아래에서 바로 읽을 수 있어요. 학습 도구에는 자바스크립트가 필요합니다.</noscript>
 <div class="mission">
 <div class="row"><b>오늘의 미션</b><a href="#p86">60일 계획표</a></div>
@@ -24,7 +27,7 @@
 <details><summary>오답 원인별로 기록하기</summary>
 <p>처음 틀린 이유를 하나 고르자. 더하기로 한 건씩 넣고 빼기로 고칠 수 있다.</p>
 <div id="errorlist"></div><output id="tip"></output><a href="#p99">오답 노트 펼치기</a></details>
-<details><summary>AI 질문 50개에서 골라 복사하기</summary>
+<details><summary>주제별 짧은 AI 질문 45개</summary>
 <p>카드 옆의 복사 버튼으로 질문 한 개를 가져올 수 있다.</p><div id="topics"></div></details>
 <small id="privacy">미션과 오답 수는 이 브라우저에만 저장됩니다. 공용 기기에서는 다른 사람도 볼 수 있습니다. 점수와 진단 응답은 저장하지 않습니다.</small>
 <button id="reset">학습 기록 지우기</button>

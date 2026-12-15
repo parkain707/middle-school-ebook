@@ -16,8 +16,9 @@ CHAPTERS = [
     (66, '내 공부를 관찰하는 법', '회상 연습과 오답 분석', '#00736b'),
     (76, '입학 후 첫 100일', '교실, 관계, 첫 평가', '#ae4a21'),
     (86, '60일 실천 노트', '하루 한 가지, 다섯 날씩', '#225a9b'),
-    (101, '가족이 함께 읽는 장', '부모 가이드와 참고 자료', '#00736b'),
-    (111, 'AI 질문 카드 50', '주제별로 골라 쓰는 연습 문장', '#6a4997'),
+    (101, '과목별 AI 프롬프트', '14과목 실전 대화와 판단 연습', '#225a9b'),
+    (117, '짧은 AI 질문 45', '주제별로 골라 쓰는 연습 문장', '#6a4997'),
+    (126, '참고 자료', '원문과 출처 확인', '#00736b'),
 ]
 
 
@@ -62,9 +63,9 @@ pages.append(f"""<article class="paper cover" id="p1">
 toc = ''
 for j, (n, title, desc, color) in enumerate(CHAPTERS):
     toc += f'<a style="--accent:{color}" href="#p{n}"><strong>{j+1:02}</strong><b>{title}</b><small>{desc}</small><b>{n}</b></a>'
-page(2, '어디부터 시작할까?', f"""<p>처음 온 학생은 6~8쪽의 여섯 문제를 풀어 보자. 부모님은 101쪽에서 대화를 시작해도 좋다. 아래 장 제목을 누르면 해당 쪽으로 이동한다.</p>
+page(2, '어디부터 시작할까?', f"""<p>6~8쪽에서 내 출발점을 찾자. AI와 공부할 때는 내 생각을 먼저 적고, 다른 관점을 들은 뒤 근거를 따져 내 말로 설명하자.</p>
 <nav class="toc">{toc}</nav>
-<aside>먼저 손으로 풀고 아래의 예시와 비교하자. 점수와 실험값은 연습용이다. 학교의 최신 안내를 우선하고, 110쪽에서 근거 자료를 확인하자.</aside>""")
+<aside>먼저 손으로 풀고 아래의 예시와 비교하자. 점수와 실험값은 연습용이다. 학교의 최신 안내를 우선하고, 126쪽에서 근거 자료를 확인하자.</aside>""")
 
 
 def lesson(n, title, opening, visual, explanation, task, answer, src=''):
@@ -75,7 +76,7 @@ def lesson(n, title, opening, visual, explanation, task, answer, src=''):
     <div class="answer"><b>풀이와 생각거리</b><p>{h(answer)}</p></div>{note}""")
 
 
-for file, first, count in [('01',3,8),('02',11,15),('03',26,25),('04',51,15),('05',66,20),('06',101,9)]:
+for file, first, count in [('01',3,8),('02',11,15),('03',26,25),('04',51,15),('05',66,20)]:
     entries = rows(file)
     assert len(entries) == count
     if file == '01':
@@ -102,21 +103,63 @@ for file, first, count in [('01',3,8),('02',11,15),('03',26,25),('04',51,15),('0
         for n,(title,intro,lines) in enumerate(sheets,98):
             page(n,title,f'<p>{intro}</p>'+''.join(f'<section class="worksheet"><b>{i:02}　{k}</b><div class="rule"></div></section>' for i,k in enumerate(lines,1)))
 
-page(110,'원문으로 돌아가는 길','<p>2026년 12월 기준으로 살펴본 자료다. 제목을 누르면 원문이나 안내가 열린다. 교육청 지침은 해당 지역과 학년도를 먼저 확인하자.</p><ol class="refs">'+''.join(f'<li>{cite(k)}</li>' for k in sources)+f'</ol><aside>6학년 3반 교실 연구소　·　무료 배포판　2.0<br><a href="{URL}">{URL}</a></aside>')
+subjects = read('subjects.txt').strip().split('\n\n')
+assert len(subjects) == 14
+links = ''
+for n, block in enumerate(subjects, 103):
+    name = block.split('|')[0]
+    links += f'<a href="#p{n}">{h(name)} <b>{n}</b></a>'
+
+page(101, '오늘은 어떤 과목을 연습할까?', f"""
+<p>프롬프트는 AI에 건네는 요청문이다. 한 가지를 골라 [ ] 안의 예시를 그대로 쓰거나 네가 만든 예로 바꿔 보자.</p>
+<nav class="subjects" aria-label="과목별 프롬프트">{links}</nav>
+<div class="dialogue"><b>예시 대화　/　수학</b>
+<p><strong>나</strong>　2x + 3 = 15에서 x는 9 같아. 검산할 질문만 해 줘.</p>
+<p><strong>AI</strong>　x 자리에 9를 넣으면 왼쪽도 15가 될까?</p>
+<p><strong>나</strong>　21이네! 양쪽에서 3을 빼면 2x가 12라서 x는 6이야. 2 × 6 + 3 = 15로 확인했어.</p></div>
+<aside>이용 연령과 학교 규칙을 확인하자. 개인정보와 실제 평가 문제는 넣지 말자. AI를 쓸 수 없다면 짝과 연습하자. <a href="#p52">52쪽</a></aside>
+<a href="#p102">다음 연습　/　AI가 자신 있게 틀렸다면? →</a>""")
+
+page(102, 'AI의 설명, 어디까지 믿을까?', f"""
+<p>두 반의 가상 독서 모임 자료다. 먼저 어느 반의 참여율이 더 높은지 예상하고, 그 이유를 종이에 적자.</p>
+<figure>{figure('pair/가 반·20명 중 8명 참여/나 반·40명 중 12명 참여')}</figure>
+<div class="dialogue"><b>AI가 쓴 가상의 답변</b><p>“나 반이 4명 더 참여했어. 그래서 참여율도 나 반이 더 높아.”</p></div>
+<section id="judge"><b>어디까지 동의할까?</b>
+<div class="choices screen"><button>두 문장 모두</button><button>첫 문장만</button><button>둘 다 틀림</button></div>
+<p class="print-only">① 두 문장 모두　　② 첫 문장만　　③ 둘 다 틀림</p>
+<output aria-live="polite"></output></section>
+<details class="reason" open><summary>직접 계산한 뒤 풀이 확인하기</summary>
+<p>② 첫 문장만 맞다. 12 − 8 = 4명이지만 가 반은 8 ÷ 20 = 40%, 나 반은 12 ÷ 40 = 30%다. 전체 인원이 다르면 참여자 수만으로 참여율을 판단할 수 없다.</p></details>
+<aside><b>화면을 덮고 다시 도전</b>　나 반이 40명 중 16명이라면? 참여율을 다시 계산하고, 처음과 비교해 판단이 달라진 이유를 말해 보자. <a href="#p101">과목 선택</a></aside>""")
+
+for n, block in enumerate(subjects, 103):
+    intro, *cards = block.splitlines()
+    name, follow, check = intro.split('|')
+    assert len(cards) == 4
+    body = '<a class="back" href="#p101">← 과목 선택　/　[ ] 안은 바꿔 써도 좋아요</a>'
+    for line in cards + ['이어서 묻기|'+follow]:
+        title, prompt = line.split('|')
+        body += f"""<section class="practice"><h3>{h(title)}</h3><p>{h(prompt)}</p>
+        <button class="screen" aria-label="{h(name)} {h(title)} 복사">복사</button></section>"""
+    body += f'<aside><b>혼자 확인</b>　{h(check)}</aside>'
+    page(n, name+'　/　AI와 연습하기', body, 'subject')
+
+
 for group,(theme,*prompts) in enumerate(rows('prompts')):
     assert len(prompts)==5
     body = '<p>연습용으로 한 문장씩 골라 쓰자. 도구의 연령 조건과 학교의 허용 범위를 먼저 확인하고, 개인정보와 실제 평가 문제는 입력하지 않는다.</p>'
     for i, prompt in enumerate(prompts,group*5+1):
         body += f'<div class="prompt"><b>{i:02}</b><span>{h(prompt)}</span><button class="screen" aria-label="{i}번 질문 복사">복사</button></div>'
-    page(111+group, theme, body,'cards')
+    page(117+group, theme, body,'cards')
 
-assert len(pages)==120
+page(126,'원문으로 돌아가는 길','<p>2026년 12월 기준으로 살펴본 자료다. 제목을 누르면 원문이나 안내가 열린다. 교육청 지침은 해당 지역과 학년도를 먼저 확인하자.</p><ol class="refs">'+''.join(f'<li>{cite(k)}</li>' for k in sources)+f'</ol><aside>6학년 3반 교실 연구소　·　무료 배포판　2.0<br><a href="{URL}">{URL}</a></aside>')
+assert len(pages)==126
 doc = f"""<!doctype html>
 <html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{TITLE} 2.0 | 예비 중1 무료 전자책</title>
-<meta name="description" content="국영수 진단부터 수행평가, AI 활용, 60일 미션까지. 무료로 읽고 PDF로 저장하는 120쪽 중학교 준비 가이드.">
+<meta name="description" content="국영수 진단부터 수행평가, AI 활용, 60일 미션까지. 무료로 읽고 PDF로 저장하는 {len(pages)}쪽 중학교 준비 가이드.">
 <style>{read('style.css')}</style>
-<body>{read('tools.html')}<main>{''.join(pages)}</main>
+<body>{read('tools.html').format(page_count=len(pages))}<main>{''.join(pages)}</main>
 <script>{read('tools.js')}</script></body></html>"""
 save('index.html',doc)
 for name, section in [('landing_page',''),('ebook_60p_expanded','#p1'),('ebook_final_reader','#p1')]:
@@ -124,4 +167,4 @@ for name, section in [('landing_page',''),('ebook_60p_expanded','#p1'),('ebook_f
     save(name+'.html',f'<!doctype html><html lang="ko"><meta charset="utf-8"><title>{TITLE}</title><meta http-equiv="refresh" content="0;url={target}"><a href="{target}">무료 전자책 읽기</a></html>')
 save('embed_widget.html',f"""<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{TITLE}</title>
 <style>body{{margin:0;background:#102e45;color:white;font:16px/1.7 sans-serif;padding:20px}}a{{color:#ffcf78}}strong{{font-size:22px}}</style>
-2027 예비 중1 · 120쪽<br><strong>{TITLE} 2.0</strong><br><a target="_blank" rel="noopener" href="./index.html">무료로 읽기 ↗</a>　<a href="./ebook_final.pdf" target="_blank" rel="noopener">PDF 열기 ↗</a></html>""")
+2027 예비 중1 · {len(pages)}쪽<br><strong>{TITLE} 2.0</strong><br><a target="_blank" rel="noopener" href="./index.html">무료로 읽기 ↗</a>　<a href="./ebook_final.pdf" target="_blank" rel="noopener">PDF 열기 ↗</a></html>""")

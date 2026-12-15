@@ -139,7 +139,7 @@ all('.cards').forEach(card=>{
   $('#topics').append(link,make('br'));
 });
 let timer;
-all('.prompt button').forEach(b=>b.onclick=async()=>{
+all('.prompt button, .practice button').forEach(b=>b.onclick=async()=>{
   const prompt=b.previousElementSibling;
   try {
     await navigator.clipboard.writeText(prompt.textContent);
@@ -153,4 +153,20 @@ all('.prompt button').forEach(b=>b.onclick=async()=>{
   }
   clearTimeout(timer);
   timer=setTimeout(()=>$('#notice').textContent='',3000);
+});
+
+const reason = $('.reason');
+reason.open = false;
+let wasOpen = false;
+window.addEventListener('beforeprint', () => { wasOpen = reason.open; reason.open = true; });
+window.addEventListener('afterprint', () => { reason.open = wasOpen; });
+const feedback = [
+  '두 반의 전체 인원도 같을까? 참여한 수를 각 반 인원으로 나눠 보자.',
+  '맞아! 인원과 비율을 구별했어. 두 비율을 직접 구한 뒤 풀이와 비교해 봐.',
+  '먼저 12명과 8명의 차이를 구해 봐. 첫 문장은 무엇을 비교했을까?'
+];
+const choices = all('#judge button');
+choices.forEach((button,i) => button.onclick = () => {
+  choices.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+  $('#judge output').textContent = feedback[i];
 });

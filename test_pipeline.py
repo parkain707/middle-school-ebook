@@ -49,18 +49,35 @@ class Edition(unittest.TestCase):
         self.assertEqual(status, 200)
         self.assertEqual(headers['Content-Type'], 'application/pdf')
         self.assertTrue(data.startswith(b'%PDF'))
-        self.assertEqual(len(re.findall(rb'/Type\s*/Page\b', data)), 120)
+        self.assertEqual(len(re.findall(rb'/Type\s*/Page\b', data)), 126)
         for name in ('ebook_final.pdf', '꿈을_여는_공부의_새벽_완결본.pdf'):
             self.assertEqual(data, (ROOT / name).read_bytes())
 
     def test_reader(self):
-        self.assertEqual(re.findall(r'id="p(\d+)"',self.html), [str(i) for i in range(1,121)])
+        self.assertEqual(re.findall(r'id="p(\d+)"',self.html), [str(i) for i in range(1,127)])
         self.assertEqual(re.findall(r'data-day="(\d+)"',self.html), [str(i) for i in range(1,61)])
-        self.assertEqual(self.html.count('class="prompt"'), 50)
-        self.assertEqual(self.html.count('<figure>'), 92)
+        self.assertEqual(self.html.count('class="prompt"'), 45)
+        self.assertEqual(self.html.count('<figure>'), 84)
         ids = re.findall(r'\bid="([^"]+)"',self.html)
         self.assertEqual(len(set(ids)),len(ids))
         self.assertFalse(set(re.findall(r'href="#([^"]+)"',self.html)) - set(ids))
+
+    def test_student_prompts(self):
+        self.assertNotRegex(self.html, '학부모|부모님|보호자와 함께|부모 가이드|가족 학습|120쪽')
+        self.assertIn('max="126"', self.html)
+        self.assertIn('무분별한 사용', self.html)
+        names = '국어 수학 영어 과학 사회 역사 도덕 기술·가정 정보 음악 미술 체육 한문 진로와_직업'.split()
+        for n, name in enumerate(names, 103):
+            subject = name.replace('_', ' ')
+            self.assertIn(f'href="#p{n}">{subject} ', self.html)
+            chapter = self.html.split(f'id="p{n}"', 1)[1].split('</article>', 1)[0]
+            self.assertIn(f'<h2>{subject}　/　AI와 연습하기', chapter)
+            self.assertEqual(chapter.count('class="practice"'), 5)
+            self.assertEqual(chapter.count('이어서 묻기</h3>'), 1)
+            self.assertEqual(chapter.count('혼자 확인'), 1)
+            self.assertEqual(len(re.findall(r'<p>[^<]*?\[[^<]+?\][^<]*?</p>', chapter)), 4)
+        prompts = re.findall(r'class="practice"><h3>.+?</h3><p>(.+?)</p>', self.html)
+        self.assertEqual(len(set(prompts)), 70)
 
     def test_no_legacy_data(self):
         for file in ['ebook_system.db','mail_config.json','sales_state.json',
