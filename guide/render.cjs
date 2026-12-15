@@ -13,6 +13,7 @@ async function build() {
     await page.goto(pathToFileURL(path.join(root,'index.html')).href);
     await page.emulateMedia({media:'print'});
     await page.evaluate(()=>document.fonts.ready);
+    await page.locator('.reason').evaluate(el => el.open = true);
     const overflow=await page.locator('article').evaluateAll(articles=>articles.map(a=>[a.id,a.scrollHeight,a.scrollWidth,Math.round(a.lastElementChild.getBoundingClientRect().bottom-a.getBoundingClientRect().bottom)]).filter(([id,h,w,y])=>h>905||w>641||y>-15));
     console.log('overflow',overflow);
     await page.locator('#p1').screenshot({path:path.join(root,'cover.jpg'),quality:94});
@@ -57,6 +58,24 @@ async function build() {
     await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:t=>window.copied=t}}));
     await page.locator('.prompt button').first().click();
     assert.equal(await page.evaluate(()=>window.copied),await page.locator('.prompt span').first().innerText());
+    await page.click('.launch a');
+    assert.ok(page.url().endsWith('#p101'));
+    await page.click('.subjects a[href="#p104"]');
+    assert.ok(page.url().endsWith('#p104'));
+    for (const index of [0,4]) {
+      const card = page.locator('#p104 .practice').nth(index);
+      await card.locator('button').click();
+      assert.equal(await page.evaluate(()=>window.copied),await card.locator('p').innerText());
+    }
+    await page.click('#p104 .back');
+    assert.ok(page.url().endsWith('#p101'));
+    await page.click('#p101 a[href="#p102"]');
+    for (const [i, feedback] of [/전체 인원/,/맞아!/,/먼저 12명/].entries()) {
+      await page.locator('#judge button').nth(i).click();
+      assert.match(await text('#judge output'), feedback);
+    }
+    await page.fill('#jump input','126');await page.click('#jump button');
+    assert.ok(page.url().endsWith('#p126'));
     assert.deepEqual(errors,[]);
     assert.deepEqual(overflow,[]);
     console.log('OK');
